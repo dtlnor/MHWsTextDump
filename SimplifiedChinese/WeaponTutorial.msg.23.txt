@@ -23,7 +23,7 @@
 <string>
 <string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON">蓄力后<ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string>带<REF ActionGuideDataNameText_Wp00_m1688233344>效果的<REF ActionGuideDataNameText_Wp00_146633456>攻击。<lf>抓准怪物攻击的时机用<REF RefEquipment_0001_000>攻击触发抵消，<lf>若抵消使怪物大幅后仰，可按<ICON WP00 PL_ATTACK_00>衍生追击<lf>十字斩。
+<string>带抵消效果的上捞斩。<lf>抓准时机，使此攻击和怪物的攻击对撞，<lf>即可触发抵消。<lf>若抵消使怪物大幅后仰，<lf>可按<ICON WP00 PL_ATTACK_00>衍生<REF ActionGuideDataNameText_Wp00_1516761216>。<lf><lf>纳刀状态时也可施展，<lf>移动中也可直接拔刀并蓄力。
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
@@ -33,7 +33,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
 <string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>对伤口很有效的横扫攻击。命中伤口或弱点<lf>时会造成多次伤害。<lf><lf>横扫斩期间按<ICON WP00 PL_ATTACK_SP_B>可随时使出终结技。
+<string>对伤口很有效的横扫攻击。<lf>命中伤口或弱点时会造成多次伤害。<lf>在空中施展时会伴随下落施展下劈。<lf><lf>横扫斩期间可随时按<ICON WP00 PL_ATTACK_SP_B>使出终结技。<lf><lf><lf>纳刀时可按<ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B><ICON PLUS><ICON WP00 PL_ATTACK_SP><ICON PLUS><ICON WP00 PL_ATTACK_00><ICON PLUS><ICON WP00 PL_ATTACK_01><lf>施展集中贯穿斩。
 <string>
 <string>【包含<REF ActionGuideDataNameText_Wp00_2095506176>的连段】
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -75,7 +75,7 @@
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>基本连段。<lf><lf><REF ActionGuideDataNameText_Wp03_1472591744>后按<ICON WP03 PL_ATTACK_00>衍生出<REF ActionGuideDataNameText_Wp03_m1997082496>Ⅱ，<REF ActionGuideDataNameText_Wp03_m1997082496>Ⅱ后<lf>按<ICON WP03 PL_ATTACK_00>则会衍生出<REF ActionGuideDataNameText_Wp03_m1065507968>。<lf><lf>练气槽为红色时，各招式会获得强化。
+<string>基本连段。<lf><lf><REF ActionGuideDataNameText_Wp03_m1997082496>后按<ICON WP03 PL_ATTACK_00>衍生<REF ActionGuideDataNameText_Wp03_1472591744>，<lf><REF ActionGuideDataNameText_Wp03_1472591744>后按<ICON WP03 PL_ATTACK_00>衍生<REF ActionGuideDataNameText_Wp03_m1065507968>。<lf><lf>练气槽为红色时，各招式会获得强化。
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp03_1048614016>后按<ICON WP03 PL_ATTACK_01>衍生出<REF ActionGuideDataNameText_Wp01_m1093479680>。
@@ -103,7 +103,7 @@
 <string>
 <string>攻击后<ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE>
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>特殊的纳刀动作。<lf><lf><REF ActionGuideDataNameText_Wp03_m1559988736>后按<ICON WP03 PL_ATTACK_00>衍生出<REF ActionGuideDataNameText_Wp03_1506281344>；<lf><REF ActionGuideDataNameText_Wp03_m1559988736>后按<ICON WP03 PL_ATTACK_SP>衍生出<REF ActionGuideDataNameText_Wp03_491596736>。<lf><lf><REF ActionGuideDataNameText_Wp03_1506281344>命中后<REF ActionGuideDataNameText_Wp03_m1592986112>会于一定时间内<lf>持续回复，如果能抓准怪物攻击的时机使<lf>出<REF ActionGuideDataNameText_Wp03_491596736>并命中，练气槽的颜色<lf>会上升一个阶段。
+<string><INPUTMSG MsgGUI600200_MR_010>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>提升<REF ActionGuideDataNameText_Wp03_m1592986112>的基本连段。
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>【提升<REF ActionGuideDataNameText_Wp03_m462769664>的连段】
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string>提升<REF ActionGuideDataNameText_Wp03_m1592986112>颜色阶段的基本连段。
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><REF ActionGuideDataNameText_Wp01_105498080>时<ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
-<string><REF ActionGuideDataNameText_Wp01_m278451072>可于<REF ActionGuideDataNameText_Wp01_105498080>时使出，命中后猎人会<lf>跳起，此时可衍生出<REF ActionGuideDataNameText_Wp01_m1979692928>与<REF ActionGuideDataNameText_Wp01_m76675704>等<lf>招式。
+<string><REF ActionGuideDataNameText_Wp01_105498080>时可<REF ActionGuideDataNameText_Wp01_m278451072>，命中后猎人会跳起。<lf>此时可衍生<REF ActionGuideDataNameText_Wp01_MR_24479>或<REF ActionGuideDataNameText_Wp01_m76675704>等。<lf><lf><REF ActionGuideDataNameText_Wp01_MR_24479>后可按<ICON WP01 PL_ATTACK_00>衍生<REF ActionGuideDataNameText_Wp01_m1979692928>，<lf>也可按<ICON WP01 PL_ATTACK_01>衍生<REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>跳跃中<ICON WP01 PL_ATTACK_00>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>跳跃中<ICON WP01 PL_ATTACK_01>
@@ -219,10 +219,10 @@
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
 <string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string>装备<REF RefEquipment_0001_001>时可于拔刀状态使用部分道具。
+<string><REF RefEquipment_0001_001>可在拔刀状态使用部分道具。<lf><lf>开始使用道具时按<ICON WP01 PL_ATTACK_00>即可衍生<REF ActionGuideDataNameText_Wp01_MR_30701>，<lf>会在使用道具的同时攻击。<lf>部分道具还会附着于刀身，带来强化，<lf>效果取决于道具种类。
 <string>
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>对伤口很有效的突刺攻击。<lf>命中伤口或弱点时按<ICON WP01 PL_ATTACK_00>使出<REF ActionGuideDataNameText_Wp01_66514560>，<lf>按<ICON WP01 PL_ATTACK_01>则会使出<REF ActionGuideDataNameText_Wp01_m1023472960>。
+<string>对伤口很有效的突刺攻击。<lf>在空中也能施展。<lf><lf>命中伤口或弱点时，按<ICON WP01 PL_ATTACK_00>可施展<REF ActionGuideDataNameText_Wp01_66514560>，<lf>按<ICON WP01 PL_ATTACK_01>则会施展<REF ActionGuideDataNameText_Wp01_m1023472960>。
 <string>
 <string>【基本连段】
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -273,13 +273,13 @@
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>【以<REF ActionGuideDataNameText_Wp01_m278451072>开始的连段】
-<string>从<REF ActionGuideDataNameText_Wp01_m278451072>开始的连段。<lf>用<REF ActionGuideDataNameText_Wp01_m1979692928>易于骑乘怪物，<REF ActionGuideDataNameText_Wp01_m76675704>的昏厥值<lf>高，<REF ActionGuideDataNameText_Wp01_m1201359616>威力高。
+<string>从<REF ActionGuideDataNameText_Wp01_m278451072>开始的连段。<lf><REF ActionGuideDataNameText_Wp01_MR_24479>易于骑乘怪物，<lf><REF ActionGuideDataNameText_Wp01_m76675704>的昏厥值高，<lf><REF ActionGuideDataNameText_Wp01_m1201359616>的威力高。
 <string>
 <string>
 <string>命中怪物
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
@@ -402,11 +402,11 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>每次命中怪物后可重复使出的敲打攻击。<lf>敲打4次后可衍生出强力的<REF ActionGuideDataNameText_Wp04_m232315824>。<lf><lf>但中途只要有1次未命中，连段就会中断。
+<string>可反复施展的敲打攻击。<lf><lf>敲打4次后可衍生出强力的<REF ActionGuideDataNameText_Wp04_m232315824>。
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string>长按<ICON WP04 PL_ATTACK_SP>就会消耗耐力并蓄力。攻击的种类<lf>会按蓄力时间呈三阶段变化。<lf><lf><REF ActionGuideDataNameText_Wp04_67403672>时按<ICON WP04 PL_ATTACK_01>使出<REF ActionGuideDataNameText_Wp04_m1391311232>，就可以在维持<lf><REF ActionGuideDataNameText_Wp04_67403672>的同时回避怪物的攻击。
+<string>长按<ICON WP04 PL_ATTACK_SP>消耗耐力以蓄力。<lf>攻击的种类取决于蓄力时间，共有三段。<lf><lf><REF ActionGuideDataNameText_Wp04_67403672>时按<ICON WP04 PL_ATTACK_01>使出<REF ActionGuideDataNameText_Wp04_m1391311232>，<lf>就可在维持<REF ActionGuideDataNameText_Wp04_67403672>同时回避怪物的攻击。
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
@@ -417,7 +417,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
 <string>蓄力阶段Ⅲ时<ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>蓄力至极限时可使出<REF ActionGuideDataNameText_Wp04_424161632>，此时再蓄<lf>力至极限时可衍生出强力的<REF ActionGuideDataNameText_Wp04_807319680>。
+<string>蓄满后可衍生<REF ActionGuideDataNameText_Wp04_1534779136>，<lf><REF ActionGuideDataNameText_Wp04_1534779136>蓄满后可衍生强力的<REF ActionGuideDataNameText_Wp04_807319680>。<lf><lf><REF ActionGuideDataNameText_Wp04_m536417184>和<REF ActionGuideDataNameText_Wp04_1534779136>也可衍生<REF ActionGuideDataNameText_Wp04_1534779136>。
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
@@ -428,7 +428,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
 <string><ICON WP04 PL_AIM><ICON PLUS><ICON WP04 PL_ATTACK_SP_B>
 <string><REF ActionGuideDataNameText_Wp04_m1790485120>
-<string>对伤口很有效的横扫敲打攻击。<lf>命中伤口或弱点时猎人还会回旋，从而对怪<lf>物造成连续伤害。<lf><lf>另外，回旋时按<ICON WP04 PL_ATTACK_SP>可在动作时蓄力。
+<string>对伤口很有效的横扫敲打攻击。<lf>命中伤口或弱点时猎人还会回旋，<lf>从而对怪物造成连续伤害。<lf><lf>另外，回旋时按<ICON WP04 PL_ATTACK_SP>可在动作时蓄力。
 <string>
 <string>【基本连段】
 <string><ICON WP04 PL_ATTACK_00>
@@ -504,7 +504,7 @@
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string>发动<REF RefStatus_0008_000_00>的特殊攻击。<lf><lf>如已储存多段旋律，会从上至下依次<REF ActionGuideDataNameText_Wp05_m208341008>，<lf>也可用<ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><REF RefGeneral_0001_006><ICON WP05 PL_ATTACK_01>选择旋律开始<REF ActionGuideDataNameText_Wp05_m208341008>。<lf><lf><REF ActionGuideDataNameText_Wp05_m208341008>多段旋律时按<ICON WP05 PL_ATTACK_SP>会衍生出强力的<REF ActionGuideDataNameText_Wp05_m1751799040>。<lf><REF ActionGuideDataNameText_Wp05_m208341008>后按<ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>衍生出<REF ActionGuideDataNameText_Wp05_m6258827>，可以强化<lf><REF RefStatus_0008_000_00>或延长效果的时间。<lf><lf>抓准<REF RefStatus_0008_000_00>的时机使出<REF ActionGuideDataNameText_Wp05_m1751799040>或<REF ActionGuideDataNameText_Wp05_m6258827>，会<lf>使其威力上升。
+<string><REF ActionGuideDataNameText_Wp05_m208341008>多段旋律时按<ICON WP05 PL_ATTACK_SP>会衍生出强力的<REF ActionGuideDataNameText_Wp05_m1751799040>。<lf><REF ActionGuideDataNameText_Wp05_m208341008>后按<ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>衍生出<REF ActionGuideDataNameText_Wp05_m6258827>，<lf>可以强化<REF RefStatus_0008_000_00>或延长效果的时间。<lf><lf>抓准发动<REF RefStatus_0008_000_00>的时机使出<REF ActionGuideDataNameText_Wp05_m1751799040>或<REF ActionGuideDataNameText_Wp05_m6258827>，<lf>会能提升威力。
 <string>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
@@ -513,9 +513,9 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string>设置<REF RefStatus_0006_000_01>的特殊招式。<lf>可设置的<REF RefStatus_0006_000_01>种类取决于<REF RefEquipment_0001_005>。<lf><lf>设置<REF ActionGuideDataNameText_Wp05_m466143936>期间按<ICON WP05 PL_ATTACK_00>、<ICON WP05 PL_ATTACK_01><REF RefGeneral_0001_006><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>，<lf>可发出最多3个<REF RefStatus_0006_000_00>。
+<string>设置<REF RefStatus_0006_000_01>的特殊招式。<lf>可设置的<REF RefStatus_0006_000_01>种类取决于<REF RefEquipment_0001_005>。<lf><lf>设置<REF ActionGuideDataNameText_Wp05_m466143936>期间可按<ICON WP05 PL_ATTACK_00>、<ICON WP05 PL_ATTACK_01><REF RefGeneral_0001_006><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>，<lf>发出最多3个<REF RefStatus_0006_000_00>。<lf><lf>纳刀时也可按<ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>设置<REF RefStatus_0006_000_01>。
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
 <string>储存旋律后<ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>与普通的<REF ActionGuideDataNameText_Wp05_m208341008>不同，此演奏会发动<REF RefEquipment_0001_005><lf>各自的<REF RefStatus_0008_000_00>。<lf><lf>一旦储存后，便不会被其他旋律覆盖。
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string>设置<REF ActionGuideDataNameText_Wp05_m466143936>后，在其范围内时能够获得特殊<lf>的<REF RefStatus_0008_000_00>。<lf><lf><REF ActionGuideDataNameText_Wp05_m466143936>还会与<REF ActionGuideDataNameText_Wp05_m208341008>及发出<REF RefStatus_0006_000_00>的攻击产生共<lf>鸣，对附近的怪物造成伤害。
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>可抵消怪物攻击的特殊<REF ActionGuideDataNameText_Wp05_m208341008>攻击。<lf>也可用作威力较高的普通攻击。
+<string>有抵消效果的特殊<REF ActionGuideDataNameText_Wp05_m208341008>攻击。<lf>威力不俗，可作为普通攻击使用。<lf><lf>此旋律可储存多个。
 <string>
 <string>威力高的多段特殊<REF ActionGuideDataNameText_Wp05_m208341008>攻击。<lf>攻击命中怪物时会释放出有贯穿效果的音<lf>波，造成更大伤害。
 <string>
@@ -733,7 +733,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string><REF ActionGuideDataNameText_Wp06_327006624>动作，格挡期间受到攻击会自动反击。<lf>长按<ICON WP06 PL_ATTACK_SP><REF RefGeneral_0001_006><ICON WP06 PL_ATTACK_01>可蓄力，如抓准怪物攻击的<lf>时机松开，则反击时的突刺会衍生成强力<lf>的<REF ActionGuideDataNameText_Wp06_1959362048>。<lf><lf>蓄力中按<ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>将改为使出<REF ActionGuideDataNameText_Wp06_m938479488>，<lf>在原地放低姿态，全力抵挡攻击。格挡期<lf>间耐力会逐渐下降，但可大幅减少格挡时<lf>的硬直。<REF ActionGuideDataNameText_Wp06_327006624>期间所受攻击的次数越多、<lf>威力越大，后续发动反击的威力也会相应<lf>提升。
+<string>格挡动作，格挡时受到攻击会自动反击。<lf>可通过<ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><REF RefGeneral_0001_006><ICON WP06 merge="PL_ATTACK_01,HOLD_ON">蓄力，<lf>若抓准怪物攻击的时机松开，<lf>则会施展强力的<REF ActionGuideDataNameText_Wp06_1959362048>。<lf><lf>蓄力时按<ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>改为<REF ActionGuideDataNameText_Wp06_m938479488>，<lf>在原地放低姿态抵挡攻击。<lf>此期间耐力会逐渐下降，<lf>但可大幅减少格挡时的硬直。<lf>根据连续格挡的次数和所受攻击的威力，<lf>短时间提升攻击力。<lf>而后续发动的反击，威力会进一步提高。
 <string>
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
@@ -754,7 +754,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_894130624>
 <string><REF ActionGuideDataNameText_Wp06_327006624>成功后<ICON WP06 PL_ATTACK_01>
-<string><REF ActionGuideDataNameText_Wp06_327006624>后前踏并反击。<lf>威力比还击突刺高，但破绽较大。
+<string><REF ActionGuideDataNameText_Wp06_327006624>后前踏并反击。<lf>威力比<REF ActionGuideDataNameText_Wp06_245901408>高，但破绽较大。
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1728314368>
 <string><ICON WP06 PL_AIM><ICON PLUS><ICON WP06 PL_ATTACK_SP_B>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><REF ActionGuideDataNameText_Wp10_m2131028480>后<ICON WP07 PL_ATTACK_00>
-<string>发射<REF ActionGuideDataNameText_Wp07_1497865856>的攻击。<lf>会对命中部位造成多次伤害，最后的爆炸<lf>会造成无视怪物肉质，且带<REF RefStatus_0002_000>的伤害。
+<string>以<REF ActionGuideDataNameText_Wp07_1497865856>穿刺的攻击。<lf><lf>此时<ICON WP07 PL_ATTACK_00>可发射<REF ActionGuideDataNameText_Wp07_m1336808448>，<lf>对命中部位造成多次伤害。<lf>最后的爆炸伤害无视肉质，且带火属性。<lf><lf>也可连按<ICON WP07 merge="PL_ATTACK_01,REPEAT_ON">衍生<REF ActionGuideDataNameText_Wp07_MR_28831>，<lf>以连续释放炮击。<lf>炮弹用尽后，会发射<REF ActionGuideDataNameText_Wp07_m1336808448>并引爆。<lf><lf><REF ActionGuideDataNameText_Wp07_1497865856>和<REF ActionGuideDataNameText_Wp07_MR_25354>后<lf>可按<ICON WP07 PL_ATTACK_00>衍生<REF ActionGuideDataNameText_Wp07_MR_32602>，<lf>会施展斩击并迅速装填炮弹和<REF ActionGuideDataNameText_Wp07_m1336808448>。
 <string>
 <string><REF ActionGuideDataNameText_Wp07_646080000>
 <string><REF ActionGuideDataNameText_Wp10_m2131028480>后<ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>发射所有剩余<REF ActionGuideDataNameText_Wp07_1497865856>和<REF ActionGuideDataNameText_Wp07_m2033396096>的攻击。<lf><REF ActionGuideDataNameText_Wp07_646080000>后按<ICON WP07 PL_ATTACK_00>或<ICON WP07 PL_ATTACK_01>可以衍生出<lf><REF ActionGuideDataNameText_Wp07_372457152>。
+<string>发射所有剩余<REF ActionGuideDataNameText_Wp07_m1336808448>和<REF ActionGuideDataNameText_Wp07_m2033396096>的攻击。<lf><REF ActionGuideDataNameText_Wp07_646080000>后按<ICON WP07 PL_ATTACK_00>或<ICON WP07 PL_ATTACK_01>可以衍生出<lf><REF ActionGuideDataNameText_Wp07_372457152>。
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,7 +837,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string>蓄力后一口气射出多发<REF ActionGuideDataNameText_Wp07_m2033396096>的攻击。<lf>会造成无视怪物肉质，且带<REF RefStatus_0002_000>的伤害。
+<string>蓄力后一口气倾泻炮弹。<lf><lf>伤害带有武器的属性，且无视肉质。<lf><lf>在<REF ActionGuideDataNameText_Wp07_1205828736>、以<REF ActionGuideDataNameText_Wp07_m915528384>破坏伤口<lf>或<REF ActionGuideDataNameText_Wp07_MR_32602>等动作后衍生此招式时，<lf>蓄力时间会大幅缩短。
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -849,7 +849,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>装填<REF ActionGuideDataNameText_Wp07_m2033396096>和<REF ActionGuideDataNameText_Wp07_1497865856>。<lf>动作开始后一瞬间有格挡判定。
+<string>装填<REF ActionGuideDataNameText_Wp07_m2033396096>和<REF ActionGuideDataNameText_Wp07_m1336808448>。<lf>动作开始后一瞬间有格挡判定。
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
 <string>连段时<ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -861,7 +861,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
 <string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>对伤口很有效的旋转突刺攻击。<lf>命中伤口或弱点时，攻击时间会变长，最后<lf>还会发射<REF ActionGuideDataNameText_Wp07_1497865856>。<lf><lf>在旋转突刺途中按<ICON WP07 PL_ATTACK_SP_B>也可提早发射<REF ActionGuideDataNameText_Wp07_1497865856>。
+<string>对伤口很有效的旋转突刺攻击。<lf>若命中伤口或弱点，攻击时间更长，<lf>最后还会发射<REF ActionGuideDataNameText_Wp07_m1336808448>。<lf><lf>可在旋转突刺途中按<ICON WP07 PL_ATTACK_SP_B>提前发射<REF ActionGuideDataNameText_Wp07_m1336808448>。
 <string>
 <string><REF RefEquipment_SORT_0004>
 <string>存在通常、扩散、放射3种类型。<lf><lf>通常型的装填数较多。<lf>扩散型的<REF ActionGuideDataNameText_Wp07_703375872>和<REF ActionGuideDataNameText_Wp07_m26915160>的威力较高。<lf>放射型的<REF ActionGuideDataNameText_Wp07_1497865856>威力较高。
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE><REF RefEquipment_0001_008>
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string><REF ActionGuideDataNameText_Wp08_143967248>后按<ICON WP08 PL_ATTACK_00>衍生出<REF ActionGuideDataNameText_Wp08_1338690432>。<lf><REF ActionGuideDataNameText_Wp08_1338690432>后按<ICON WP08 PL_ATTACK_00>衍生出<REF ActionGuideDataNameText_Wp08_372106112>。<lf><REF ActionGuideDataNameText_Wp08_372106112>的<REF ActionGuideDataNameText_Wp08_1814127872>回复量较多。<lf><lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>则会使出向前方中距离攻击的<lf><REF ActionGuideDataNameText_Wp08_m1194476416>。
+<string><REF ActionGuideDataNameText_Wp08_143967248>后按<ICON WP08 PL_ATTACK_00>可衍生<REF ActionGuideDataNameText_Wp08_MR_9438>，<lf>随后按<ICON WP08 PL_ATTACK_00>可衍生<lf><REF ActionGuideDataNameText_Wp08_1814127872>回复量较多的<REF ActionGuideDataNameText_Wp08_372106112>。<lf><lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>则可施展<lf>向前方中距离攻击的<REF ActionGuideDataNameText_Wp08_m1194476416>。
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON">可不断使出<REF ActionGuideDataNameText_Wp08_366492192>。<lf>至少使出2次<REF ActionGuideDataNameText_Wp08_366492192>后按<ICON WP08 PL_ATTACK_00>将衍生出<lf><REF ActionGuideDataNameText_Wp08_m255976208>，并进入<REF ActionGuideDataNameText_Wp08_503110624>。<lf><lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>会使出能向前方长距离攻击的<lf><REF ActionGuideDataNameText_Wp08_1711220352>。
+<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON">可不断施展<REF ActionGuideDataNameText_Wp08_m1140363264>。<lf><lf>至少挥舞两次后，<lf>按<ICON WP08 PL_ATTACK_00>可衍生出<REF ActionGuideDataNameText_Wp08_m255976208>，<lf>并进入<REF ActionGuideDataNameText_Wp08_503110624>。<lf><lf>挥舞三次以后提高威力，<lf>且后续的<REF ActionGuideDataNameText_Wp08_m255976208><lf>和<REF ActionGuideDataNameText_Wp08_m1972073600>的威力也将提高。
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
 <string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>对怪物攻击有抵消效果的上捞斩。<lf>抵消使怪物大幅后仰时，按<ICON WP08 PL_ATTACK_00>可衍生出<lf>斧：追击强化敲打，并进入斧强化状态。<lf>按<ICON WP08 PL_ATTACK_SP>则可衍生<REF ActionGuideDataNameText_Wp08_1659893248>，并变形<lf>至<REF ActionGuideDataNameText_Wp08_971569344>。
+<string>带有抵消效果的上捞斩。<lf><lf><ICON WP08 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP08 merge="PL_ATTACK_01,HOLD_ON">可更晚出招。<lf><lf>抵消成功，怪物大幅后仰时，按<ICON WP08 PL_ATTACK_00>可衍生出<lf><REF ActionGuideDataNameText_Wp08_166716544>，并进入<REF ActionGuideDataNameText_Wp08_503110624>。<lf><lf>按<ICON WP08 PL_ATTACK_SP>则可衍生<REF ActionGuideDataNameText_Wp08_1659893248>，<lf>并变形至<REF ActionGuideDataNameText_Wp08_971569344>。
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><REF ActionGuideDataNameTextCommon_m234605296>时<ICON WP08 PL_ATTACK_00>
@@ -1013,7 +1013,7 @@
 <string><ICON WP08 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp08_m1422082944>时可用于回复<REF ActionGuideDataNameText_Wp08_1814127872>的基本连段。<lf>开始时不论用<ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>使出<REF ActionGuideDataNameText_Wp08_m1194476416>，<lf>或是用<ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>使出<REF ActionGuideDataNameText_Wp08_1711220352>，都<lf>可以接上第2击，所以可以按攻击距离决<lf>定起手方法。
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string><REF ActionGuideDataNameText_Wp08_MR_9438>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1078,10 +1078,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>单手持盾进行的<REF ActionGuideDataNameText_Wp09_m888161664>。<lf>抓准时机<REF ActionGuideDataNameText_Wp09_m888161664>会触发<REF ActionGuideDataNameText_Wp09_m1202631296>。<lf><lf><REF ActionGuideDataNameText_Wp09_m1202631296>后按<ICON WP09 PL_ATTACK_00>会衍生出属性回填斧<lf>强化斩。
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><REF ActionGuideDataNameText_Wp09_m1202631296>后<ICON WP09 PL_ATTACK_00>
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
 <string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
@@ -1092,11 +1092,11 @@
 <string>消耗<REF ActionGuideDataNameText_Wp09_1690804608>以积蓄瓶。<lf>如有已填充的瓶，多出的剑击能量会把已<lf>满的瓶变成强化瓶。
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1699645312>
-<string>充能时<ICON WP09 merge="PL_ATTACK_01,HOLD_ON">
+<string>填充瓶时<ICON WP09 merge="PL_ATTACK_01,HOLD_ON">
 <string>消耗瓶以进入<REF ActionGuideDataNameText_Wp09_650824320>。<lf>此时<REF ActionGuideDataNameText_Wp09_m888161664>性能会上升，还可使用斧：超高<lf>输出属性解放斩。
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string>充能时<ICON WP09 merge="PL_ATTACK_00,HOLD_ON">
+<string><REF ActionGuideDataNameText_Wp09_650824320>期间，填充瓶时<ICON WP09 merge="PL_ATTACK_00,HOLD_ON">
 <string>从<REF ActionGuideDataNameText_Wp09_650824320>进一步强化剑。<lf>剑的攻击会获得强化，且不会被弹开。
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
@@ -1117,7 +1117,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
 <string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>高输出属性解放斩的连段。<lf>按<ICON WP09 PL_ATTACK_01>会使出<REF ActionGuideDataNameText_Wp09_1126951936>。<lf><lf><REF ActionGuideDataNameText_Wp09_m701543936>时按住<ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>或<ICON WP09 PL_ATTACK_01>可造成多<lf>次伤害。<lf><lf><REF ActionGuideDataNameText_Wp09_650824320>时，还能按<ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>衍生出<lf><REF ActionGuideDataNameText_Wp09_266499504>。<lf><lf>准备动作期间按<ICON WP09 PL_ATTACK_SP>则会使出属性强化回<lf>旋斩，并进入<REF ActionGuideDataNameText_Wp09_650824320>。
+<string>高输出属性解放斩的连段。<lf><REF ActionGuideDataNameText_Wp09_m701543936>时按住<ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>或<ICON WP09 PL_ATTACK_01><lf>可造成多次伤害。<lf><lf>按<ICON WP09 PL_ATTACK_01>可衍生带有抵消效果的<lf><REF ActionGuideDataNameText_Wp09_1126951936><lf><ICON WP09 merge="PL_ATTACK_01,HOLD_ON">还可延迟出招时机。<lf><lf>高输出属性解放斩起手时，<lf>按<ICON WP09 PL_ATTACK_SP>会改为<REF ActionGuideDataNameText_Wp09_m1288729984>，<lf>并进入<REF ActionGuideDataNameText_Wp09_650824320>。
 <string>
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
@@ -1131,7 +1131,7 @@
 <string>使武器变形，切换模式。<lf>变形期间，举盾的一瞬有<REF ActionGuideDataNameText_Wp09_m888161664>判定。
 <string>
 <string>有格挡判定的攻击
-<string><REF ActionGuideDataNameText_Wp09_m970370816>的部分攻击动作带<REF ActionGuideDataNameText_Wp09_m888161664>判定，<lf>在盾牌举向正面的瞬间，受攻击会自动<REF ActionGuideDataNameText_Wp09_m888161664>。<lf><lf>自动格挡后按<ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>可以衍生出<lf><REF ActionGuideDataNameText_Wp09_266499504>。
+<string><REF ActionGuideDataNameText_Wp09_m970370816>的部分攻击动作带<REF ActionGuideDataNameText_Wp09_m888161664>判定，<lf>在盾牌举向正面的瞬间，受攻击会自动<REF ActionGuideDataNameText_Wp09_m888161664>。<lf><lf>若是处于<REF ActionGuideDataNameText_Wp09_650824320>，<lf>自动格挡后按<ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>可以衍生出<lf><REF ActionGuideDataNameText_Wp09_266499504>。
 <string>
 <string>充能槽
 <string>以剑攻击会积蓄<REF ActionGuideDataNameText_Wp09_1690804608>，槽为黄色或更<lf>高阶段时可积蓄瓶。<lf><lf>但如果<REF ActionGuideDataNameText_Wp09_1690804608>积蓄过多，攻击会被弹开。
@@ -1140,7 +1140,7 @@
 <string>强化<REF ActionGuideDataNameText_Wp09_m970370816>的格挡性能，并可使用<lf><REF ActionGuideDataNameText_Wp09_266499504>。
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1125949696>
-<string>剑攻击会附带瓶的效果，伤害增加且不会被<lf>弹开。
+<string>为剑攻击赋予瓶的效果，<lf>增加伤害且不会被弹开。
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m701543936>
 <string>瓶的消耗降低，在使用斧攻击时按住指<lf>令可以造成多次伤害。<lf><lf><REF ActionGuideDataNameText_Wp09_m1202631296>成功等情况时可通过衍生出<lf><REF ActionGuideDataNameText_Wp09_m1536274816>进入强化状态，一定<lf>时间后会解除状态。
@@ -1212,7 +1212,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_816598592>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
-<string>向<REF RefEquipment_0001_010_0>发出突进指示，从命中的怪物部位采<lf>集<REF ActionGuideDataNameText_Wp10_m508432000>。<lf><lf>长按<ICON WP10 PL_ATTACK_SP>会显示瞄准线，<REF RefEquipment_0001_010_0>会向瞄准线的<lf>方向突进。
+<string><REF RefEquipment_0001_010_0>会听从指示突进，<lf>并从命中的怪物部位采集<REF ActionGuideDataNameText_Wp10_m508432000>。<lf><lf>长按<ICON WP10 PL_ATTACK_SP>会显示瞄准线，<lf><REF RefEquipment_0001_010_0>会向该方向突进。<lf><lf>猎虫在空中静止时会蓄力，<lf>此后再次<REF ActionGuideDataNameText_Wp10_816598592><lf>即可施展强化版的突进。
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
@@ -1225,9 +1225,9 @@
 <string><REF RefEquipment_0001_010_0>飞行时<ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01>
 <string>指示远离猎人的<REF RefEquipment_0001_010_0>返回。<lf>猎人收到<REF RefEquipment_0001_010_0>带回的精华后，会获得强化。
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>此攻击会标上用以引导<REF RefEquipment_0001_010_0>的印记。<lf><lf><REF RefEquipment_0001_010_0>会向印记部位突进，并设置<REF RefStatus_0008_002_00>。
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
 <string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
@@ -1248,11 +1248,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>对伤口很有效的突刺攻击。<lf><lf>命中弱点时<REF RefEquipment_0001_010_0>会突进，并同时采集红色、<lf>白色和橙色精华。
+<string>对伤口很有效的突刺攻击。<lf>在空中也可使用。<lf><lf>命中弱点时<REF RefEquipment_0001_010_0>会突进，<lf>并同时采集红色、白色和橙色精华。
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string>红色<REF ActionGuideDataNameText_Wp10_m508432000>状态时<ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
-<string>吸收红色精华后可进入蓄力状态，并可在<lf>各种行动中保持。蓄力一段时间后，在地<lf>面<ICON WP10 PL_ATTACK_01><ICON RELEASE>会发动<REF ActionGuideDataNameText_Wp10_m851556800>，在空中<ICON WP10 PL_ATTACK_01><ICON RELEASE>则<lf>会发动<REF ActionGuideDataNameText_Wp10_m295633312>。<lf>急袭斩和急袭突刺可从多种攻击后衍生，<lf>也可不蓄力通过<ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>施展。<lf><lf>此外，在吸收三色精华的情况下，可通过<lf><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>发动一次性采集多个精华的强力<lf>攻击。攻击后会解除强化状态。
+<string>吸收红色精华后可进行蓄力，<lf>蓄力状态可在各种行动中保持。<lf><lf>蓄力一段时间后，<lf>在地面<ICON WP10 PL_ATTACK_01><ICON RELEASE>会发动<REF ActionGuideDataNameText_Wp10_m851556800>，<lf>在空中<ICON WP10 PL_ATTACK_01><ICON RELEASE>则发动<REF ActionGuideDataNameText_Wp10_m295633312>。<lf><lf>上述招式也可从多种攻击后衍生，<lf>或者直接用<ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>施展，无需蓄力。
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
@@ -1267,13 +1267,13 @@
 <string>用<ICON WP10 PL_AIM>进入<REF ActionGuideDataNameText_Wp10_440870464>并攻击时，<REF RefEquipment_0001_010_0>也会<lf>同时攻击并采集精华。<lf><lf><REF RefEquipment_0001_010_0>的突进路线会按猎人的攻击而变化。
 <string>
 <string><REF RefStatus_0008_002_00>
-<string><REF RefEquipment_0001_010_0>会在猎人标上印记的部位设置猎虫粉<lf>尘。粉尘受攻击后会爆炸，并按种类带来<lf>不同效果。<lf><lf><REF RefStatus_0008_002_04>：对怪物累积<REF RefStatus_0008_002_04>累积值<lf><REF RefStatus_0008_002_02>　：对怪物累积<REF RefStatus_0008_002_02>累积值<lf><REF RefStatus_0008_002_03>：对怪物累积<REF RefStatus_0008_002_03>累积值<lf>回复：少量回复猎人体力
+<string>猎人标上印记后，<lf><REF RefEquipment_0001_010_0>会在该部位设置<REF RefStatus_0008_002_00>。<lf><REF ActionGuideDataNameText_Wp10_2066406784>、<REF ActionGuideDataNameText_Wp10_m587319424>或<REF ActionGuideDataNameText_Wp10_MR_18386><lf>命中粉尘会引发爆炸。<lf><lf>根据猎虫种类，爆炸会造成不同效果。<lf>多个<REF RefStatus_0008_002_00>重叠时效果更高。<lf><lf><REF RefStatus_0008_002_04>：对怪物累积<REF RefStatus_0008_002_04>累积值<lf><REF RefStatus_0008_002_02>　：对怪物累积<REF RefStatus_0008_002_02>累积值<lf><REF RefStatus_0008_002_03>：对怪物累积<REF RefStatus_0008_002_03>累积值<lf>回复：少量回复猎人体力
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m508432000>
 <string>可从怪物身上采集到的精华。<lf>有红、白、橙、绿4种，按怪物部位而异。<lf><lf>采集到的<REF ActionGuideDataNameText_Wp10_m508432000>可以通过召回猎虫回收，<lf>并获得对应颜色的效果。组合多种颜色可以<lf>获得更多样的效果。<lf><lf>强化状态会在一定时间后解除。
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m508432000>效果
-<string>猎人可以通过采集到的精华颜色获得对应的<lf>效果。组合多种颜色能获得更多样的效果。<lf><lf>红　　　　：可按<ICON WP10 PL_ATTACK_01><REF ActionGuideDataNameText_Wp10_724987328><lf>白　　　　：移动速度和<REF ActionGuideDataNameText_Wp10_m1303595904>高度提升<lf>橙　　　　：拔刀时后仰无效<lf>红＋白　　：攻击力提升<lf>白＋橙　　：防御力提升<lf>红＋白＋橙：部分动作发生变化，减轻风<lf>　　　　　　压、震动和咆哮的影响，攻<lf>　　　　　　击力提升<lf>　　　　　　
+<string>采集的精华有多种效果，可通过颜色判断<lf>颜色之间还可相互组合，获得更多效果。<lf><lf>红　　　　：可按<ICON WP10 PL_ATTACK_01><REF ActionGuideDataNameText_Wp10_724987328><lf>白　　　　：移动速度和<REF ActionGuideDataNameText_Wp10_m1303595904>高度提升<lf>橙　　　　：拔刀时后仰无效<lf>绿　　　　：回复体力<lf>红＋白　　：攻击力提升<lf>白＋橙　　：防御力提升<lf>红＋白＋橙：部分动作发生变化，减轻风<lf>　　　　　　压、震动和咆哮的影响，攻<lf>　　　　　　击力提升
 <string>
 <string>【基本连段】
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
@@ -1290,15 +1290,15 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>【利用<REF RefStatus_0008_002_00>的连段】
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>标上印记，命令猎虫进行粉尘攻击，迅速回<lf>避后再引爆粉尘的连段。<lf><lf>随后也可以选择继续追击。
+<string>标上印记，命令猎虫进行粉尘攻击，<lf>再使出敲打，随后引爆粉尘的连段。
 <string>
-<string><REF ActionGuideDataNameText_Wp10_m1303595904>（向后）
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>【空中连段】
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
@@ -1317,10 +1317,10 @@
 <string>消耗所有精华使出的强力连段。<lf><lf>直至使出<REF ActionGuideDataNameText_Wp10_m587319424>期间，都可发动<REF ActionGuideDataNameText_Wp10_m1304673664>。
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
@@ -1340,7 +1340,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><REF ActionGuideDataNameText_Wp13_m1628573952>后<ICON WP13 PL_ATTACK_01>
-<string><REF ActionGuideDataNameText_Wp13_m471861504>期间，<REF ActionGuideDataNameText_Wp13_m1628573952>后按<ICON WP13 PL_ATTACK_01>会使<lf>出<REF ActionGuideDataNameText_Wp13_1238769920>，在原地<REF ActionGuideDataNameText_Wp13_m1628573952>高威力且回复较<lf>多<REF ActionGuideDataNameText_Wp13_929297600>的弹药。<lf><lf>无法在<REF ActionGuideDataNameText_Wp13_m1628573952>集中特效弹或<REF ActionGuideDataNameText_Wp13_m1879452288>后衍生。
+<string><REF ActionGuideDataNameText_Wp13_m471861504>期间，<lf><REF ActionGuideDataNameText_Wp13_m1628573952>后按<ICON WP13 PL_ATTACK_01>会施展<REF ActionGuideDataNameText_Wp13_1238769920>，<lf>原地<REF ActionGuideDataNameText_Wp13_m1628573952>、威力高，且回复较多<REF ActionGuideDataNameText_Wp13_929297600>。<lf><lf>无法在<REF ActionGuideDataNameText_Wp13_m1628573952>集中特效弹或<REF ActionGuideDataNameText_Wp13_m1879452288>后衍生。
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
@@ -1348,11 +1348,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>将<REF ActionGuideDataNameText_Wp12_402012768>切换至<REF ActionGuideDataNameText_Wp13_1387257216>，可速射特定弹<lf>药。再按<ICON WP13 PL_ATTACK_01>可返回<REF ActionGuideDataNameText_Wp12_m640497792>。
+<string>切换至速射模式，可速射特定弹药。<lf><lf>再按<ICON WP13 PL_ATTACK_01>可返回一般模式。<lf><lf>纳刀时，按<ICON WP13 PL_ATTACK_SP><ICON PLUS><ICON WP13 PL_ATTACK_01>或<ICON WP13 PL_ATTACK_00><ICON PLUS><ICON WP13 PL_ATTACK_01><lf>可在拔刀的同时切换至速射模式。
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string>可以使用<REF ActionGuideDataNameText_Wp13_m1879452288>，类型取决于各把<REF RefEquipment_0001_013>。<lf><lf><REF ActionGuideDataNameText_Wp13_m70162400>会在原地设置。<lf><REF ActionGuideDataNameText_Wp13_14729>则要在装填后按<ICON WP13 PL_ATTACK_SP><REF ActionGuideDataNameText_Wp13_m1628573952>。
+<string>发射为<REF RefEquipment_0001_013>选择的特殊弹药。<lf><lf><REF ActionGuideDataNameText_Wp13_m70162400>会原地设置。<lf><REF RefEquipment_0007_03_01>需先装填，再按<ICON WP13 PL_ATTACK_SP><REF ActionGuideDataNameText_Wp13_m1628573952>。<lf><REF ActionGuideDataNameText_Wp13_MR_3757>具有抵消效果。
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
@@ -1381,10 +1381,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><REF ActionGuideDataNameText_Wp13_m70162400>
-<string>设置受到攻击就会爆炸的爆弹。<lf>爆弹的弹量会在一定时间后回复。
+<string>设置受到攻击就会爆炸的爆弹。<lf>爆弹的数量会随时间自动回复。
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>装填后按<ICON WP13 PL_ATTACK_SP>会<REF ActionGuideDataNameText_Wp13_99602184>附着在怪物身上的特殊<lf>弹药。<lf><lf>持续攻击吸附在怪物身上的<REF ActionGuideDataNameText_Wp13_14729>，可以<lf>增加其爆炸时的伤害。<lf><lf>爆弹的弹量会在一定时间后回复。
+<string>特殊弹药，装填后按<ICON WP13 PL_ATTACK_SP>发射。<lf>弹药会吸附在怪物身上一段时间。<lf><lf>在此期间，不断攻击弹药<lf>就能提高其爆炸时的伤害。<lf>爆炸时还会回复速射槽。<lf><lf>弹药数量会在一定时间后回复。
 <string>
 <string><ICON WP_HEAVYBOWGUN><REF RefEquipment_0001_012>
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,14 +1400,14 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string><REF ActionGuideDataNameText_Wp12_m1896048256>当前选择的弹药。<lf><ICON WP12 merge="PL_ATTACK_00,HOLD_ON">则会依序<REF ActionGuideDataNameText_Wp12_m1896048256>所有弹药。
+<string><REF ActionGuideDataNameText_Wp12_m1896048256>当前选择的弹药。
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string>将<REF ActionGuideDataNameText_Wp12_402012768>切换至<REF ActionGuideDataNameText_Wp12_m1404200832>，可<REF ActionGuideDataNameText_Wp13_99602184>特殊<lf>弹药。再按<ICON WP12 PL_ATTACK_01>可返回<REF ActionGuideDataNameText_Wp12_m640497792>。
+<string>切换至<REF ActionGuideDataNameText_Wp12_m1404200832>，<lf>可<REF ActionGuideDataNameText_Wp13_99602184>特殊弹药。<lf><lf>再按<ICON WP12 PL_ATTACK_01>就可切回<REF ActionGuideDataNameText_Wp12_m640497792>。<lf><lf>纳刀时，按<ICON WP13 PL_ATTACK_SP><ICON PLUS><ICON WP13 PL_ATTACK_01>或<ICON WP13 PL_ATTACK_00><ICON PLUS><ICON WP13 PL_ATTACK_01><lf>可在拔刀的同时切换至<REF ActionGuideDataNameText_Wp12_m1404200832>。
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01>
 <string>举起<REF RefEquipment_0001_012>进行<REF ActionGuideDataNameText_Wp12_1687699840>。<lf>抓准时机会发动<REF ActionGuideDataNameText_Wp12_125997408>，随后可以衍生<lf>特殊垫步。<lf><lf>即使未做任何输入，部分姿势也会触发自<lf>动格挡。
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
@@ -1428,13 +1428,13 @@
 <string>在<REF ActionGuideDataNameText_Wp12_m1404200832>时可使用的<REF ActionGuideDataNameText_Wp13_m1879452288>。<lf><lf>弹药会缓慢贯穿目标，威力会随命中次数上<lf>升。
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string>在<REF ActionGuideDataNameText_Wp12_m1404200832>时可使用的<REF ActionGuideDataNameText_Wp13_m1879452288>。<lf><lf>此弹药射程较近，但可抵消怪物攻击，<lf>长按<ICON WP12 PL_ATTACK_00>可增加<REF ActionGuideDataNameText_Wp13_99602184>时的威力。
+<string>可在<REF ActionGuideDataNameText_Wp12_m1404200832>使用的特殊弹药。<lf><lf>此弹药射程较近，但可抵消怪物攻击，<lf>通过<ICON WP12 merge="PL_ATTACK_00,HOLD_ON">可增加发射时的威力。<lf><lf>抵消成功时会回复龙热槽。
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
-<string>在<REF ActionGuideDataNameText_Wp12_m1404200832>时可使用的<REF ActionGuideDataNameText_Wp13_m1879452288>。<lf><lf>此弹药射程中等，<REF ActionGuideDataNameText_Wp13_99602184>后会大范围扩散。
+<string>可在<REF ActionGuideDataNameText_Wp12_m1404200832>时使用的特殊弹药。<lf><lf>此弹药射程中等，发射后会大范围扩散。
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>命中伤口或弱点时会爆炸并贯穿部位，<lf>造成高伤害。<lf><lf><REF ActionGuideDataNameText_Wp13_99602184>掉的弹药数会随时间自动回复。
+<string>命中伤口或弱点时会爆炸并贯穿部位，<lf>造成高伤害，同时回复龙热槽。<lf><lf>已发射的弹药会随时间自动回复。
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
@@ -1465,10 +1465,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>可于瞄准时使出的特殊垫步。<lf><lf>如果恰好抓住怪物攻击的时机回避，<lf>会衍生为看破回避，提升蓄力阶段，<lf>并回复耐力和巧工箭槽。<lf><lf>如果在更精准的时机成功回避怪物攻击，<lf>将会大幅回复耐力和巧工箭槽。
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
 <string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
@@ -1488,7 +1489,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>装填当前选择的瓶。<lf>装填后选“解除装填”，再按<ICON WP11 PL_ATTACK_00>即可解除。
+<string>装填当前选择的瓶。<lf>装填后选“解除装填”，再按<ICON WP11 PL_ATTACK_00>即可解除。<lf><lf>纳刀时，可通过<ICON WP11 PL_ATTACK_SP><ICON PLUS><ICON WP11 PL_ATTACK_00><lf>在拔刀的同时装填瓶。
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
@@ -1496,13 +1497,13 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>对伤口很有效的射击。<lf>以瞄准线锁定伤口或<REF ActionGuideDataNameText_Wp11_m966116480>时，就能同时向<lf>多个地方发射自动追踪的箭矢。<lf><lf>用瞄准线持续锁定目标会增加箭矢的数量，<lf>锁定至第3阶段时箭矢数最多，命中伤口更<lf>会自动追击。
+<string>对伤口很有效的射击。<lf>瞄准即可锁定多个伤口或<REF ActionGuideDataNameText_Wp11_m966116480>，<lf>发射自动追踪的箭矢。<lf><lf>持续锁定会增加箭矢数量，最多三阶段。<lf>命中伤口更会自动追击，<lf>追击后蓄力阶段提至最高。
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string>装填<REF ActionGuideDataNameText_Wp11_m966116480>或瓶时需要用到的槽。<lf>攻击命中或成功<REF ActionGuideDataNameText_Wp11_2085642240>就会积蓄，装填<lf><REF ActionGuideDataNameText_Wp11_m966116480>或瓶时就会消耗。
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m966116480>和追踪箭
-<string><REF ActionGuideDataNameText_Wp11_m966116480>插在怪物身上后，再射出的箭矢会<lf>自动追踪该处，直至<REF ActionGuideDataNameText_Wp11_m966116480>爆炸。
+<string><REF ActionGuideDataNameText_Wp11_m966116480>插在怪物身上后，<lf>后续箭矢会自动追踪该处，直至<REF ActionGuideDataNameText_Wp11_m966116480>爆炸。<lf><lf>此外，上述状态中即使不蓄力，<lf>射出的箭矢也等同于最大蓄力阶段。<lf>（但实际上蓄力阶段并未提升，<lf>因此仍可输入蓄力指令）
 <string>
 <string>瓶的种类
 <string>装填后会为箭矢添加瓶的效果。<lf><lf><REF Item_IT_677>：增加箭的威力<lf><REF Item_IT_676>：大幅增加箭的威力，但缩短射程<lf><REF Item_IT_678>：箭矢可以贯穿目标<lf><REF RefStatus_0008_002_02>瓶　：赋予<REF RefStatus_0008_002_02>属性<lf><REF RefStatus_0008_002_03>瓶：赋予<REF RefStatus_0008_002_03>属性<lf><REF Item_IT_681>：赋予睡眠属性<lf><REF Item_IT_682>：赋予<REF RefStatus_0008_002_04>属性<lf><REF Item_IT_683>：赋予昏厥和减气效果

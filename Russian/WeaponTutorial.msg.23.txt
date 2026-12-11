@@ -23,7 +23,7 @@
 <string>
 <string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON">, затем <ICON RELEASE> после усиления
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string>Восходящий удар, который позволяет<lf>парировать атаки монстров.<lf><lf>Если этот удар усилить и нанести его<lf>одновременно с атакой монстра, тот<lf>будет отброшен назад, а вы сможете<lf>выполнить добавочный крестовой<lf>удар, нажав <ICON WP00 PL_ATTACK_00>.
+<string>Восходящий удар, который позволяет<lf>парировать атаки монстров.<lf><lf>Если этот удар усилить и нанести его<lf>одновременно с атакой монстра, при<lf>этом отбросив его назад, вы сможете<lf>выполнить добавочный крестовой<lf>удар, нажав <ICON WP00 PL_ATTACK_00>.<lf><lf>Эту атаку также можно провести,<lf>когда ваше оружие убрано, позволяя<lf>вытащить оружие и сразу перейти<lf>к усилению.
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
@@ -33,7 +33,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
 <string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>Размашистый удар, который особенно<lf>эффективен при попадании по ранам.<lf>Задев рану или уязвимое место, вы<lf>нанесёте много урона несколько раз.<lf><lf>Нажмите <ICON WP00 PL_ATTACK_SP_B> во время удара, чтобы<lf>закончить атаку раньше.
+<string>Размашистый удар, который особенно<lf>эффективен при попадании по ранам.<lf>Задев рану или уязвимое место, вы<lf>нанесёте много урона несколько раз,<lf>а выполнив эту атаку в воздухе, вы<lf>обрушите нисходящий удар в падении.<lf><lf>Нажмите <ICON WP00 PL_ATTACK_SP_B> во время удара, чтобы<lf>закончить атаку раньше.<lf><lf>Когда ваше оружие находится в ножнах,<lf>нажмите <ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B><ICON PLUS><ICON WP00 PL_ATTACK_SP><ICON PLUS><ICON WP00 PL_ATTACK_00><ICON PLUS><ICON WP00 PL_ATTACK_01>,<lf>чтобы выполнить «Сфокусированный<lf>удар: прорезание».
 <string>
 <string>Комбо с истинным усиленным ударом
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -75,7 +75,7 @@
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>Эта атака может быть использована,<lf>чтобы выполнить базовое комбо.<lf><lf>Нажмите <ICON WP03 PL_ATTACK_00>, чтобы выполнить удар<lf>сверху, затем снова, чтобы нанести<lf>ещё один удар сверху. Потом ещё раз<lf>нажмите <ICON WP03 PL_ATTACK_00>, чтобы применить дуговой<lf>разрез.<lf><lf>Когда шкала духа становится<lf>красной, все атаки усиливаются.
+<string>Эта атака может быть использована,<lf>чтобы выполнить базовое комбо.<lf><lf>Нажмите <ICON WP03 PL_ATTACK_00>, чтобы выполнить удар<lf>сверху I, затем нажмите снова, чтобы<lf>нанести удар сверху II. Нажмите <ICON WP03 PL_ATTACK_00><lf>ещё раз, чтобы применить дуговой<lf>разрез.<lf><lf>Когда шкала духа становится<lf>красной, все атаки усиливаются.
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string>Нажмите <ICON WP03 PL_ATTACK_01> после выпада, чтобы<lf>выполнить восходящий удар.
@@ -103,8 +103,8 @@
 <string>
 <string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE> (после атаки)
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>Особое действие, которое убирает<lf>оружие в ножны.<lf><lf>После подготовки вы сможете выполнить<lf>удар на выхвате (<ICON WP03 PL_ATTACK_00>) или духовный удар<lf>на выхвате (<ICON WP03 PL_ATTACK_SP>).<lf><lf>Если удар на выхвате достигнет цели,<lf>шкала духа некоторое время будет<lf>заполняться сама. Если духовный удар<lf>на выхвате поразит монстра в момент его<lf>атаки, уровень шкалы духа повысится.
-<string>
+<string><INPUTMSG MsgGUI600200_MR_010>
+<string>Если удар на выхвате достигнет цели,<lf>шкала духа некоторое время будет<lf>заполняться сама. Если духовный удар<lf>на выхвате поразит монстра в момент<lf>его атаки, уровень шкалы духа<lf>повысится на один. Если выполнить<lf>удар при сверкающих ножнах, атака<lf>станет более мощной.
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
 <string>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>Базовое комбо, которое поможет<lf>быстро заполнить шкалу духа.
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>Комбо для повышения уровня шкалы духа
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string>Базовое комбо, которое поможет<lf>повысить уровень шкалы духа.
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> (при шаге назад)
-<string>Нанесите усиленный удар после шага<lf>назад, чтобы получить возможность<lf>высоко подпрыгнуть. Находясь в<lf>воздухе, можно выполнить такие приёмы,<lf>как удар в прыжке или нисходящий удар.
+<string>Нанесите усиленный удар после шага<lf>назад, чтобы высоко подпрыгнуть.<lf>Находясь в воздухе, можно выполнить<lf>такие приёмы, как воздушный удар<lf>или нисходящий удар.<lf><lf>После воздушного удара нажмите<lf><ICON WP01 PL_ATTACK_00>, чтобы совершить удар в прыжке,<lf>или <ICON WP01 PL_ATTACK_01>, чтобы совершить нисходящий<lf>удар.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string><ICON WP01 PL_ATTACK_00> (в прыжке)
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string><ICON WP01 PL_ATTACK_01> (в прыжке)
@@ -219,10 +219,10 @@
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
 <string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string>Вы можете использовать определённые<lf>предметы, не убирая оружие.
+<string>Вы можете использовать определённые<lf>предметы, не убирая оружие.<lf><lf>Во время использования предмета<lf>нажмите <ICON WP01 PL_ATTACK_00>, чтобы выполнить удар<lf>смазанным лезвием. Это позволит вам<lf>атаковать, не прерывая применение<lf>предмета.<lf><lf>Некоторые предметы наносят покрытие<lf>на клинок. Эффект зависит от предмета.
 <string>
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>Колющий удар, который особенно<lf>эффективен при попадании по ранам.<lf>Задев рану или уязвимое место монстра,<lf>нажмите <ICON WP01 PL_ATTACK_00>, чтобы выполнить нисходящий<lf>удар, или <ICON WP01 PL_ATTACK_01> для резкого удара снизу.
+<string>Колющий удар, который особенно<lf>эффективен при попадании по ранам<lf>и может быть выполнен в воздухе.<lf><lf>Попав по ране или уязвимому месту<lf>монстра, нажмите <ICON WP01 PL_ATTACK_00>, чтобы<lf>выполнить нисходящий удар,<lf>или <ICON WP01 PL_ATTACK_01>, чтобы выполнить резкий<lf>удар снизу.
 <string>
 <string>Базовое комбо
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -273,13 +273,13 @@
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>Комбо с усиленным ударом
-<string>После усиленного удара можно выполнить<lf>перечисленные ниже атаки.<lf><lf>– удар в прыжке:<lf>позволяет легко взобраться на монстра;<lf>– нисходящий удар:<lf>наносит урон оглушением;<lf>– пронзающий выпад:<lf>наносит большой урон.
+<string>После усиленного удара можно<lf>выполнить следующие атаки:<lf><lf>– воздушный удар: позволяет<lf>легче взбираться на монстров;<lf>– нисходящий удар: наносит<lf>урон оглушением;<lf>– пронзающий выпад: наносит<lf>большой урон.
 <string>
 <string>
 <string>После попадания
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
@@ -402,11 +402,11 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>Дробящий удар, который можно повторять<lf>после каждого попадания по монстру.<lf><lf>Когда четвёртый удар (большой взрыв IV)<lf>достигнет цели, вы сможете применить<lf>добивающий большой взрыв.<lf><lf>Любой промах приводит к прерыванию<lf>комбо.
+<string>Дробящий удар, который можно<lf>провести несколько раз подряд.<lf><lf>После того как четыре удара попадут<lf>по цели, вы сможете применить<lf>добивающий большой взрыв.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Удерживайте <ICON WP04 PL_ATTACK_SP>, чтобы усилить атаку.<lf>При этом расходуется выносливость.<lf>Всего уровней усиления три, и на<lf>каждом есть свои особенности атаки.<lf><lf>Нажав <ICON WP04 PL_ATTACK_01> во время усиления, вы<lf>выполните усиленный рывок и сможете<lf>уклониться, не теряя заряд усиления.
+<string>Удерживайте <ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">, чтобы усилить атаку.<lf>При этом расходуется выносливость.<lf>Всего уровней усиления три, и на<lf>каждом есть свои особенности атаки.<lf><lf>Нажав <ICON WP04 PL_ATTACK_01> во время усиления, вы<lf>выполните усиленный рывок и сможете<lf>уклониться, не теряя заряд усиления.
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
@@ -417,7 +417,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01> (при 3-м уровне усиления)
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>Когда атака вашего молота усилена<lf>до предела (3 уровень), вы можете<lf>выполнить мощное усиление.<lf>Обрушив удар сразу, вы выполните<lf>мощный мах снизу, а полное мощное<lf>усиление позволит вам высвободить<lf>мощный усиленный удар.
+<string>Когда атака вашего молота усилена<lf>до предела (3-й уровень), вы можете<lf>выполнить мощное усиление.<lf>Обрушив удар сразу, вы выполните<lf>мощный мах снизу, а полное усиление<lf>позволит вам высвободить мощный<lf>усиленный удар.<lf><lf>Вы также можете выполнить мощное<lf>усиление после усиленного или<lf>добивающего большого взрыва.
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
@@ -433,7 +433,7 @@
 <string>Базовое комбо
 <string><ICON WP04 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp04_86757720>
-<string>Простая комбинация ударов.
+<string>Базовое комбо.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m222720992>
 <string><ICON WP04 PL_ATTACK_00>
@@ -463,7 +463,7 @@
 <string>Комбо вращающейся палицы
 <string><REF ActionGuideDataNameText_Wp04_86757720>
 <string><ICON WP04 PL_ATTACK_00>
-<string>Комбо вращающейся палицы
+<string>Комбо с переходом к вращающейся<lf>палице.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01>
@@ -504,7 +504,7 @@
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string>Атака, высвобождающая эффекты<lf>мелодии. Если у вас готово несколько<lf>мелодий, вы исполните их по очереди.<lf>Выбрать мелодию для исполнения<lf>можно с помощью <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00> или <ICON WP05 PL_ATTACK_01>.<lf><lf>При исполнении нескольких мелодий<lf>нажмите <ICON WP05 PL_ATTACK_SP> для удара в такт. Затем<lf>вы сможете сыграть на бис (<ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>),<lf>чтобы усилить эффекты мелодий<lf>и продлить их действие.<lf><lf>Ударяя в такт и играя на бис в момент<lf>активации эффектов мелодии, вы<lf>наносите больше урона от атак.
+<string>При исполнении нескольких мелодий<lf>нажмите <ICON WP05 PL_ATTACK_SP> для удара в такт. Затем<lf>вы сможете сыграть на бис (<ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>),<lf>чтобы усилить эффекты мелодий<lf>и продлить их действие.<lf><lf>Ударяя в такт и играя на бис в момент<lf>активации эффектов мелодии, вы<lf>наносите больше урона.
 <string>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
@@ -513,9 +513,9 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string>Особая атака, создающая эхосферу.<lf>Тип эхосферы зависит от вашего<lf>охотничьего рога.<lf><lf>При создании эхосферы вы можете<lf>добавить до трёх нот при помощи<lf><ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01> или <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>.
+<string>Особая атака, создающая эхосферу.<lf>Тип эхосферы зависит от вашего<lf>охотничьего рога.<lf><lf>При создании эхосферы вы можете<lf>добавить до трёх нот при помощи<lf><ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01> или <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>.<lf><lf>Эхосферу можно создать,<lf>даже когда ваше оружие убрано,<lf>нажав <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>.
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> (с готовой мелодией)
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>В отличие от исполнения композиции,<lf>особые композиции активируют эффект<lf>мелодии, свойственный используемому<lf>охотничьему рогу.<lf><lf>Если вы подготовите эту мелодию,<lf>другие мелодии её не заменят.
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string>Создав эхосферу, вы будете получать<lf>особый эффект мелодии, пока находитесь<lf>в области её действия.<lf><lf>Кроме того, эхосфера будет входить<lf>в резонанс с вашим исполнением<lf>композиций и нотами, нанося урон всем<lf>монстрам поблизости.
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>Особая музыкальная композиция, которая<lf>может парировать атаки монстров.<lf>Наносит большой урон, поэтому может<lf>применяться и как обычная атака.
+<string>Особая музыкальная композиция,<lf>которая может парировать атаки<lf>монстров. Наносит большой урон,<lf>поэтому может применяться и как<lf>обычная атака.<lf><lf>Вы можете заготовить сразу несколько<lf>мелодий.
 <string>
 <string>Уникальное исполнение композиции,<lf>воздействующее несколько раз.<lf>Когда атака попадает по монстру,<lf>также возникает звуковая волна с<lf>пронзающими свойствами, которая<lf>наносит большой добавочный урон.
 <string>
@@ -733,8 +733,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string>Блок, после которого автоматически<lf>проводится контратака. Удерживайте <ICON WP06 PL_ATTACK_SP><lf>или <ICON WP06 PL_ATTACK_01> чтобы усилить его, и если вы<lf>подгадаете верный момент для ответной<lf>атаки, вы выполните двойной ответный<lf>выпад.<lf><lf>Нажав <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE> во время усиления,<lf>вы перейдёте к мощному блоку.<lf>Мощный блок сильно снижает отдачу<lf>от атак за счёт выносливости, пока вы<lf>поддерживаете стойку.
-<string>Контратака, которая следует за мощным<lf>блоком, усиливается в зависимости<lf>от числа заблокированных атак и их силы.
+<string>Блок, после которого автоматически<lf>проводится контратака. Удерживайте<lf><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> или <ICON WP06 merge="PL_ATTACK_01,HOLD_ON"> чтобы усилить его,<lf>и если вы отпустите кнопку в нужный<lf>момент для ответной атаки, вы сможете<lf>выполнить двойной ответный выпад.<lf><lf>Нажав <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE> во время усиления,<lf>вы перейдёте к мощному блоку.<lf>Мощный блок сильно снижает отдачу<lf>от атак за счёт выносливости, пока вы<lf>поддерживаете стойку.
+<string>Контратака, которая следует за мощным<lf>блоком, усиливается в зависимости от<lf>числа последовательно заблокированных<lf>атак и от их силы.
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
 <string>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><ICON WP07 PL_ATTACK_00> (после широкого размаха)
-<string>Атака с применением драконьей пушки.<lf>Часть тела поражается серией<lf>выстрелов, а затем происходит взрыв,<lf>который наносит урон огнём, прожигая<lf>шкуру монстра.
-<string>
+<string>Нажмите <ICON WP07 PL_ATTACK_00>, чтобы выстрелить<lf>из драконьей пушки. Атакованная<lf>часть тела поражается серией<lf>выстрелов, а затем происходит<lf>взрыв, который наносит урон<lf>огнём, прожигая шкуру монстра.<lf><lf>Многократно нажимайте <ICON WP07 merge="PL_ATTACK_01,REPEAT_ON">,<lf>чтобы продолжить выстрел быстрым<lf>драконьим шквалом, использующим<lf>боеприпасы. Когда боеприпасы<lf>кончатся, драконья пушка<lf>произведёт последний взрыв.
+<string>После использования драконьей<lf>пушки или быстрого драконьего<lf>шквала нажмите <ICON WP07 PL_ATTACK_00>, чтобы<lf>продолжить атаку заряжающим<lf>ударом, который перезарядит<lf>боеприпасы и драконью пушку.
 <string><REF ActionGuideDataNameText_Wp07_646080000>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01> (после широкого размаха)
-<string>Атака с применением драконьей пушки,<lf>на которую расходуются все оставшиеся<lf>боеприпасы.<lf><lf>Нажмите <ICON WP07 PL_ATTACK_00> или <ICON WP07 PL_ATTACK_01> после первого<lf>мощного драконьего взрыва, чтобы сразу<lf>же запустить серию мощных драконьих<lf>взрывов.
+<string>Атака с применением драконьего<lf>заряда, на которую расходуются<lf>все оставшиеся боеприпасы.<lf><lf>Нажмите <ICON WP07 PL_ATTACK_00> или <ICON WP07 PL_ATTACK_01> после одного<lf>мощного драконьего взрыва, чтобы<lf>сразу же запустить серию мощных<lf>драконьих взрывов.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,7 +837,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string>Зарядив оружие боеприпасами, вы<lf>выпускаете их все разом. Эта атака<lf>наносит монстру урон огнём и прожигает<lf>его шкуру.
+<string>Зарядив оружие боеприпасами, вы<lf>выпускаете их все разом. Эта атака<lf>производит взрыв, насыщенный<lf>стихией используемого оружия,<lf>который пробивает шкуру монстра.<lf><lf>Время перезарядки существенно<lf>снизится, если провести эту атаку<lf>после идеального блока, иссечения<lf>раны приёмом «Сфокусированный<lf>удар: драконий бур» или после<lf>заряжающего удара.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -849,7 +849,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>Перезарядка боеприпасов и восполнение<lf>боезапаса драконьей пушки. Пока<lf>выполняются эти действия, вы<lf>автоматически блокируете атаки.
+<string>Перезарядка боеприпасов и драконьего<lf>заряда. В процессе перезарядки вы<lf>автоматически блокируете атаки.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01> (при выполнении комбо)
@@ -861,7 +861,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
 <string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>Сверлящая атака, которая особенно<lf>эффективна при попадании по ранам.<lf>Задев рану или уязвимое место монстра,<lf>вы продлите действие атаки и сможете<lf>выстрелить драконьей пушкой.<lf><lf>Чтобы применить драконью пушку<lf>раньше времени, нажмите <ICON WP07 PL_ATTACK_SP_B> во время<lf>этой сверлящей атаки.
+<string>Сверлящая атака, которая особенно<lf>эффективна при попадании по ранам.<lf>Попав по ране или уязвимому месту<lf>монстра, вы продлите действие атаки<lf>и сможете выстрелить драконьим<lf>зарядом.<lf><lf>Чтобы выстрелить драконьим зарядом<lf>раньше, нажмите <ICON WP07 PL_ATTACK_SP_B> во время этой<lf>сверлящей атаки.
 <string>
 <string><REF RefEquipment_SORT_0004>
 <string>Боеприпасы делятся на три типа:<lf>обычные, широкие и длинные.<lf><lf>Обычных в боезапасе больше, чем<lf>других. Широкие повышают урон от<lf>выстрелов и применения Пламени<lf>виверны. Длинные повышают урон<lf>от применения драконьей пушки.
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE> Выкидной топор
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string>Базовое комбо с оружием в режиме топора.<lf>Топор: удар сверху (<ICON WP08 PL_ATTACK_00>) →<lf>топор: удар сбоку (<ICON WP08 PL_ATTACK_00>) →<lf>топор: спиральный удар (<ICON WP08 PL_ATTACK_00>).<lf><lf>Спиральный удар восполнит значительную<lf>часть заряда шкалы переключения.<lf><lf>Выполните удар вперёд (<ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>), чтобы<lf>переместиться вперёд и нанести урон со<lf>среднего расстояния.
+<string>Базовое комбо с оружием в режиме<lf>топора:<lf><ICON WP08 PL_ATTACK_00> Топор: удар сверху →<lf><ICON WP08 PL_ATTACK_00> Топор: двойной удар сбоку →<lf><ICON WP08 PL_ATTACK_00> Топор: спиральный удар.<lf><lf>Спиральный удар восполнит<lf>значительную часть заряда шкалы<lf>переключения.<lf><lf>Выполните удар вперёд в режиме<lf>топора <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>, чтобы нанести<lf>урон со среднего расстояния,<lf>переместившись вперёд.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string>С помощью <ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> можно выполнить серию<lf>неистовых ударов с оружием в режиме<lf>топора. Применив этот удар не менее<lf>двух раз, вы сможете провести тяжёлый<lf>удар (<ICON WP08 PL_ATTACK_00>) в режиме топора, который<lf>активирует силовой режим топора.<lf><lf>Выполните удар вперёд сверху (<ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>),<lf>чтобы переместиться вперёд и нанести<lf>урон с большого расстояния.
+<string>С помощью <ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> можно выполнить<lf>серию неистовых ударов в режиме<lf>топора. Применив этот удар не менее<lf>двух раз, вы сможете провести тяжёлый<lf>удар в режиме топора <ICON WP08 PL_ATTACK_00>, который<lf>активирует силовой режим топора.<lf><lf>После третьего попадания неистовый<lf>удар в режиме топора усиливается,<lf>а также увеличивает урон следующего<lf>тяжёлого удара и метаморф-маха<lf>в режиме топора.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
 <string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>Удар снизу, с помощью которого можно<lf>парировать атаку монстра.<lf><lf>Если этим ударом вам удастся отбросить<lf>монстра, вы сможете нанести добавочный<lf>тяжёлый удар в режиме топора, нажав <ICON WP08 PL_ATTACK_00>,<lf>и перейти в силовой режим топора, или<lf>нанести добавочный метаморф-удар<lf>в режиме топора, нажав <ICON WP08 PL_ATTACK_SP>,<lf>и перейти в режим меча.
+<string>Удар снизу, с помощью которого<lf>можно парировать атаку монстра.<lf>Атаку можно отсрочить, используя<lf><ICON WP08 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP08 merge="PL_ATTACK_01,HOLD_ON">.<lf><lf>Если этим ударом вам удастся<lf>отбросить монстра, вы сможете<lf>нанести добавочный тяжёлый удар<lf>в режиме топора, нажав <ICON WP08 PL_ATTACK_00>, и перейти<lf>в силовой режим топора, или нанести<lf>добавочный метаморф-удар в режиме<lf>топора, нажав <ICON WP08 PL_ATTACK_SP>, и перейти в режим<lf>меча.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><ICON WP08 PL_ATTACK_00> (после идеального парирования)
@@ -1013,7 +1013,7 @@
 <string><ICON WP08 PL_ATTACK_00>
 <string>Базовое комбо для заполнения шкалы<lf>переключения в режиме топора.<lf><lf>Нажмите <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>, чтобы начать комбо<lf>с удара вперёд, или <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>, чтобы<lf>начать его с удара вперёд сверху.<lf><lf>Учитывайте, где находитесь, и выбирайте<lf>атаку исходя из расстояния до цели.
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string>Топор: двойной удар сбоку
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1078,10 +1078,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Оборонительный приём со щитом. Если<lf>поставить блок непосредственно перед<lf>ударом, получится идеальный блок.<lf><lf>Нажмите <ICON WP09 PL_ATTACK_00> после идеального блока,<lf>чтобы выполнить зверский взмах топором.
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><ICON WP09 PL_ATTACK_00> (после идеального блока)
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
 <string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
@@ -1096,8 +1096,8 @@
 <string>Расходуя склянки, вы наделяете свой щит<lf>стихийным усилением. Оно укрепляет ваш<lf>блок и позволяет применить сверхмощный<lf>стихийный разряд в режиме топора.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> (во время усиления)
-<string>Усиление меча силового клинка после<lf>стихийного усиления. Пока действует,<lf>меч не отскакивает от шкуры монстров.
+<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> (при заряде стихийного усиления)
+<string>Усиление меча силового клинка после<lf>стихийного усиления. Пока действует<lf>усиление, меч не отскакивает от шкуры<lf>монстров.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
 <string><INPUTMSG MsgGUI600200_01_025>
@@ -1117,8 +1117,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
 <string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>В режиме топора от мощного стихийного<lf>разряда можно перейти к добавочному<lf>мощному стихийному разряду с помощью <ICON WP09 PL_ATTACK_01>.<lf><lf>Удерживайте <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> или <ICON WP09 PL_ATTACK_01> в силовом<lf>режиме топора, чтобы нанести огромный<lf>урон множеством попаданий.<lf><lf>Нажмите <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> (со стихийным усилением),<lf>чтобы выполнить сверхмощный стихийный<lf>разряд, или <ICON WP09 PL_ATTACK_SP> (при подготовке мощного<lf>стихийного разряда), чтобы выполнить<lf>круговой режущий удар, который также<lf>активирует стихийное усиление.
-<string>
+<string>В режиме топора от мощного<lf>стихийного разряда можно перейти<lf>к добавочному мощному стихийному<lf>разряду с помощью <ICON WP09 PL_ATTACK_01>.<lf><lf>Удерживайте <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> или <ICON WP09 PL_ATTACK_01><lf>в силовом режиме топора, чтобы<lf>нанести огромный урон множеством<lf>попаданий. Нажмите <ICON WP09 PL_ATTACK_01>, чтобы<lf>выполнить добавочный мощный<lf>стихийный разряд, который может<lf>парировать атаки. Вы также можете<lf>отсрочить этот удар, используя <ICON WP09 merge="PL_ATTACK_01,HOLD_ON">.
+<string>Нажмите <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> со стихийным<lf>усилением, чтобы выполнить<lf>сверхмощный стихийный разряд<lf>в режиме топора. При подготовке<lf>мощного стихийного разряда<lf>нажмите <ICON WP09 PL_ATTACK_SP>, чтобы выполнить<lf>стихийный круговой удар, который<lf>активирует стихийное усиление.
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
 <string>Атака для переключения вашего оружия<lf>из режима топора в режим меча.
@@ -1212,7 +1212,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_816598592>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
-<string>Вы приказываете кинсекту атаковать<lf>отмеченную прицелом часть тела<lf>монстра, чтобы собрать экстракт.<lf><lf>Удерживайте <ICON WP10 PL_ATTACK_SP> для отображения<lf>прицела. Нажмите <ICON WP10 PL_ATTACK_SP>, чтобы отметить<lf>цель.
+<string>Вы приказываете кинсекту атаковать<lf>отмеченную прицелом часть тела<lf>монстра, чтобы собрать экстракт.<lf><lf>Удерживайте <ICON WP10 PL_ATTACK_SP> для отображения<lf>прицела. Нажмите <ICON WP10 PL_ATTACK_SP>, чтобы<lf>отметить цель.<lf><lf>Пока кинсект неподвижно остаётся<lf>в воздухе, он усиливается. Проведя<lf>сбор экстракта ещё раз, вы совершите<lf>более мощную атаку.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
@@ -1225,9 +1225,9 @@
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01> (когда кинсект в полёте)
 <string>Вы приказываете кинсекту вернуться.<lf>Собранные им экстракты сделают вас<lf>сильнее.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string>Кинсект: отметка цели I
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Отметив цель, вы прикажете кинсекту<lf>атаковать определённую часть тела<lf>монстра.<lf><lf>Атакуя отмеченную цель, ваш кинсект<lf>создаёт облака пыльцы.
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
 <string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
@@ -1248,11 +1248,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>Колющий удар, который особенно<lf>эффективен при попадании по ранам.<lf><lf>Если задеть рану или уязвимое место<lf>монстра, ваш кинсект пронзит его<lf>насквозь и во время движения соберёт<lf>экстракты трёх видов: красный, белый<lf>и оранжевый.
+<string>Колющий удар, который особенно<lf>эффективен при попадании по ранам<lf>и может быть выполнен в воздухе.<lf><lf>Попав по ране или уязвимому месту,<lf>ваш кинсект пронзит монстра насквозь<lf>и соберёт экстракты трёх цветов:<lf>красный, белый и оранжевый.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON"> (с красным экстрактом)
-<string>Собрав красный экстракт, удерживайте<lf><ICON WP10 PL_ATTACK_01> для усиления, а затем отпустите на<lf>земле (для нисходящего удара) или<lf>в воздухе (для нисходящего выпада).<lf>Вы можете выполнить эти приёмы с<lf>помощью <ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>. Усиление также<lf>можно сохранять во время других атак.<lf><lf>Нажмите <ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> (при трёх экстрактах)<lf>после нисходящего удара или выпада,<lf>чтобы выполнить мощное добивание.<lf>Добивание расходует все три экстракта,<lf>но кинсект тут же восполнит запасы,<lf>собрав экстракт при добивании.
+<string>Собрав красный экстракт, удерживайте<lf><ICON WP10 PL_ATTACK_01> для усиления, которое будет<lf>сохраняться даже при выполнении<lf>других действий. Отпустите <ICON WP10 PL_ATTACK_01> через<lf>некоторое время, чтобы совершить<lf>нисходящий удар (на земле) или<lf>нисходящий выпад (в воздухе).<lf><lf>К этим приёмам можно перейти и<lf>после других атак. Их также можно<lf>выполнить с помощью <ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01> без<lf>предварительного усиления.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
@@ -1267,14 +1267,14 @@
 <string>Когда вы атакуете в режиме фокусировки<lf>(используя <ICON WP10 PL_AIM>), ваш кинсект также<lf>нападает на монстра и собирает<lf>экстракты.<lf><lf>Траектория полёта кинсекта зависит<lf>от ваших атак.
 <string>
 <string><REF RefStatus_0008_002_00>
-<string>Атакуя отмеченную часть тела монстра,<lf>кинсект выбрасывает в воздух облако<lf>пыльцы. Попадание по такому облаку<lf>задействует один из эффектов пыльцы<lf>в зависимости от её типа.<lf><COLOR preset="TXT_Accent">Взрывная</COLOR>: накопление эффекта взрыва.<lf><COLOR preset="TXT_Accent">Ядовитая</COLOR>: накопление эффекта<lf>отравления.<lf><COLOR preset="TXT_Accent">Парализующая</COLOR>: накопление эффекта<lf>паралича.<lf><COLOR preset="TXT_Accent">Целебная</COLOR>: восполнение небольшой части<lf>вашего здоровья.
-<string>
+<string>Атакуя отмеченную часть тела<lf>монстра, кинсект выбрасывает<lf>в воздух облако пыльцы.<lf><lf>Чтобы задействовать различные<lf>эффекты этой пыльцы, взорвите<lf>облако, проведя удар сверху, удар-<lf>торнадо или обратный удар-торнадо.<lf>Применив несколько разных типов<lf>пыльцы одновременно, вы усилите<lf>эффекты.
+<string><COLOR preset="TXT_Accent">Взрыв</COLOR>: накапливает эффект взрыва.<lf><COLOR preset="TXT_Accent">Отравление</COLOR>: накапливает эффект<lf>отравления.<lf><COLOR preset="TXT_Accent">Паралич</COLOR>: накапливает эффект паралича.<lf><COLOR preset="TXT_Accent">Восстановление</COLOR>: восполняет небольшую<lf>часть запаса здоровья.
 <string>Экстракты
 <string>Вещество, извлекаемое из тела монстров.<lf>Существуют экстракты четырёх видов:<lf>красный, белый, оранжевый и зелёный.<lf>Цвет зависит от монстра и части тела.<lf><lf>Чтобы использовать собранный экстракт,<lf>нужно отозвать кинсекта. Экстракт<lf>каждого цвета даёт свой эффект.<lf>Применяя экстракты сразу нескольких<lf>цветов, можно получать другие эффекты.<lf>Через некоторое время действие<lf>экстрактов заканчивается.
 <string>
 <string>Эффекты экстрактов
-<string>Эффект экстракта зависит от его цвета.<lf>Сочетая экстракты разных цветов, вы<lf>можете получать другие эффекты.<lf><lf><COLOR preset="TXT_Accent">Красный</COLOR> позволяет усиливать атаки (<ICON WP10 PL_ATTACK_01>).<lf><COLOR preset="TXT_Accent">Белый</COLOR> повышает скорость движения<lf>и высоту прыжков. <COLOR preset="TXT_Accent">Оранжевый</COLOR> защищает<lf>от отбрасывания (если оружие в руках).<lf><COLOR preset="TXT_Accent">Красный с белым</COLOR> увеличивает атаку.<lf><COLOR preset="TXT_Accent">Белый с оранжевым</COLOR> увеличивает защиту.<lf><COLOR preset="TXT_Accent">Красный с белым и оранжевым</COLOR> меняет<lf>некоторые атаки, защищает от давления<lf>ветра, сотрясения земли и рёва, а также<lf>дополнительно увеличивает атаку.
-<string>
+<string>Эффект экстракта зависит от его цвета.<lf>Сочетая экстракты разных цветов,<lf>вы будете получать новые эффекты.
+<string><COLOR preset="TXT_Accent">Красный</COLOR> позволяет усиливать атаки<lf>с помощью <ICON WP10 PL_ATTACK_01>.<lf><COLOR preset="TXT_Accent">Белый</COLOR> повышает скорость движения<lf>и высоту прыжков.<lf><COLOR preset="TXT_Accent">Оранжевый</COLOR> защищает от отбрасывания,<lf>когда вы держите оружие в руках.<lf><COLOR preset="TXT_Accent">Зелёный</COLOR> восстанавливает здоровье.<lf><COLOR preset="TXT_Accent">Красный с белым</COLOR> увеличивает атаку.<lf><COLOR preset="TXT_Accent">Белый с оранжевым</COLOR> увеличивает защиту.<lf><COLOR preset="TXT_Accent">Красный с белым и оранжевым</COLOR> меняет<lf>некоторые атаки, защищает от давления<lf>ветра, сотрясения земли и рёва, а также<lf>дополнительно увеличивает атаку.
 <string>Базовое комбо
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
 <string><ICON WP10 PL_ATTACK_00>
@@ -1290,15 +1290,15 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Комбо с пыльцой кинсекта
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Комбо, во время которого вы отмечаете<lf>цель для своего кинсекта и уклоняетесь<lf>назад, а затем продвигаетесь вперёд,<lf>взрывая оставленное им облако пыльцы.<lf><lf>Далее можно провести другие атаки.
+<string>Комбо, во время которого вы<lf>отмечаете цель для своего кинсекта,<lf>а затем проводите удар, взрывая<lf>оставленное им облако пыльцы.
 <string>
-<string>Прыжок назад с опорой
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Комбо в воздухе
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
@@ -1317,10 +1317,10 @@
 <string>Мощное комбо, на которое расходуются<lf>все три экстракта.<lf><lf>Вы можете добавить к комбо с кинсектом<lf>удар в рывке до момента применения<lf>удара-торнадо.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
@@ -1340,7 +1340,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><ICON WP13 PL_ATTACK_01> (после выстрела)
-<string>В режиме фокусировки нажмите <ICON WP13 PL_ATTACK_01><lf>после выстрела, чтобы произвести<lf>преследующий выстрел. Это более<lf>сильная атака, которая восполняет<lf>шкалу быстрой стрельбы эффективнее,<lf>чем обычные выстрелы.<lf><lf>Преследующий выстрел нельзя<lf>совершить после сфокусированного<lf>взрыва или выстрела особыми<lf>снарядами.
+<string>В режиме фокусировки нажмите <ICON WP13 PL_ATTACK_01><lf>после выстрела, чтобы произвести<lf>преследующий выстрел. Это более<lf>сильная атака, которая восполняет<lf>шкалу быстрой стрельбы эффективнее,<lf>чем обычные выстрелы.<lf><lf>Преследующий выстрел нельзя<lf>совершить после выстрела особыми<lf>снарядами или сфокусированного<lf>взрыва.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
@@ -1348,11 +1348,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>Позволяет перевести оружие в режим<lf>быстрой стрельбы и вести огонь<lf>снарядами определённых типов.<lf><lf>Чтобы вернуться в обычный режим,<lf>нажмите <ICON WP13 PL_ATTACK_01>.
+<string>Позволяет перевести оружие в режим<lf>быстрой стрельбы и вести огонь<lf>снарядами определённых типов.<lf><lf>Чтобы вернуться в обычный режим,<lf>нажмите <ICON WP13 PL_ATTACK_01>.<lf><lf>Нажмите <ICON WP13 PL_ATTACK_SP><ICON PLUS><ICON WP13 PL_ATTACK_01> или <ICON WP13 PL_ATTACK_00><ICON PLUS><ICON WP13 PL_ATTACK_01><lf>когда лукорудие убрано, чтобы<lf>взять его в руки и сразу перевести<lf>в режим быстрой стрельбы.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string>Использовать выбранные особые снаряды.<lf><lf>Вы можете применить взрыв виверны или<lf>зарядить клейкие снаряды и пустить их<lf>в ход с помощью <ICON WP13 PL_ATTACK_SP>.
+<string>Вы используете выбранные особые<lf>снаряды.<lf><lf>Вы можете применить взрыв виверны<lf>или зарядить клейкие снаряды<lf>и пустить их в ход с помощью <ICON WP13 PL_ATTACK_SP>.<lf><lf>Контрвыстрел виверны может<lf>парировать атаки.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
@@ -1384,7 +1384,7 @@
 <string>Вы устанавливаете бомбу, которая<lf>взрывается, если в неё попасть.<lf>Запас этих бомб восполняется<lf>со временем.
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>Зарядив снаряды особого типа,<lf>которые приклеиваются к телу<lf>монстра, нажмите <ICON WP13 PL_ATTACK_SP>, чтобы<lf>выстрелить. Атакуйте прилипший<lf>снаряд, чтобы увеличить урон<lf>от последующего взрыва.<lf><lf>Запас таких снарядов восполняется<lf>со временем.
+<string>Зарядив клейкие снаряды, нажмите <ICON WP13 PL_ATTACK_SP>,<lf>чтобы выстрелить. Это особый тип<lf>боеприпасов, приклеивающихся к телу<lf>монстра.<lf><lf>Атакуйте прилипший снаряд, чтобы<lf>увеличить урон от его взрыва.<lf>Этот взрыв также пополнит шкалу<lf>быстрой стрельбы.<lf><lf>Запас снарядов восполняется<lf>со временем.
 <string>
 <string><ICON WP_HEAVYBOWGUN> Тяжёлое лукорудие
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,14 +1400,14 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string>Позволяет пополнить запас снарядов<lf>выбранного типа. Чтобы пополнить<lf>запас всех снарядов по порядку,<lf>используйте <ICON WP12 merge="PL_ATTACK_00,HOLD_ON">.
+<string>Перезаряжает снаряды выбранного типа.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string>Позволяет перевести оружие в режим<lf>воспламенения и использовать особые<lf>снаряды.<lf><lf>Чтобы вернуться в обычный режим,<lf>нажмите <ICON WP12 PL_ATTACK_01>.
+<string>Позволяет перевести оружие<lf>в режим воспламенения и вести<lf>огонь особыми снарядами.<lf><lf>Чтобы вернуться в обычный режим,<lf>нажмите <ICON WP12 PL_ATTACK_01>.<lf><lf>Нажмите <ICON WP12 PL_ATTACK_SP><ICON PLUS><ICON WP12 PL_ATTACK_01> или <ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01><lf>когда лукорудие убрано, чтобы<lf>взять его в руки и сразу перевести<lf>в режим воспламенения.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01>
 <string>Блок тяжёлым лукорудием.<lf><lf>Если блокировать атаку в нужный<lf>момент, получится идеальный блок,<lf>после которого можно выполнить<lf>особый шаг в сторону.<lf><lf>В определённой стойке блок ставится<lf>автоматически.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
@@ -1428,13 +1428,13 @@
 <string>Особые снаряды, которые применяются<lf>для стрельбы в режиме воспламенения.<lf><lf>С каждым попаданием всё сильнее<lf>пробивают шкуру монстра, что повышает<lf>наносимый ими урон.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string>Особые снаряды, которые применяются<lf>для стрельбы в режиме воспламенения.<lf><lf>Позволяют атаковать с ближней<lf>дистанции и парировать атаки монстров.<lf>Чтобы увеличить мощь выстрелов,<lf>удерживайте <ICON WP12 PL_ATTACK_00>.
+<string>Особые снаряды, которые применяются<lf>для стрельбы в режиме воспламенения.<lf><lf>Позволяют атаковать на ближней<lf>дистанции и парировать атаки.<lf>Чтобы увеличить мощь выстрелов,<lf>удерживайте <ICON WP12 merge="PL_ATTACK_00,HOLD_ON">.<lf><lf>Успешно парировав атаку монстра,<lf>вы восполните шкалу воспламенения.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
-<string>Особые снаряды, которые применяются<lf>для стрельбы в режиме воспламенения.<lf><lf>Позволяют атаковать со средней<lf>дистанции и имеют широкую область<lf>поражения.
+<string>Особые снаряды, которые применяются<lf>для стрельбы в режиме воспламенения.<lf>Вы выпустите снаряд средней дальности,<lf>поражающий широкую область.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>Попадите по ране или уязвимому месту<lf>монстра, чтобы вызвать проникающий<lf>взрыв, который нанесёт монстру<lf>значительный урон.<lf><lf>Запас этих снарядов восполняется<lf>со временем.
+<string>Попадите по ране или уязвимому месту<lf>монстра, чтобы вызвать проникающий<lf>взрыв, который нанесёт монстру<lf>значительный урон и пополнит шкалу<lf>воспламенения.<lf><lf>Запас этих снарядов восполняется<lf>со временем.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
@@ -1465,10 +1465,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>Особый шаг, который можно сделать<lf>во время прицеливания.<lf><lf>Сделав шаг точно в момент атаки<lf>монстра, вы совершите интуитивное<lf>уклонение. Это повысит уровень<lf>усиления, восстановит запас<lf>выносливости и пополнит шкалу<lf>подготовки стрелы.<lf><lf>Идеально выполненное интуитивное<lf>уклонение восстановит ещё больше<lf>выносливости и сильнее пополнит<lf>шкалу подготовки стрелы.
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
 <string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
@@ -1488,7 +1489,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>Нанести выбранное покрытие.<lf><lf>Чтобы стереть покрытие с оружия,<lf>откройте меню покрытий и нажмите <ICON WP11 PL_ATTACK_00>.
+<string>Нанести выбранное покрытие.<lf><lf>Чтобы стереть покрытие с оружия,<lf>откройте меню покрытий, выберите<lf>«Убрать» и нажмите <ICON WP11 PL_ATTACK_00>.<lf><lf>Нажмите <ICON WP11 PL_ATTACK_SP><ICON PLUS><ICON WP11 PL_ATTACK_00>, когда лук убран,<lf>чтобы взять его в руки, одновременно<lf>нанеся выбранное покрытие.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
@@ -1496,13 +1497,13 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>Атака, которая особенно эффективна<lf>при попадании по ранам. Прицельтесь<lf>в рану или маячок, чтобы пустить<lf>наводящуюся стрелу, которая поразит<lf>несколько точек на теле монстра.<lf><lf>Выстрел можно усилить до 3-го уровня.<lf>С уровнем усиления растёт число<lf>выпускаемых стрел. После попадания по<lf>ране можно выполнить добавочную атаку.
+<string>Атака, которая особенно эффективна<lf>при попадании по ранам. Прицельтесь<lf>в рану или маячок, чтобы пустить<lf>наводящуюся стрелу, которая поразит<lf>несколько точек на теле монстра.<lf><lf>Усильте выстрел вплоть до третьего<lf>уровня, чтобы увеличить число<lf>выпускаемых стрел, и попадите по<lf>ране, чтобы провести добавочную<lf>атаку. После попадания добавочной<lf>атакой уровень усиления будет<lf>самым высоким.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string>Шкала для подготовки маячков<lf>и нанесения покрытий.<lf><lf>Попадая по монстру и выполняя<lf>интуитивное уклонение, вы заполняете<lf>шкалу. При подготовке маячка и<lf>нанесении покрытия заряд расходуется.
 <string>
 <string>Маячок и наводящиеся стрелы
-<string>После запуска маячка стрелы будут<lf>наводиться на него до тех пор, пока<lf>он не взорвётся.
+<string>После запуска маячка стрелы будут<lf>наводиться на него. Через некоторое<lf>время маячок взорвётся, и эффект<lf>самонаведения исчезнет.<lf><lf>Пока маячок активен, выстрелы<lf>автоматически усиливаются до уровня,<lf>близкого к максимальному, однако вы<lf>по-прежнему можете их усиливать.
 <string>
 <string>Типы покрытий
 <string>Покрытия наделяют стрелы определёнными<lf>дополнительными свойствами.<lf><lf>Силовое покрытие: повышает урон от стрел.<lf>Покрытие ближнего боя: уменьшает<lf>дальность полёта стрел, но повышает урон.<lf>Пронзающее покрытие: даёт проникающий<lf>эффект.<lf>Ядовитое покрытие: отравляет монстров.<lf>Парализующее покрытие: вызывает паралич.<lf>Усыпляющее покрытие: вызывает сон.<lf>Взрывное покрытие: даёт эффект взрыва.<lf>Покрытие усталости: оглушает и изматывает.

@@ -1,0 +1,380 @@
+﻿<string>Position du curseur pour l'obtention d'objets
+<string>Définir la position par défaut du curseur<lf>quand vous récupérez des objets à l'écran<lf>des résultats ou des récompenses.
+<string>Type 1
+<string>Par défaut, place le curseur sur les objets.
+<string>Type 2
+<string><PLATMSG MsgGUI030100_MR_001_01_Help>
+<string>Par défaut, place le curseur de manière à<lf>recevoir tous les objets.
+<string>Passer les cinématiques récurrentes
+<string>Choisir de passer ou non les cinématiques récurrentes,<lf>comme la fabrication d'équipement ou les repas.
+<string>Non
+<string>Ne pas passer automatiquement<lf>les cinématiques récurrentes.
+<string>Oui
+<string>Passer automatiquement<lf>les cinématiques récurrentes.
+<string>Prochain monstre cible
+<string>Sélectionner le prochain monstre ciblé en appuyant<lf>sur <ICON PL_CAMERA_LOCK_CHANGE> quand vous cessez manuellement de cibler<lf>un monstre en maintenant <ICON PL_CAMERA_LOCK_CHANGE> ou en utilisant <ICON PL_DUMMY_CAMERA>.
+<string>Type 1
+<string>Quand plusieurs cibles de quête sont<lf>présentes, le monstre que vous cessez<lf>de cibler sera la prochaine cible.
+<string>Type 2
+<string>Quand plusieurs cibles de quête sont<lf>présentes, le monstre le plus proche<lf>de vous sera la prochaine cible.
+<string>Jauge d'ignition
+<string>Vol plané automatique du Seikret
+<string>Définir si votre Seikret se met automatiquement<lf>à planer lorsqu'il saute dans un vent ascendant.
+<string>Oui
+<string>Votre Seikret plane automatiquement lorsqu'il<lf>saute dans un vent ascendant.
+<string>Non
+<string>Votre Seikret ne plane pas automatiquement en<lf>sautant dans un vent ascendant quand vous le<lf>contrôlez manuellement.
+<string>Paramètres d'approvisionnement du Seikret
+<string>Sélectionner la manière dont les objets<lf>sont récupérés.
+<string>Type 1
+<string><PLATMSG MsgGUI030100_MR_006_00_Help>
+<string><COLOR preset="TXT_Accent">Appuyer</COLOR> sur la touche pour recevoir<lf>des fournitures ouvre l'écran du matériel.<lf><COLOR preset="TXT_Accent">Maintenir</COLOR> la touche vous permet de recevoir<lf>les objets sans ouvrir l'écran du matériel.
+<string>Type 2
+<string><PLATMSG MsgGUI030100_MR_006_01_Help>
+<string><COLOR preset="TXT_Accent">Maintenir</COLOR> la touche pour recevoir<lf>des fournitures ouvre l'écran du matériel.<lf><COLOR preset="TXT_Accent">Appuyer</COLOR> sur la touche vous permet de recevoir<lf>les objets sans ouvrir l'écran du matériel.
+<string>Vol plané auto selon l'environnement
+<string>Définir si votre Seikret se met automatiquement<lf>à planer lorsqu'il saute de certains types de terrain.
+<string>Oui
+<string>Votre Seikret plane automatiquement lorsqu'il<lf>saute d'un terrain en hauteur.
+<string>Non
+<string>Votre Seikret ne plane pas automatiquement,<lf>quel que soit le terrain.
+<string>Accessoires des autres joueurs
+<string>Afficher ou non les accessoires des autres<lf>joueurs sur le terrain.<lf><COLOR preset="TXT_Accent">*Ceci n'affecte pas votre personnage.</COLOR>
+<string>Afficher
+<string>Afficher les accessoires des autres joueurs<lf>sur le terrain.
+<string>Ne pas afficher
+<string>Ne pas afficher les accessoires des autres<lf>joueurs sur le terrain.
+<string>Affichage de la jauge d'artilleur
+<string>Afficher ou non la jauge de tir rapide du<lf>fusarbalète léger, la jauge de Combustion<lf>du fusarbalète lourd ou la jauge de flèche<lf>spéciale de l'arc.
+<string>Toujours afficher
+<string>Toujours afficher toutes les jauges sous<lf>le réticule de visée.
+<string>Ne pas afficher
+<string>Arc :<lf>N'affiche pas la jauge de flèche spéciale sous<lf>le réticule. L'affiche seulement au-dessus de<lf>la barre de munitions/fioles.<lf><lf>Fusarbalète lourd/léger :<lf>N'affiche aucune jauge sous le réticule. Les affiche<lf>seulement au-dessus de la barre de munitions/fioles.<lf><COLOR preset="TXT_Accent">*Les jauges propres aux modes Combustion et<lf>Tir rapide seront tout de même affichées.</COLOR>
+<string>Recharger en dégainant l'arme
+<string>Définir si votre fusarbalète doit recharger<lf>lorsque vous le dégainez avec <ICON RA PL_WEAPON_ON>.
+<string>Recharger
+<string>Recharger votre fusarbalète lorsque vous<lf>le dégainez avec <ICON RA PL_WEAPON_ON>.
+<string>Ne pas recharger
+<string>Ne pas recharger votre fusarbalète lorsque<lf>vous le dégainez avec <ICON RA PL_WEAPON_ON>.
+<string>Commandes : obus à fragmentation
+<string>Régler les commandes des obus<lf>à fragmentation du fusarbalète.
+<string><INPUTMSG MsgGUI030100_MR_011_00>
+<string><ICON RA PL_AIM>
+<string><ICON RA PL_AIM_SHOOTING>
+<string><INPUTMSG MsgGUI030100_MR_011_00_Help>
+<string>Maintenir <ICON RA PL_AIM> : se mettre en position de tir
+<string>Maintenir <ICON RA PL_AIM_SHOOTING> : se mettre en position de tir
+<string><ICON RA merge="PL_ATTACK_SP,HOLD_ON">
+<string>Maintenir <ICON RA merge="PL_ATTACK_SP,HOLD_ON"> : se mettre en position de tir
+<string>Changement d'arme (Seikret)
+<string>Définir le changement d'arme.
+<string>Type 1
+<string><PLATMSG MsgGUI030100_MR_012_00_Help>
+<string><COLOR preset="TXT_Accent">Appuyer</COLOR> sur la touche de changement d'arme<lf>vous permet de chevaucher votre Seikret et de<lf>changer d'arme.<lf><lf><COLOR preset="TXT_Accent">Maintenir</COLOR> la touche de changement d'arme<lf>vous permet de changer d'arme sans chevaucher<lf>votre Seikret.
+<string>Type 2
+<string><PLATMSG MsgGUI030100_MR_012_01_Help>
+<string><COLOR preset="TXT_Accent">Appuyer</COLOR> sur la touche de changement d'arme<lf>vous permet de changer d'arme sans chevaucher<lf>votre Seikret.<lf><lf><COLOR preset="TXT_Accent">Maintenir</COLOR> la touche de changement d'arme vous<lf>permet de chevaucher votre Seikret et de changer<lf>d'arme.
+<string>Type 3
+<string><PLATMSG MsgGUI030100_MR_012_02_Help>
+<string><COLOR preset="TXT_Accent">Appuyer</COLOR> sur la touche de changement d'arme<lf>vous permet de chevaucher votre Seikret et<lf>de changer d'arme.<lf><lf><COLOR preset="TXT_Accent">*Maintenir la touche n'a aucun effet.</COLOR>
+<string>Type 4
+<string><PLATMSG MsgGUI030100_MR_012_03_Help>
+<string><COLOR preset="TXT_Accent">Appuyer</COLOR> sur la touche de changement d'arme<lf>vous permet de changer d'arme sans chevaucher<lf>votre Seikret.<lf><lf><COLOR preset="TXT_Accent">*Maintenir la touche n'a aucun effet.</COLOR>
+<string>Commandes du vol plané accéléré
+<string><PLATMSG MsgGUI030100_MR_013_Help>
+<string>Régler les commandes du vol plané accéléré.<lf><COLOR preset="TXT_Accent">*Manette</COLOR>
+<string>Type 1
+<string>En planant, maintenir <ICON PAD PL_PT_MAX_SPEED> ou appuyer<lf>sur <ICON PAD PL_PT_TOGGLE_DASH> active le vol plané accéléré.
+<string>Type 2
+<string>En planant, maintenir <ICON PAD PL_PT_MAX_SPEED>, appuyer sur <ICON PAD PL_PT_TOGGLE_DASH><lf>ou incliner <ICON PAD PL_DUMMY_MOVE> dans la direction où regarde<lf>votre Seikret active le vol plané accéléré.
+<string>Type 3
+<string>En planant, incliner <ICON PAD PL_DUMMY_MOVE> dans la direction où<lf>regarde votre Seikret active le vol plané accéléré.
+<string>Commandes du vol plané accéléré
+<string>Régler les commandes du vol plané accéléré.<lf><COLOR preset="TXT_Accent">*Clavier</COLOR>
+<string>Type 1
+<string>En planant, maintenir <ICON MKB PL_PT_MAX_SPEED> ou appuyer<lf>une fois sur la touche de sprint définie dans<lf>les commandes du Seikret (Configuration<lf>du clavier) active le vol plané accéléré.
+<string>Type 2
+<string>En planant, maintenir <ICON MKB PL_PT_MAX_SPEED>, appuyer une fois sur<lf>la touche de sprint définie dans les commandes<lf>du Seikret (Configuration du clavier) ou utiliser<lf><ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT> dans la direction où regarde votre<lf>Seikret active le vol plané accéléré.
+<string>Type 3
+<string>En planant, utiliser <ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT> dans la direction<lf>où regarde votre Seikret active le vol plané accéléré.
+<string>Commandes de surcharge
+<string>Régler les commandes de la surcharge et<lf>du rechargement général du fusarbalète lourd.
+<string>Type 1
+<string><INPUTMSG MsgGUI030100_MR_015_00_Help>
+<string>Maintenir <ICON WP12 PL_ATTACK_00> : recharger toutes les munitions<lf>Maintenir <ICON WP12 PL_AIM><ICON PLUS><ICON WP12 PL_ATTACK_00> : surcharge
+<string>Maintenir <ICON WP12 PL_ATTACK_00> : recharger toutes les munitions<lf>Maintenir <ICON WP12 PL_AIM_SHOOTING><ICON PLUS><ICON WP12 PL_ATTACK_00> : surcharge
+<string>Type 2
+<string><INPUTMSG MsgGUI030100_MR_015_01_Help>
+<string>Maintenir <ICON WP12 PL_ATTACK_00> : surcharge<lf>Maintenir <ICON WP12 PL_AIM><ICON PLUS><ICON WP12 PL_ATTACK_00> : recharger toutes les munitions
+<string>Maintenir <ICON WP12 PL_ATTACK_00> : surcharge<lf>Maintenir <ICON WP12 PL_AIM_SHOOTING><ICON PLUS><ICON WP12 PL_ATTACK_00> : recharger toutes les munitions
+<string>Type 3
+<string><INPUTMSG MsgGUI030100_MR_015_02_Help>
+<string>Maintenir <ICON WP12 PL_ATTACK_00> ou maintenir <ICON WP12 PL_AIM><ICON PLUS><ICON WP12 PL_ATTACK_00> : surcharge
+<string>Maintenir <ICON WP12 PL_ATTACK_00> ou maintenir <ICON WP12 PL_AIM_SHOOTING><ICON PLUS><ICON WP12 PL_ATTACK_00> : surcharge
+<string>Notifications de demande d'ami de chasse
+<string>Définir vos préférences en matière de demandes<lf>d'ami de chasse.<lf><COLOR preset="TXT_Accent">*Les demandes d'ami de chasse seront visibles<lf>dans la liste de notifications dans tous les cas.</COLOR>
+<string>Toujours afficher
+<string>Afficher une notification quand vous<lf>recevez une demande d'ami de chasse.
+<string>Pas pendant les quêtes
+<string>Afficher une notification quand<lf>vous recevez une demande d'ami de<lf>chasse, mais pas pendant les quêtes.
+<string>Ne pas afficher
+<string>Ne pas afficher les notifications<lf>de demande d'ami de chasse.
+<string>Notifications de suivi
+<string>Définir vos préférences en matière de notifications de suivi.<lf><COLOR preset="TXT_Accent">*Ce paramètre n'empêche pas que l'on vous suive.</COLOR>
+<string>Toujours afficher
+<string>Afficher une notification lorsqu'un joueur<lf>vous suit.
+<string>Pas pendant les quêtes
+<string>Afficher une notification lorsqu'un joueur<lf>vous suit, mais pas pendant les quêtes.
+<string>Ne pas afficher
+<string>Ne pas afficher de notification lorsqu'un joueur<lf>vous suit.
+<string>Notifications d'invitation de Clan
+<string>Définir vos préférences en matière d'invitations<lf>de Clan.<lf><COLOR preset="TXT_Accent">*Les invitations de Clan seront envoyées dans<lf>la liste de notifications dans tous les cas.</COLOR>
+<string>Toujours afficher
+<string>Afficher une notification lorsque vous<lf>recevez une invitation de Clan.
+<string>Pas pendant les quêtes
+<string>Afficher une notification lorsque vous<lf>recevez une invitation de Clan, mais<lf>pas pendant les quêtes.
+<string>Ne pas afficher
+<string>Ne pas afficher de notification lorsque<lf>vous recevez une invitation de Clan.
+<string>Notifications de demande de Clan
+<string>Définir vos préférences en matière de demandes<lf>de participation à un Clan.<lf><COLOR preset="TXT_Accent">*Les demandes de participation à un Clan seront envoyées<lf>dans Gestion de Clan - Demandes dans tous les cas.</COLOR>
+<string>Toujours afficher
+<string>Afficher une notification lorsque vous recevez<lf>une demande pour rejoindre votre Clan.
+<string>Pas pendant les quêtes
+<string>Afficher une notification lorsque vous recevez<lf>une demande pour rejoindre votre Clan, mais<lf>pas pendant les quêtes.
+<string>Ne pas afficher
+<string>Ne pas afficher de notification lorsque vous<lf>recevez une demande pour rejoindre votre Clan.
+<string>Invitations à un groupe relié
+<string>Définir vos préférences en matière d'invitation<lf>à un groupe relié.<lf><COLOR preset="TXT_Accent">*Les invitations à un groupe relié seront envoyées<lf>dans la liste de notifications dans tous les cas.</COLOR>
+<string>Toujours afficher
+<string>Afficher une notification lorsque vous<lf>recevez une invitation à un groupe relié.
+<string>Pas pendant les quêtes
+<string>Afficher une notification lorsque vous<lf>recevez une invitation à un groupe relié,<lf>mais pas pendant les quêtes.
+<string>Ne pas afficher
+<string>Ne pas afficher de notification lorsque vous<lf>recevez une invitation à un groupe relié.
+<string>Notifications de set partagé
+<string>Définir vos préférences en matière de sets partagés.<lf><COLOR preset="TXT_Accent">*Les sets partagés seront envoyés dans la liste<lf>de notifications dans tous les cas.</COLOR>
+<string>Toujours afficher
+<string>Afficher une notification lorsque<lf>quelqu'un partage un set avec vous.
+<string>Pas pendant les quêtes
+<string>Afficher une notification lorsque<lf>quelqu'un partage un set avec vous,<lf>mais pas pendant les quêtes.
+<string>Ne pas afficher
+<string>Ne pas afficher de notification lorsque<lf>quelqu'un partage un set avec vous.
+<string>Demandes d'ami de chasse
+<string>Définir si vous voulez autoriser ou non<lf>les demandes d'ami de chasse.
+<string>Autoriser
+<string>Autoriser les demandes d'ami de chasse.
+<string>Refuser
+<string>Ne pas autoriser les demandes d'ami de chasse.
+<string>Suivis
+<string>Définir si vous voulez autoriser ou non<lf>les suivis.
+<string>Autoriser
+<string>Autoriser les autres joueurs à vous suivre.
+<string>Refuser
+<string>Ne pas autoriser les autres joueurs à vous suivre.
+<string>Affichage des notifications
+<string>Vous permet de définir les paramètres<lf>d'affichage des notifications.
+<string>La jauge de vie, la mini-carte et d'autres éléments<lf>de l'interface s'affichent au milieu de l'écran.<COLOR preset="TXT_Accent"><lf>*Seulement lorsque le format d'image est en ultralarge.</COLOR>
+<string>Type 3
+<string>Affiche huit menus radiaux (deux par direction),<lf>ce qui vous permet d'alterner entre eux avec<lf><INPUTMSG MsgGUI030100_INPUT_01>.
+<string>Commandes de réinitialisation de la caméra
+<string>Appuyer sur <ICON PL_CAMERA_RESET> n'oriente pas la caméra<lf>et affiche instantanément le menu radial<lf>personnalisé à la place.
+<string>Vitesse d'affichage du menu radial personnalisé
+<string>Régler la vitesse à laquelle le menu radial<lf>personnalisé s'affiche après avoir appuyé sur <ICON PL_CAMERA_RESET>.<lf>Plus l'affichage est rapide, moins vous aurez<lf>de temps pour réinitialiser la caméra.
+<string>Raccourci pour équiper/déséquiper la cape
+<string><INPUTMSG MsgGUI030100_MR_029_Help>
+<string>Définir le raccourci pour équiper/déséquiper la cape.<lf>S'active en appuyant sur <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WP_ON_ACTIVE_SKILL>.<lf><COLOR preset="TXT_Accent">*Ne s'applique pas à la cape caméléon.</COLOR>
+<string>Définir le raccourci pour équiper/déséquiper la cape.<lf>S'active en appuyant sur <ICON PL_WP_ON_ACTIVE_SKILL>.<lf><COLOR preset="TXT_Accent">*Ne s'applique pas à la cape caméléon.</COLOR>
+<string>Type 1
+<string>Permet à la fois d'équiper et de déséquiper.
+<string>Type 2
+<string>Permet uniquement d'équiper.
+<string>Type 3
+<string>Permet uniquement de déséquiper.
+<string>Type 4
+<string>Ne permet pas d'équiper ni de déséquiper.
+<string>Changement de mode (en visant)
+<string>Régler les commandes pour passer<lf>au mode Tir rapide ou Combustion<lf>pendant le mode Visée/Focus.
+<string>Type 1
+<string>Appuyer sur <ICON RA PL_ATTACK_01> change de mode<lf>pendant le mode Visée/Focus.
+<string>Type 2
+<string>Appuyer sur <ICON RA PL_ATTACK_01> ne change pas de<lf>mode pendant le mode Visée/Focus.
+<string>Personnaliser le menu radial
+<string>Définir si le menu radial ou le menu<lf>des raccourcis doit s'afficher par défaut<lf>en ouvrant "Personnaliser le menu radial".
+<string>Utiliser les paramètres de l'appareil
+<string>Afficher le menu par défaut en fonction<lf>du périphérique utilisé pour jouer.
+<string><PLATMSG MsgGUI030100_MR_032_01>
+<string>Mode manette
+<string><PLATMSG MsgGUI030100_MR_032_01_Help>
+<string>Afficher le menu radial par défaut en<lf>ouvrant "Personnaliser le menu radial",<lf>quel que soit le périphérique utilisé.
+<string>Mode clavier
+<string>Afficher le menu des raccourcis par défaut<lf>en ouvrant "Personnaliser le menu radial",<lf>quel que soit le périphérique utilisé.
+<string>Type de notification des effets
+<string>Définir le type d'affichage des notifications<lf>d'effets de talents, de mélodies et de bulles<lf>d'écho lors de leur activation/désactivation.
+<string>Afficher comme texte flottant
+<string>Afficher les notifications comme texte<lf>flottant dans le HUD.
+<string>Afficher dans le chat
+<string>Afficher les notifications dans le chat.
+<string>Ne pas afficher
+<string>Ne pas afficher les notifications dans<lf>le HUD ou dans le chat.
+<string>HUD
+<string>Vous permet de configurer le HUD.
+<string>Mini-carte
+<string>Vous permet de configurer la mini-carte.
+<string>Carte détaillée
+<string>Vous permet de configurer la carte détaillée.
+<string>Sous-titres
+<string>Vous permet de configurer les sous-titres.
+<string>Affichage du personnage
+<string>Vous permet de configurer les paramètres associés<lf>à votre personnage, à vos Assistants, aux autres<lf>joueurs, etc.
+<string>Chasseurs de soutien
+<string>Vous permet de configurer les Chasseurs de soutien.
+<string>Tutoriels
+<string>Vous permet de configurer les tutoriels.
+<string>Chat
+<string>Vous permet de configurer le chat.
+<string>Multijoueur
+<string>Vous permet de configurer les paramètres multijoueur.
+<string>Divers
+<string>Vous permet de configurer divers paramètres.
+<string>Commandes des menus
+<string>Vous permet de configurer les commandes<lf>des menus.
+<string>Commandes du personnage
+<string>Vous permet de configurer les commandes<lf>du personnage.
+<string>Commandes du fusarbalète
+<string>Vous permet de configurer les commandes<lf>du fusarbalète.
+<string>Commandes du Seikret
+<string>Vous permet de configurer les commandes<lf>du Seikret.
+<string>Commandes de la barre d'objets
+<string>Vous permet de configurer les commandes<lf>de la barre d'objets.
+<string>Commandes du menu radial
+<string>Vous permet de configurer les commandes<lf>du menu radial personnalisé.
+<string><PLATMSG MsgGUI030100_MR_16_CATEGORY>
+<string>Manette
+<string><PLATMSG MsgGUI030100_MR_16_01_CATEGORY>
+<string>Vous permet de configurer les paramètres<lf>de la manette.
+<string>Clavier/souris
+<string>Vous permet de configurer les paramètres<lf>de la souris et du clavier.
+<string>Sensibilité de la caméra
+<string>Vous permet de configurer la sensibilité de la caméra.
+<string>Inversion de la caméra
+<string>Vous permet de configurer l'inversion de la caméra.
+<string>Correction de la caméra
+<string>Vous permet de configurer la correction de la caméra.
+<string>Caméra manuelle
+<string>Vous permet de configurer la caméra manuelle.
+<string>Autres paramètres de la caméra
+<string>Vous permet de configurer divers paramètres<lf>de la caméra.
+<string>Vitesse de la caméra
+<string>Vous permet de configurer la vitesse de la caméra.
+<string>Langue des Palicos
+<string>Vous permet de configurer la langue des Palicos.
+<string>Audio pendant l'inactivité
+<string>Activer ou désactiver les paramètres audio lorsque<lf>la fenêtre de jeu est inactive.
+<string><PLATMSG MsgGUI030100_MR_29_CATEGORY>
+<string>Gyroscope
+<string><PLATMSG MsgGUI030100_MR_29_01_CATEGORY>
+<string>Vous permet de définir les commandes<lf>de la caméra au gyroscope.
+<string>Texte flottant
+<string>Réduire toutes les options
+<string>Fermer la section
+<string>Fermer toutes les sections ouvertes
+<string>Agrandir la section
+<string>Agrandir toutes les sections
+<string>Défilement rapide vers le bas
+<string>Défilement rapide vers le haut
+<string>Restaurer la section par défaut
+<string>Restaurer param de {0}
+<string>Restaurer les paramètres par défaut<lf>pour toutes les options de cette section ?
+<string>Restaurer les paramètres par défaut<lf>pour toutes les options de {0} ?
+<string>Position du chrono de quête
+<string>Définir la position du chrono de quête.
+<string>À côté des objectifs
+<string>Afficher le chrono de quête à côté de<lf>vos objectifs à droite de l'écran.
+<string>Près de la jauge de vie
+<string>Afficher le chrono de quête à gauche<lf>de la jauge de vie, comme dans<lf>les précédents titres de la série.
+<string>Affichage jauges de vie/d'endurance
+<string>Régler l'affichage des jauges de vie<lf>et d'endurance dans le HUD.
+<string>Type 1
+<string>Afficher entièrement les jauges de vie et<lf>d'endurance du personnage joueur en permanence.
+<string>Type 2
+<string>Minimiser les jauges d'endurance et de vie<lf>par défaut, mais les afficher entièrement<lf>dans certaines situations.
+<string>Affichage de la jauge d'ignition
+<string>Configurer l'affichage de la jauge d'ignition.
+<string>Fixe
+<string>Afficher la jauge d'ignition du personnage joueur<lf>en permanence.
+<string>Dynamique
+<string>Minimiser l'affichage de la jauge d'ignition par défaut.<lf>Dans certaines situations, la jauge entière s'affichera.
+<string>Jauge de vie/horloge
+<string>Objectifs/horloge
+<string>Type de notification de substitution d'armes
+<string>Définir le type d'affichage des notifications<lf>lors de la substitution d'armes.
+<string>Afficher comme texte flottant
+<string>Afficher les notifications comme texte<lf>flottant dans le HUD.
+<string>Afficher dans le chat
+<string>Afficher les notifications dans le chat.
+<string>Ne pas afficher
+<string>Ne pas afficher les notifications dans<lf>le HUD ou dans le chat.
+<string>XeSS FG
+<string>Activer ce paramètre augmente le frame rate.<lf>Ce paramètre peut vous permettre de dépasser<lf>la fréquence d'images maximale définie dans<lf>les options d'Affichage
+<string>NVIDIA DLSS Dynamic
+<string>Activer ce paramètre ajuste et génère le nombre<lf>d'images requis de façon dynamique pour<lf>correspondre au taux de rafraîchissement<lf>de votre affichage.<lf><COLOR preset="TXT_Accent">Ce paramètre est uniquement disponible avec<lf>les cartes graphiques NVIDIA GeForce RTX série 50<lf>ou modèles supérieurs.</COLOR>
+<string>NVIDIA DLSS 5x
+<string>NVIDIA DLSS 6x
+<string>AMD Radeon Anti-Lag 2
+<string>Définir s'il faut augmenter la réactivité du jeu et<lf>réduire la latence du système.<lf><COLOR preset="TXT_Accent">*Uniquement pour les cartes graphiques compatibles.</COLOR>
+<string>Activer
+<string>Activer la réduction de latence AMD Radeon<lf>Anti-Lag 2.<lf><COLOR preset="TXT_Accent">*Ce paramètre est automatiquement activé<lf>si une carte graphique compatible est détectée<lf>et que l'option AMD FSR est sélectionnée dans<lf>la section Génération d'images des paramètres<lf>graphiques.</COLOR>
+<string>Désactiver
+<string>Désactiver la réduction de latence<lf>AMD Radeon Anti-Lag 2.<lf><COLOR preset="TXT_Accent">*L'option AMD Radeon Anti-Lag 2 est<lf>automatiquement désactivée pour<lf>les appareils non compatibles.</COLOR>
+<string>Intel Xe Low Latency
+<string>Définir la réactivité du jeu et réduire<lf>la latence du système.
+<string>Activer
+<string>Activer Intel Xe Low Latency.<lf><COLOR preset="TXT_Accent">*Ce paramètre est automatiquement activé<lf>si l'option Génération d'images est réglée sur<lf>Intel XeSS.</COLOR>
+<string>Désactiver
+<string>Désactiver Intel Xe Low Latency.
+<string>Préréglages de super résolution DLSS
+<string>Définir les préréglages internes pour DLSS.
+<string>Par défaut
+<string>Activer le modèle DLSS 4 Transformer<lf>de première génération.
+<string>DLSS 4.5, préréglage M
+<string>Activer le modèle DLSS 4.5 Transformer<lf>de deuxième génération. Peut réduire<lf>les performances avec les cartes graphiques<lf>RTX série 20 ou RTX série 30.
+<string>DLSS 4.5, préréglage L
+<string>Activer le modèle DLSS 4.5 Transformer<lf>de deuxième génération. En raison de<lf>sa très basse résolution, les paramètres<lf>suivants sont recommandés :<lf>- Résolution : 4K ou supérieure<lf>- Mode d'upscaling : performance optimale<lf><lf>Peut réduire les performances avec les cartes<lf>RTX série 20 ou RTX série 30.
+<string>N'afficher que sur le terrain
+<string>Ajouter un effet lumineux au personnage,<lf>au Palico et aux Chasseurs de soutien pour<lf>indiquer qu'un talent ou un objet est actif.<lf><lf><COLOR preset="TXT_Accent">*Cet effet est inactif aux camps de base et<lf>dans les autres zones sûres.</COLOR>
+<string>Afficher
+<string>Ajouter un effet lumineux au personnage,<lf>au Palico et aux Chasseurs de soutien pour<lf>indiquer qu'un talent ou un objet est actif,<lf>qu'ils soient sur le terrain ou au camp de base.<lf><lf><COLOR preset="TXT_Accent">*Cet effet est inactif à certains camps de base<lf>et dans les autres zones sûres.</COLOR>
+<string>Type 1
+<string>Quand vous ciblez un monstre,<lf>la caméra est verrouillée sur lui.<lf><lf>Appuyer sur <ICON PL_CAMERA_LOCK_CHANGE> pour arrêter<lf>le verrouillage automatique.
+<string>Type 2
+<string>Type 3
+<string>Quand vous ciblez un monstre,<lf>la caméra est verrouillée sur lui.<lf><lf>Maintenir <ICON PL_CAMERA_LOCK_CHANGE> pour arrêter<lf>le verrouillage automatique.
+<string>Ciblage de la caméra manuelle
+<string>Définir la partie du monstre ciblée par la caméra<lf>lors de la réinitialisation de la caméra manuelle.
+<string>Type 1
+<string>La caméra cible la partie du monstre<lf>la plus proche du joueur.
+<string>Type 2
+<string>La caméra cible le centre du monstre<lf>plutôt que les différentes parties.
+<string>Paramètres d'esquive pour les armes
+<string>En cas de commandes simultanées, permet<lf>de choisir celle qui a la priorité pour l'épée<lf>longue, la corne de chasse et l'insectoglaive.
+<string>Type 1
+<string>En cas de commandes simultanées, la priorité<lf>est donnée aux autres commandes par rapport à<lf>l'esquive pour l'épée longue, la corne de<lf>chasse et l'insectoglaive.<lf><lf><COLOR preset="TXT_Accent">*Le type 2 est recommandé si vous souhaitez<lf>esquiver aussitôt après avoir appuyé sur <ICON PL_DODGE>.</COLOR>
+<string>Type 2
+<string>En cas de commandes simultanées, la priorité<lf>est donnée à l'esquive par rapport aux autres<lf>commandes pour l'épée longue, la corne de<lf>chasse et l'insectoglaive.
+<string>De loin
+<string>L'herbe et les arbres se balancent au loin.
+<string>De près
+<string>L'herbe et les arbres ne se balancent que <lf>quand vous en êtes proche.
+<string><COLOR preset="TXT_Danger">Impossible de sélectionner ceci dans la bêta.</COLOR>
+<string><INPUTMSG MsgGUI030100_MR_078_01>
+<string><REF MsgGUI030100_01_22_00_HELP>
+<string>Relâcher <ICON UI_SHORTCUT_RING_MOUSE_RELEASE> pour sélectionner un objet,<lf>une phrase prédéfinie, etc.
+<string><INPUTMSG MsgGUI030100_MR_078_02>
+<string><REF MsgGUI030100_01_22_01_HELP>
+<string>Cliquer sur <ICON UI_SHORTCUT_RING_MOUSE_CLICK> pour sélectionner un objet,<lf>une phrase prédéfinie, etc.
+<string><INPUTMSG MsgGUI030100_MR_079_INPUT_00>
+<string><ICON UI_CHAT_LOG_OPEN>
+<string><ICON UI_START_MENU_OPEN>
+<string><INPUTMSG MsgGUI030100_MR_080_INPUT_00>
+<string><ICON PAD PL_DUMMY_MOVE>
+<string><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>

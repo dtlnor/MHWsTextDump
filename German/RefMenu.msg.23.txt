@@ -19,7 +19,7 @@
 <string>Von Quest zurückkehren
 <string>Feldlager
 <string>Mahlzeit grillen
-<string>Grill-Menü
+<string>Grill/Ausruhen/Schnellreise-Menü
 <string>Verbindungsgruppe
 <string>In Verbindungsgr. einl.
 <string>Verbindungsgr. verlassen
@@ -39,7 +39,7 @@
 <string>Standby
 <string>Musikauswahl ändern
 <string>Quest bekanntmachen/beitreten
-<string>Abreisebildschirm öffnen
+<string>Quest-Abreisebildschirm öffnen
 <string>Kaufen
 <string>Verkaufen
 <string>Kommunikation
@@ -66,7 +66,7 @@
 <string>Beitrittsanfragen
 <string>Gruppengröße erhöhen
 <string>Saikrii rufen
-<string>Einladungsmitteilungen
+<string>Mitteilungen
 <string>Hilfsjäger-Info
 <string>Fotomodus
 <string>Monsterlexikon
@@ -84,24 +84,24 @@
 <string>Waren kaufen
 <string>Waren anfragen
 <string>Talisman schmieden/verbessern
-<string>Empfohlene Lobby
+<string>Empfohlener Lobby beitreten
 <string>Tritt einer Lobby sofort bei (unabhängig von Lobby-Einstellungen).
 <string>Zeitbegrenzte Lobby
-<string>Lobby-Suche
-<string>Private Lobby
+<string>Lobby beitreten oder suchen
+<string>Private Lobby erstellen
 <string>Beitritt nur über Jagdfreundschaft
 <string>Beitritt nur über Lobby-ID
 <string>Erstelle eine private Lobby, die nur über die Lobby-ID gefunden werden kann. (Fasst weniger Mitglieder.)
 <string>Erstelle eine private Lobby, die nur über Jagdfreundschaften oder die Lobby-ID gefunden werden kann. (Fasst weniger Mitglieder.)
-<string>Erstelle eine private Lobby für alle Teilnehmer, die nur über Jagdfreundschaften gefunden werden kann. (Fasst weniger Mitglieder.)
+<string>Erstelle eine private Lobby, der nur über Jagdfreundschaften beigetreten werden kann. (Fasst weniger Mitglieder.)
 <string>Online-Einzelspieler
 <string>Starte das Spiel im Online-Modus, ohne einer Lobby beizutreten.
 <string>Empfohlen
 <string>Suche mit Bedingungen
 <string>Suche nach Lobbys, die bestimmte Kriterien erfüllen.
-<string>Suche nach Jagdfreunden
+<string>Lobby v. Jägerfreund beitreten
 <string>Suche nach Lobbys, denen deine Jagdfreunde beigetreten sind.
-<string>Gruppenlobby-Suche
+<string>Gruppenlobby beitreten
 <string>Suche nach Lobbys von Jagdgruppen, denen du beigetreten bist.
 <string>Suche nach Lobby-ID
 <string>Suche nach einer bestimmten Lobby anhand ihrer Lobby-ID.
@@ -119,8 +119,8 @@
 <string>Artian-Waffen stärken/zerlegen
 <string>Verstärken
 <string>Zerlegen
-<string>Ausrüstungsaussehen
-<string>Palico-Ausrüstungsaussehen
+<string>Dekorausrüstung
+<string>Palico-Dekorausrüstung
 <string>Feldlager entfernen
 <string>Feldlager entfernen/reparieren
 <string>Feldlager bearbeiten
@@ -131,8 +131,6 @@
 <string>Steuerung
 <string>Steuerung (Axt)
 <string>Steuerung (Schwert)
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_00_3
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_00_4
 <string>Waffeneigenschaften
 <string>Empfohlene Combo
 <string>Objekte benutzen
@@ -155,7 +153,6 @@
 <string>Akuma
 <string>Unterwasserjagden
 <string><REF TutorialCategory_CATEGORY_9881>
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_23
 <string>Zu Umgebungsverb. einladen
 <string>Umgebungsverb. auflösen
 <string>Trainingshilfe an/aus
@@ -172,7 +169,7 @@
 <string>Namen ändern
 <string>Gib einen Namen für dein Poogie ein.<lf><lf><COLOR preset="TXT_Accent">Du kannst maximal 15 Zeichen verwenden.</COLOR>
 <string>Möchtest du diesen Namen verwenden?<lf><lf>{0}
-<string>Kinsektenverwaltung
+<string>Kinsekten züchten/kaufen
 <string>Kinsektenzucht
 <string>Kinsekten kaufen
 <string>Missionsinfo
@@ -187,7 +184,7 @@
 <string>Zurück zum Basislager
 <string>Möchtest du zum Basislager zurückkehren?
 <string>Quest-Menü
-<string>Objekte-Menü
+<string>Objekttruhen-Menü
 <string>Ausrüstung-Menü
 <string>Palico-Menü
 <string>Schmiede-Menü
@@ -223,7 +220,7 @@
 <string>Gesprächsprotokoll
 <string>Lobby-ID kopieren
 <string>{0}<lf><lf>Möchtest du die Lobby-ID<lf>in die Zwischenablage kopieren?
-<string>In Zwischenablage kop.
+<string>ID kopieren
 <string>Jäger-ID kopieren
 <string>{0}<lf><lf>Möchtest du die Jäger-ID<lf>in die Zwischenablage kopieren?
 <string>Schnellstart
@@ -232,7 +229,7 @@
 <string>Talismane einschmelzen
 <string>Bewertete Talismane verwenden
 <string>Objekte verwenden
-<string>Gruppeneinstellungen
+<string>Jagdfreundschaft-Beitrittseinstellungen
 <string>Online-Status
 <string>Bestimmt die Anzeige deines Online-Status<lf>für andere Spieler.<lf><lf><COLOR preset="TXT_Danger">Für Lobbymitglieder, Verbindungsmitglieder und<lf>Questmitglieder wirst du im Status „Als offline<lf>anzeigen“ weiterhin als online angezeigt.</COLOR>
 <string>Online

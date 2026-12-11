@@ -35,7 +35,7 @@
 <string>Пошевелите приманкой с помощью <ICON PL_DUMMY_MOVE>,<lf>чтобы заинтересовать рыбу. Каждый вид<lf>рыб реагирует на определённые движения.
 <string>Пошевелите приманкой с помощью <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>,<lf>чтобы заинтересовать рыбу. Каждый вид<lf>рыб реагирует на определённые движения.
 <string><INPUTMSG MsgGUI600000_PanelTutorial_L_EXP_190>
-<string>Поймать голиафа под силу только лучшим<lf>из лучших. Это состязание воли между<lf>рыбаком и его величайшей добычей. Если<lf>голиаф начнёт метаться, тяните крючок<lf>в направлении его движения с помощью <ICON PL_DUMMY_MOVE>,<lf>чтобы снизить натяжение.
+<string>Поймать голиафа под силу только лучшим<lf>из лучших. Это состязание воли между<lf>рыбаком и его величайшей добычей. Если<lf>голиаф начнёт метаться, тяните удочку<lf>в направлении его движения с помощью <ICON PL_DUMMY_MOVE>,<lf>чтобы снизить натяжение лески.
 <string>Поймать голиафа под силу только лучшим<lf>из лучших. Это состязание воли между<lf>рыбаком и его величайшей добычей. Если<lf>голиаф начнёт метаться, тяните крючок<lf>в направлении его движения с помощью<lf><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>, чтобы снизить натяжение.
 <string><INPUTMSG MsgGUI600000_PanelTutorial_L_EXP_191>
 <string>Рыба выбилась из сил и стала двигаться<lf>медленнее? Это ваш шанс! Вращайте <ICON PL_DUMMY_MOVE>,<lf>чтобы притянуть её.
@@ -100,10 +100,10 @@
 <string>Преследуя монстра, уберите оружие (<ICON PL_WEAPON_OFF>),<lf>а затем нажмите <ICON PL_DASH> или <ICON PL_DASH_TOGGLE>, чтобы бежать.
 <string>Преследуя монстра, нажмите <ICON PL_WEAPON_OFF>, чтобы<lf>убрать оружие, а затем <ICON PL_DASH>, чтобы бежать.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_89">
-<string>Нажмите <ICON PL_WEAPON_CHANGE>, чтобы переключиться на<lf><COLOR preset="TXT_Accent">дополнительное оружие</COLOR>. Оно будет взято<lf>из сумки для оружия на вашем сейкрете.
-<string>Нажмите <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WEAPON_CHANGE>, чтобы переключиться на<lf><COLOR preset="TXT_Accent">дополнительное оружие</COLOR>. Оно будет взято<lf>из сумки для оружия на вашем сейкрете.
-<string>Нажмите <ICON PL_WEAPON_CHANGE>, чтобы переключиться на<lf><COLOR preset="TXT_Accent">дополнительное оружие</COLOR>. Оно будет взято<lf>из сумки для оружия на вашем сейкрете.
-<string>Нажмите <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WEAPON_CHANGE>, чтобы переключиться на<lf><COLOR preset="TXT_Accent">дополнительное оружие</COLOR>. Оно будет взято<lf>из сумки для оружия на вашем сейкрете.
+<string>Нажмите <ICON PL_WEAPON_CHANGE>, чтобы сменить оружие<lf>на <COLOR preset="TXT_Accent">дополнительное</COLOR> из сумки сейкрета.<lf>(Управление можно изменить в настройках.)
+<string>Нажмите <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WEAPON_CHANGE>, чтобы сменить оружие<lf>на <COLOR preset="TXT_Accent">дополнительное</COLOR> из сумки сейкрета.<lf>(Управление можно изменить в настройках.)
+<string>Нажмите <ICON PL_WEAPON_CHANGE>, чтобы сменить оружие<lf>на <COLOR preset="TXT_Accent">дополнительное</COLOR> из сумки сейкрета.<lf>(Управление можно изменить в настройках.)
+<string>Нажмите <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WEAPON_CHANGE>, чтобы сменить оружие<lf>на <COLOR preset="TXT_Accent">дополнительное</COLOR> из сумки сейкрета.<lf>(Управление можно изменить в настройках.)
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_68">
 <string>Используйте <ICON PL_PT_CALL>, чтобы сесть верхом<lf>на сейкрета и начать движение к цели<lf>в автоматическом режиме.
 <string>Используйте <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_CALL>, чтобы сесть верхом<lf>на сейкрета и начать движение к цели<lf>в автоматическом режиме.
@@ -135,13 +135,13 @@
 <string>Для выбора покрытия нажмите <ICON WP11 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP11 UI_BULLET_ITEM_UP><lf>или <ICON WP11 UI_BULLET_ITEM_DOWN>. (Для каждого оружия подходят<lf>разные покрытия.)
 <string>Для выбора покрытия нажмите <ICON WP11 UI_BULLET_ITEM_UP><lf>или <ICON WP11 UI_BULLET_ITEM_DOWN>. (Для каждого оружия подходят<lf>разные покрытия.)
 <string>Для выбора покрытия нажмите <ICON WP11 UI_BULLET_ITEM_UP><lf>или <ICON WP11 UI_BULLET_ITEM_DOWN>. (Для каждого оружия подходят<lf>разные покрытия.)
-<string>Цели для самострела появляются на экране<lf>слева. Выберите цель: <ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_UP><ICON UI_ANNOUNCE_DOWN><lf>и примените самострел: <ICON PL_CATCH_SLINGER_SHOOT>.
+<string>Цели для самострела появляются на экране<lf>слева. Выберите цель: <ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_UP>/<ICON UI_ANNOUNCE_DOWN><lf>и примените самострел: <ICON PL_CATCH_SLINGER_SHOOT>.
 <string>Цели для самострела появляются на экране<lf>слева. Выберите цель: <ICON PL_AIM_SHOOTING><ICON PLUS><ICON UI_ANNOUNCE_DOWN><lf>и примените самострел: <ICON PL_CATCH_SLINGER_SHOOT>.
 <string>Подбирайте предметы с помощью<lf><COLOR preset="TXT_Accent">крюка-самострела</COLOR>.<lf><ICON PL_AIM><ICON PLUS><ICON PL_DUMMY_CAMERA>: прицелиться<lf><ICON PL_CATCH_SLINGER_SHOOT>: подобрать
 <string>Подбирайте предметы с помощью<lf><COLOR preset="TXT_Accent">крюка-самострела</COLOR>.<lf><ICON PL_AIM_SHOOTING><ICON PLUS><ICON PL_DUMMY_CAMERA>: прицелиться<lf><ICON PL_CATCH_SLINGER_SHOOT>: подобрать
-<string>Трудности со сбором предметов? Нажмите<lf><ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_UP><ICON UI_ANNOUNCE_DOWN>, чтобы выбрать цель из<lf>подсказок следлячков, а затем подберите<lf>найденное с помощью крюка-самострела,<lf>нажав <ICON PL_CATCH_SLINGER_SHOOT>.
+<string>Трудности со сбором предметов? Нажмите<lf><ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_UP>/<ICON UI_ANNOUNCE_DOWN>, чтобы выбрать цель из<lf>подсказок следлячков, а затем подберите<lf>найденное с помощью крюка-самострела,<lf>нажав <ICON PL_CATCH_SLINGER_SHOOT>.
 <string>Трудности со сбором предметов? Нажмите<lf><ICON PL_AIM_SHOOTING><ICON PLUS><ICON UI_ANNOUNCE_DOWN>, чтобы выбрать цель из<lf>подсказок следлячков, а затем подберите<lf>найденное с помощью крюка-самострела,<lf>нажав <ICON PL_CATCH_SLINGER_SHOOT>.
-<string>Чтобы посмотреть на предмет или<lf>особенность местности из подсказок<lf>следлячков в левой части экрана,<lf>используйте <ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_CAMERA_L><ICON UI_ANNOUNCE_CAMERA_R>.
+<string>Чтобы посмотреть на предмет или<lf>особенность местности из подсказок<lf>следлячков в левой части экрана,<lf>используйте <ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_CAMERA_L>/<ICON UI_ANNOUNCE_CAMERA_R>.
 <string>Чтобы посмотреть на предмет или<lf>особенность местности из подсказок<lf>следлячков в левой части экрана,<lf>используйте <ICON PL_AIM_SHOOTING><ICON PLUS><ICON UI_ANNOUNCE_CAMERA_L><ICON UI_ANNOUNCE_CAMERA_R>.
 <string>Нажмите <ICON UI_LIST_TRIGGER_L_LEFT>, чтобы открыть меню карты<lf>и получить доступ к её различным<lf>функциям.
 <string>Нажмите <ICON UI_LIST_TRIGGER_L_LEFT><ICON UI_LIST_TRIGGER_L_RIGHT>, чтобы открыть меню<lf>карты и получить доступ к её различным<lf>функциям.

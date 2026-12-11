@@ -10,30 +10,30 @@
 <string><ICON WP00 PL_ATTACK_00><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp00_971250048>
 <string>
-<string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 PL_ATTACK_01>
+<string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP00 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp00_1449509120>
 <string>
 <string><ICON WP00 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp00_225253952>
 <string>A slashing attack that covers a wide<lf>area.<lf><lf>You can chain a Tackle into a Leaping<lf>Wide Slash, and a Strong Charged Slash<lf>into a Strong Wide Slash.
 <string>
-<string><ICON WP00 PL_ATTACK_00><ICON PLUS><ICON WP00 PL_ATTACK_01>
+<string><ICON WP00 PL_ATTACK_00> + <ICON WP00 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string>A slashing attack that can reach high,<lf>hard-to-reach areas on a monster.
 <string>
-<string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON">, Then <ICON RELEASE> After Charging
+<string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP00 merge="PL_ATTACK_01,HOLD_ON">, Then <ICON RELEASE> After Charging
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string>A rising slash attack that can offset<lf>monster attacks.<lf><lf>If you charge a Rising Slash and<lf>release it just as a monster attacks<lf>and the attack knocks the monster<lf>back, press <ICON WP00 PL_ATTACK_00> to follow up with<lf>a Cross Slash.
+<string>A rising slash attack that can offset<lf>monster attacks.<lf><lf>If you charge a Rising Slash and<lf>release it just as a monster attacks<lf>and the attack knocks the monster<lf>back, press <ICON WP00 PL_ATTACK_00> to follow up with<lf>a Cross Slash.<lf><lf>Can also be performed while your<lf>weapon is sheathed, allowing you<lf>to draw your weapon and transition<lf>directly into a charge.
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
 <string>A defensive move that utilizes the<lf>blade of the great sword to guard.<lf>The direction of the guard can be<lf>changed while using Focus Mode.<lf><lf>Press <ICON WP00 PL_ATTACK_00> while guarding to perform<lf>a Kick.
 <string>
-<string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP00 PL_ATTACK_00>
+<string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP00 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
-<string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>A sweeping attack that is effective<lf>against wounds. Hitting a monster's<lf>wound or weak point will land<lf>multiple hits dealing massive damage.<lf><lf>Press <ICON WP00 PL_ATTACK_SP_B> during the attack to finish<lf>the attack early.
+<string><ICON WP00 PL_AIM> + <ICON WP00 PL_ATTACK_SP_B>
+<string>A sweeping attack that is effective<lf>against wounds. Hitting a monster's<lf>wound or weak point will land multiple<lf>hits, dealing massive damage. When<lf>performed in midair, you'll slash<lf>downward as you descend.<lf><lf>Press <ICON WP00 PL_ATTACK_SP_B> during the attack to finish<lf>the attack early.<lf><lf>While your weapon is sheathed,<lf>use <ICON WP00 PL_AIM> + <ICON WP00 PL_ATTACK_SP_B> + <ICON WP00 PL_ATTACK_SP> + <ICON WP00 PL_ATTACK_00> + <ICON WP00 PL_ATTACK_01> to<lf>perform a Focus Slash: Perforate.
 <string>
 <string>True Charged Slash Combo
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -63,19 +63,19 @@
 <string>Stationary Combo
 <string>A combo during which you will stay<lf>stationary.
 <string>
-<string><ICON WP00 PL_ATTACK_01><ICON PLUS><ICON WP00 PL_ATTACK_00>
+<string><ICON WP00 PL_ATTACK_01> + <ICON WP00 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP00 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp00_1081794688>
-<string><ICON WP00 PL_ATTACK_01><ICON PLUS><ICON WP00 PL_ATTACK_00>
+<string><ICON WP00 PL_ATTACK_01> + <ICON WP00 PL_ATTACK_00>
 <string>
 <string><ICON WP_LONGSWORD> Long Sword
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>This standard attack can be used to<lf>perform a basic combo:<lf><lf>Press <ICON WP03 PL_ATTACK_00> to perform an Overhead Slash<lf>then again for another Overhead Slash,<lf>then <ICON WP03 PL_ATTACK_00> to perform a Crescent Slash.<lf><lf>All attacks are strengthened when<lf>the Spirit Gauge turns red.
+<string>This standard attack can be used<lf>to perform a basic combo:<lf><lf>Press <ICON WP03 PL_ATTACK_00> to perform an Overhead<lf>Slash I then again for an Overhead <lf>Slash II, then <ICON WP03 PL_ATTACK_00> to perform a<lf>Crescent Slash.<lf><lf>All attacks are strengthened when<lf>the Spirit Gauge turns red.
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string>Press <ICON WP03 PL_ATTACK_01> after Thrust to perform a<lf>Rising Slash.
@@ -89,29 +89,29 @@
 <string><REF ActionGuideDataNameText_Wp03_1564397952>
 <string>A Spirit Charge fills the Spirit Gauge<lf>and once unleashed, allows you to<lf>perform a Spirit Blade attack. The<lf>level of Spirit Blade attack depends<lf>on the length the charge is held.<lf><lf>Charging completely allows you to<lf>unleash a Spirit Roundslash. If the<lf>Spirit Gauge is red, you won't have<lf>any damage reactions to attacks that<lf>knock you back or send you flying<lf>while the Roundslash is in motion.
 <string>
-<string><ICON WP03 PL_ATTACK_00><ICON PLUS><ICON WP03 PL_ATTACK_01>
+<string><ICON WP03 PL_ATTACK_00> + <ICON WP03 PL_ATTACK_01>
 <string>A slashing attack performed while<lf>moving backwards.<lf><lf>Use <ICON WP03 PL_MOVE_LEFT> or <ICON WP03 PL_MOVE_RIGHT> to slash in a different<lf>direction.
 <string>
 <string><REF ActionGuideDataNameText_Wp03_m37508024>
-<string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_ATTACK_01> During Combo
+<string><ICON WP03 PL_ATTACK_SP> + <ICON WP03 PL_ATTACK_01> During Combo
 <string>The Foresight Slash is an attack that can<lf>be performed mid-combo and provides<lf>a large window of invulnerability.<lf><lf>Foresight Slashes consume the entire<lf>Spirit Gauge. However, landing one after<lf>dodging a monster's attack will fill the<lf>gauge completely. Press <ICON WP03 PL_ATTACK_SP> to chain it<lf>into a Spirit Roundslash. When the Spirit<lf>Gauge is empty, its effect decreases, but<lf>when the gauge is red, you can follow up<lf>with a Foresight Whirl Slash.
 <string>
 <string><REF ActionGuideDataNameText_Wp03_456426976>
-<string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_ATTACK_00>
+<string><ICON WP03 PL_ATTACK_SP> + <ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1048171072>
 <string>Landing a Spirit Thrust will lower the<lf>Spirit Gauge one level (when the gauge<lf>is White or higher) but will allow you to<lf>chain into a Spirit Helm Breaker.<lf><lf>A Spirit Helm Breaker can be followed<lf>up with a Spirit Release Slash when the<lf>gauge is red.<lf><lf>Use <ICON WP03 PL_WEAPON_OFF> to cancel a Spirit Helm Breaker.
 <string>
-<string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE> After Attacking
+<string><ICON WP03 PL_ATTACK_SP> + <ICON WP03 PL_DODGE> After Attacking
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>A special action that sheathes your<lf>weapon.<lf><lf>After Special Sheathe, press <ICON WP03 PL_ATTACK_00><lf>for Iai Slash or <ICON WP03 PL_ATTACK_SP> for Iai Spirit Slash.<lf><lf>Landing Iai Slash will cause your Spirit<lf>Gauge to fill automatically for a short<lf>time. Timing Iai Spirit Slash with a<lf>monster's attack will raise your Spirit<lf>Gauge by one level.
-<string>
+<string><INPUTMSG MsgGUI600200_MR_010>
+<string>Landing an Iai Slash will cause your<lf>Spirit Gauge to fill automatically for<lf>a short time. Timing an Iai Spirit Slash<lf>with a monster's attack will raise your<lf>Spirit Gauge by one level. If executed<lf>when the sheath flashes, the attack<lf>becomes more powerful.
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
 <string>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_491596736>
 <string>
-<string><ICON WP03 PL_AIM><ICON PLUS><ICON WP03 PL_ATTACK_SP_B>
+<string><ICON WP03 PL_AIM> + <ICON WP03 PL_ATTACK_SP_B>
 <string><REF ActionGuideDataNameText_Wp03_1569905664>
 <string><INPUTMSG MsgGUI600200_01_003>
 <string><INPUTMSG MsgGUI600200_01_003_01>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>A basic combo for quickly filling<lf>the Spirit Gauge.
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>Combo for Spirit Gauge Leveling
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string>A basic combo that will raise the<lf>Spirit Gauge level.
@@ -177,19 +177,19 @@
 <string><INPUTMSG MsgGUI600200_01_005>
 <string><INPUTMSG MsgGUI600200_01_005_01>
 <string><REF ActionGuideDataNameTextCommon_962978240>
-<string><ICON WP01 PL_ATTACK_00><ICON PLUS><ICON WP01 PL_ATTACK_01>
+<string><ICON WP01 PL_ATTACK_00> + <ICON WP01 PL_ATTACK_01>
 <string>An upwards slash performed while<lf>advancing forward. Using Advancing<lf>Slash while sliding downhill or<lf>toward a ledge will allow you<lf>to perform a terrain-specific<lf>attack.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m669292416>
-<string><ICON WP01 PL_ATTACK_00><ICON PLUS><ICON WP01 PL_ATTACK_01> During Combo
+<string><ICON WP01 PL_ATTACK_00> + <ICON WP01 PL_ATTACK_01> During Combo
 <string>An attack that slashes a wide area,<lf>during which you can quickly<lf>change your direction. Chaining<lf>it from certain attacks will result<lf>in the powerful Spinning Reaper.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_1418448640>
-<string><ICON WP01 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> During Combo
+<string><ICON WP01 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> During Combo
 <string><REF ActionGuideDataNameText_Wp01_937851328>
 <string>A powerful leaping attack. Hitting<lf>a soft spot in a monster's hide will<lf>allow you to deal multiple instances<lf>of damage.<lf><lf>The power of the attack increases<lf>if used after certain attacks.
 <string>
-<string><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 PL_ATTACK_01> During Combo
+<string><ICON WP01 PL_MOVE_BACK> + <ICON WP01 PL_ATTACK_01> During Combo
 <string>Backstep can be used during combos<lf>to avoid monster attacks.<lf><lf>Press <ICON WP01 PL_ATTACK_00> during a Backstep to perform<lf>Perfect Rush, a multi-hit attack that<lf>can easily afflict elemental damage and<lf>ailments. Press <ICON WP01 PL_ATTACK_00> at just the right time<lf>to increase damage.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_105498080>
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> During Backstep
-<string>Landing a Charged Slash after a Backstep<lf>allows you to jump high in the air. While<lf>airborne, you can follow up with different<lf>aerial attacks such as a Jumping Slash or<lf>a Falling Bash.
+<string>Landing a Charged Slash after a<lf>Backstep allows you to jump high<lf>in the air. While airborne, you can<lf>follow up with different aerial attacks<lf>such as a Aerial Slash or a<lf>Falling Bash.<lf><lf>After a <REF ActionGuideDataNameText_Wp01_MR_24479>,<lf>press <ICON WP01 PL_ATTACK_00> for a Jumping Slash,<lf>or press <ICON WP01 PL_ATTACK_01> for a Falling Bash.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string><ICON WP01 PL_ATTACK_00> While Jumping
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string><ICON WP01 PL_ATTACK_01> While Jumping
@@ -213,16 +213,16 @@
 <string><ICON WP01 PL_ATTACK_00> After Perfect Guard
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m1591131136>
-<string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_ATTACK_00>
+<string><ICON WP01 PL_ATTACK_SP> + <ICON WP01 PL_ATTACK_00>
 <string>An attack that can be performed<lf>easily, allowing you to quickly<lf>close the distance between you<lf>and your target.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
-<string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
+<string><ICON WP01 PL_ATTACK_SP> + <ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string>You can use certain items while your<lf>weapon is unsheathed.
+<string>You can use certain items while your<lf>weapon is drawn.<lf><lf>While using an item, press <ICON WP01 PL_ATTACK_00> to<lf>perform a Bladecoating Slash. This<lf>will allow you to attack while using<lf>the item.<lf><lf>Some items coat your blade, granting<lf>different effects depending on the<lf>item used.
 <string>
-<string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>A stabbing attack that is effective against<lf>wounds. After hitting a monster's wound<lf>or weak point, press <ICON WP01 PL_ATTACK_00> to follow up with<lf>a Falling Slash, or <ICON WP01 PL_ATTACK_01> for an Upswing Bash.
+<string><ICON WP01 PL_AIM> + <ICON WP01 PL_ATTACK_SP_B>
+<string>A stabbing attack that is effective<lf>against wounds. It can also be<lf>performed while in midair.<lf><lf>After hitting a monster's wound or<lf>weak point, press <ICON WP01 PL_ATTACK_00> to follow up<lf>with a Falling Slash, or <ICON WP01 PL_ATTACK_01> for an<lf>Upswing Bash.
 <string>
 <string>Basic Combo
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -250,14 +250,14 @@
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m365669696>
 <string>
-<string><ICON WP01 PL_ATTACK_00><ICON PLUS><ICON WP01 PL_ATTACK_01>
+<string><ICON WP01 PL_ATTACK_00> + <ICON WP01 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m468041344>
-<string><ICON WP01 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP01 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_937851328>
 <string>
 <string>Monster-Stunning Combo
-<string><ICON WP01 PL_MOVE_FRONT><ICON PLUS><ICON WP01 PL_ATTACK_01>
+<string><ICON WP01 PL_MOVE_FRONT> + <ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m1997549568>
 <string>A combo for stunning monsters.
 <string>
@@ -267,26 +267,26 @@
 <string><ICON WP01 PL_ATTACK_01>
 <string>
 <string>Hard Bash
-<string><ICON WP01 PL_ATTACK_00><ICON PLUS><ICON WP01 PL_ATTACK_01>
+<string><ICON WP01 PL_ATTACK_00> + <ICON WP01 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m468041344>
-<string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP01 PL_AIM> + <ICON WP01 PL_MOVE_BACK> + <ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>Charged Slash Combo
-<string>A Charged Slash can chain into the<lf>following attacks:<lf><lf>- Jumping Slash: Makes it easier to<lf>mount monsters.<lf>- Falling Bash: Deals stun damage.<lf>- Plunging Thrust: Deals a large<lf>amount of damage.
+<string>A Charged Slash can chain into the<lf>following attacks:<lf><lf>- Aerial Slash: Makes it easier to<lf>mount monsters.<lf>- Falling Bash: Deals stun damage.<lf>- Plunging Thrust: Deals a large<lf>amount of damage.
 <string>
 <string>
 <string>After Successful Hit
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
-<string><ICON WP01 PL_ATTACK_00><ICON PLUS><ICON WP01 PL_ATTACK_01>
+<string><ICON WP01 PL_ATTACK_00> + <ICON WP01 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m1201359616>
-<string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 PL_ATTACK_01>
+<string><ICON WP01 PL_AIM> + <ICON WP01 PL_MOVE_BACK> + <ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_105498080>
 <string>Perfect Rush Combo
 <string>A combo that chains into a Perfect<lf>Rush. After executing a Perfect Rush,<lf>you will jump high in the air. You<lf>can then follow up with either a<lf>Jumping Slash or a Falling Bash.
@@ -310,27 +310,27 @@
 <string><REF ActionGuideDataNameText_Wp02_165650304>
 <string>Entering Demon Mode will boost your<lf>attack, movement speed, and evasion,<lf>as well as, make you immune to knock-<lf>backs.<lf><lf>Blade Dance I, II, and III are a powerful<lf>series of attacks that consume the<lf>Demon Gauge.
 <string>
-<string><ICON WP02 PL_ATTACK_00><ICON PLUS><ICON WP02 PL_ATTACK_01>
+<string><ICON WP02 PL_ATTACK_00> + <ICON WP02 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp02_300353024>
 <string>
-<string><ICON WP02 PL_ATTACK_00><ICON PLUS><ICON WP02 PL_ATTACK_01>
+<string><ICON WP02 PL_ATTACK_00> + <ICON WP02 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp02_1565251968>
-<string><ICON WP02 PL_ATTACK_00><ICON PLUS><ICON WP02 PL_ATTACK_01>
+<string><ICON WP02 PL_ATTACK_00> + <ICON WP02 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp02_72416008>
-<string><ICON WP02 PL_ATTACK_00><ICON PLUS><ICON WP02 PL_ATTACK_01>
+<string><ICON WP02 PL_ATTACK_00> + <ICON WP02 PL_ATTACK_01>
 <string><INPUTMSG MsgGUI600200_01_008>
 <string><INPUTMSG MsgGUI600200_01_008_01>
 <string><REF ActionGuideDataNameText_Wp02_m1698437888>
-<string><ICON WP02 PL_ATTACK_00><ICON PLUS><ICON WP02 PL_ATTACK_01>
+<string><ICON WP02 PL_ATTACK_00> + <ICON WP02 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp02_1304483584>
 <string>
 <string><ICON WP02 PL_DODGE>
 <string>Demon Dodge (During Demon or Archdemon Mode)
 <string>A dodge that's faster than normal.<lf>A successful Perfect Evade will allow<lf>you to attack while dodging, and will<lf>buff you for a short amount of time.<lf><lf>Does not deplete the Demon Gauge<lf>while in Demon Mode.
 <string>
-<string><ICON WP02 PL_AIM><ICON PLUS><ICON WP02 PL_ATTACK_SP_B>
+<string><ICON WP02 PL_AIM> + <ICON WP02 PL_ATTACK_SP_B>
 <string><REF ActionGuideDataNameText_Wp02_m372107104>
 <string>A slashing attack effective against<lf>wounds. Hit a monster's wound to<lf>perform a Midair Spinning Blade Dance,<lf>an attack that spans the length of the<lf>monster and can destroy multiple<lf>wounds.<lf><lf>Alternatively, use <ICON WP02 PL_ATTACK_SP_B>, <ICON WP02 PL_ATTACK_00>, or <ICON WP02 PL_ATTACK_01> after<lf>leaping away from the monster to chain<lf>into Turning Tidedrill. This is useful for<lf>focusing on a wound and landing<lf>immediately without slicing all the way<lf>across the monster.
 <string>
@@ -369,12 +369,12 @@
 <string><ICON WP02 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp02_300353024>
-<string><ICON WP02 PL_ATTACK_00><ICON PLUS><ICON WP02 PL_ATTACK_01>
+<string><ICON WP02 PL_ATTACK_00> + <ICON WP02 PL_ATTACK_01>
 <string>
 <string>Archdemon Mode Combo
 <string><REF ActionGuideDataNameText_Wp02_m1698437888>
 <string><ICON WP02 PL_ATTACK_SP> After Blade Dance I
-<string>A combo that uses a large amount of<lf>the Demon Gauge, but deals massive<lf>damage.<lf><lf>After entering Demon Mode and using<lf>Blade Dance I with <ICON WP02 PL_ATTACK_00><ICON PLUS><ICON WP02 PL_ATTACK_01>, you can<lf>use <ICON WP02 PL_ATTACK_SP> to alternate between Demon<lf>Flurry and Blade Dance attacks.<lf><lf>Blade Dance III is a particularly damaging<lf>attack, so be sure to choose your combo<lf>path carefully based on the situation.
+<string>A combo that uses a large amount of<lf>the Demon Gauge, but deals massive<lf>damage.<lf><lf>After entering Demon Mode and using<lf>Blade Dance I with <ICON WP02 PL_ATTACK_00> + <ICON WP02 PL_ATTACK_01>, you can<lf>use <ICON WP02 PL_ATTACK_SP> to alternate between Demon<lf>Flurry and Blade Dance attacks.<lf><lf>Blade Dance III is a particularly damaging<lf>attack, so be sure to choose your combo<lf>path carefully based on the situation.
 <string>
 <string><ICON WP02 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp02_1565251968>
@@ -402,33 +402,33 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>A relentless smashing attack that can<lf>be repeated each time it hits a monster.<lf><lf>The powerful Big Bang Finisher can<lf>be used after landing the fourth Big<lf>Bang (Big Bang IV).<lf><lf>Missing even once will halt the combo.
+<string>A relentless smashing attack that can<lf>be repeated.<lf><lf>The powerful Big Bang Finisher can<lf>be used after landing four smashes.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Hold down <ICON WP04 PL_ATTACK_SP> to expend stamina and<lf>store up power. There are three charge<lf>levels, each with their own attack<lf>variation.<lf><lf>Press <ICON WP04 PL_ATTACK_01> to perform a Charged Step<lf>while charging, which will allow you<lf>to dodge attacks without losing your<lf>charge.
+<string>Hold <ICON WP04 merge="PL_ATTACK_SP,HOLD_ON"> to expend stamina and<lf>store up power. There are three charge<lf>levels, each with their own attack<lf>variation.<lf><lf>Press <ICON WP04 PL_ATTACK_01> to perform a Charged Step<lf>while charging, which will allow you<lf>to dodge attacks without losing your<lf>charge.
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameTextCommon_m78659720>
-<string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP04 PL_ATTACK_01>
+<string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP04 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
-<string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01> At Charge Level 3
+<string><ICON WP04 PL_ATTACK_00> + <ICON WP04 PL_ATTACK_01> At Charge Level 3
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>When your hammer is fully charged<lf>(level 3), you're able to perform<lf>a Mighty Charge. Releasing your<lf>charge early, performs a Mighty<lf>Charge Upswing, but fully charging<lf>a Mighty Charge allows you to unleash<lf>the powerful Mighty Charge Slam.
+<string>When your hammer is fully charged<lf>(level 3), you are able to perform<lf>a Mighty Charge. Releasing your<lf>charge early performs a Mighty<lf>Charge Upswing, but a full charge<lf>allows you to unleash the powerful<lf>Mighty Charge Slam.<lf><lf>You can also follow up a Charged Big<lf>Bang or Big Bang Finisher with a Mighty<lf>Charge.
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
 <string>
-<string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01> After Attacking
+<string><ICON WP04 PL_ATTACK_00> + <ICON WP04 PL_ATTACK_01> After Attacking
 <string>A spinning attack used as a follow-up<lf>after other attacks. Press <ICON WP04 PL_ATTACK_00> during<lf>the spin to use a different attack. The<lf>longer you spin, the more powerful<lf>the attack will become, but spinning<lf>too long without attacking will leave<lf>you open.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
-<string><ICON WP04 PL_AIM><ICON PLUS><ICON WP04 PL_ATTACK_SP_B>
+<string><ICON WP04 PL_AIM> + <ICON WP04 PL_ATTACK_SP_B>
 <string><REF ActionGuideDataNameText_Wp04_m1790485120>
-<string>A sweeping smash attack that is<lf>effective against wounds. Hit a<lf>monster's wound or weak point<lf>to spin, dealing damage to multiple<lf>places.<lf><lf>Press <ICON WP04 PL_ATTACK_SP> while rotating to charge<lf>while performing the attack.
+<string>A sweeping smash attack that is<lf>effective against wounds. Hit a<lf>monster's wound or weak point<lf>to spin, dealing damage to multiple<lf>places.<lf><lf>Press <ICON WP04 PL_ATTACK_SP> while spinning to charge<lf>while performing the attack.
 <string>
 <string>Basic Combo
 <string><ICON WP04 PL_ATTACK_00>
@@ -463,10 +463,10 @@
 <string>Spinning Bludgeon Combo
 <string><REF ActionGuideDataNameText_Wp04_86757720>
 <string><ICON WP04 PL_ATTACK_00>
-<string>Spinning Bludgeon Combo
+<string>A combo that's chained with<lf>Spinning Bludgeon.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
-<string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01>
+<string><ICON WP04 PL_ATTACK_00> + <ICON WP04 PL_ATTACK_01>
 <string>
 <string><ICON WP04 PL_ATTACK_00> During First Spin
 <string><REF ActionGuideDataNameText_Wp04_m32021162>
@@ -487,41 +487,41 @@
 <string><REF ActionGuideDataNameText_Wp05_166644960>
 <string>
 <string><INPUTMSG MsgGUI600200_01_011>
-<string>An attack that produces Note 2<lf>on the musical staff.<lf><lf>Pressing <ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> during<lf>the attack will allow you to produce<lf>another note.
+<string>An attack that produces Note 2<lf>on the musical staff.<lf><lf>Pressing <ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01> during<lf>the attack will allow you to produce<lf>another note.
 <string><REF ActionGuideDataNameText_Wp05_800331776>
 <string>
-<string><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp05_m671947712>
 <string>A basic attack that produces Note 3<lf>on the musical staff.<lf><lf>It allows you to easily hit a target<lf>behind you, and will move you<lf>backwards as you attack.
 <string>
 <string><INPUTMSG MsgGUI600200_01_012>
 <string><REF ActionGuideDataNameText_Wp05_m787884800>
-<string>An attack that produces Note 3<lf>on the musical staff.<lf><lf>Pressing <ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> during<lf>the attack will allow you to produce<lf>another note.
+<string>An attack that produces Note 3<lf>on the musical staff.<lf><lf>Pressing <ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01> during<lf>the attack will allow you to produce<lf>another note.
 <string>
-<string><ICON WP05 PL_MOVE_BACK><ICON PLUS><ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> During Combo
-<string>A quick attack that produces a note<lf>on the musical staff.<lf><lf>This attack can be used after a number<lf>of different attacks, with <ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01>, and<lf><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> each producing their own note.<lf><lf>If you time this well with a monster's<lf>incoming attack, you can perform a<lf>counterattack while reducing damage<lf>you receive, and you can also chain<lf>into other attacks.
+<string><ICON WP05 PL_MOVE_BACK> + <ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01> During Combo
+<string>A quick attack that produces a note<lf>on the musical staff.<lf><lf>This attack can be used after a number<lf>of different attacks, with <ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01>, and<lf><ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01> each producing their own note.<lf><lf>If you time this well with a monster's<lf>incoming attack, you can perform a<lf>counterattack while reducing damage<lf>you receive, and you can also chain<lf>into other attacks.
 <string>
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string>An attack that activates Melody Effects.<lf>Stocked melodies will be performed<lf>in order, but a specific melody can<lf>be selected using <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01>.<lf><lf>While Performing multiple melodies,<lf>press <ICON WP05 PL_ATTACK_SP> for a powerful Performance<lf>Beat. Then play an Encore with <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01><lf>to boost and extend Melody Effects.<lf><lf>The power of a Performance Beat and<lf>Encore will increase if you time them<lf>with the activation of Melody Effects.
+<string>While Performing multiple melodies,<lf>press <ICON WP05 PL_ATTACK_SP> for a powerful Performance<lf>Beat. Then play an Encore with <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01><lf>to boost and extend Melody Effects.<lf><lf>The power of a Performance Beat and<lf>Encore will increase if you time them<lf>with the activation of Melody Effects.
 <string>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
 <string>
-<string><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
-<string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string>A special attack that produces an Echo<lf>Bubble. The type of Echo Bubble you<lf>can create is determined by the hunting<lf>horn you have equipped.<lf><lf>When creating an Echo Bubble, you can<lf>produce up to three notes with either<lf><ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>.
+<string><ICON WP05 PL_ATTACK_SP> + <ICON WP05 PL_DODGE>
+<string>A special attack that produces an Echo<lf>Bubble. The type of Echo Bubble you<lf>can create is determined by the hunting<lf>horn you have equipped.<lf><lf>When creating an Echo Bubble, you can<lf>produce up to three notes with <ICON WP05 PL_ATTACK_00> or<lf><ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>.<lf><lf>Even when your weapon is sheathed,<lf>you can press <ICON WP05 PL_ATTACK_SP> + <ICON WP05 PL_DODGE> to create<lf>an Echo Bubble.
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
-<string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> With Melody Stocked
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
+<string><ICON WP05 PL_ATTACK_SP> + <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01> With Melody Stocked
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>Unlike normal performances, Special<lf>Performances will play the unique<lf>Melody Effect associated with the<lf>hunting horn you have equipped.<lf><lf>Once stocked, this melody will not<lf>be overwritten by new melodies.
 <string>
-<string><ICON WP05 PL_AIM><ICON PLUS><ICON WP05 PL_ATTACK_SP_B>
-<string>A Performance attack effective against<lf>wounds. You can produce up to six<lf>notes with either <ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01><lf>while Performing.<lf><lf>Playing the notes at the right time will<lf>deal additional damage.
+<string><ICON WP05 PL_AIM> + <ICON WP05 PL_ATTACK_SP_B>
+<string>A Performance attack effective against<lf>wounds. You can produce up to six<lf>notes with either <ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01><lf>while Performing.<lf><lf>Playing the notes at the right time will<lf>deal additional damage.
 <string>
 <string><REF ActionGuideDataNameText_Wp05_1317018112>
 <string>
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string>After creating an Echo Bubble, you will<lf>receive a special Melody Effect as long<lf>as you are within its area of effect.<lf><lf>It will also resonate as you Perform<lf>and play notes, dealing damage to<lf>any nearby monsters.
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>A Special Performance attack that<lf>can offset monster attacks. Its high<lf>damage ensures its usefulness as<lf>a normal attack as well.
+<string>A Special Performance attack that<lf>can offset monster attacks. Its high<lf>damage also ensures its usefulness<lf>as a normal attack.<lf><lf>Additionally, you can stock multiple<lf>melodies.
 <string>
 <string>A unique and powerful Performance<lf>attack that hits multiple times.<lf>Hitting a monster with the attack<lf>also triggers a sound wave with<lf>piercing properties, which causes<lf>significant additional damage.
 <string>
@@ -654,31 +654,31 @@
 <string>
 <string>Basic Combo
 <string><REF ActionGuideDataNameText_Wp05_1180191104>
-<string><ICON WP05 PL_MOVE_FRONT><ICON PLUS><ICON WP05 PL_ATTACK_00>
+<string><ICON WP05 PL_MOVE_FRONT> + <ICON WP05 PL_ATTACK_00>
 <string>A basic combo. Using Flourish will<lf>produce three notes.
 <string>
 <string><REF ActionGuideDataNameText_Wp05_800331776>
-<string><ICON WP05 PL_MOVE_FRONT><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_MOVE_FRONT> + <ICON WP05 PL_ATTACK_01>
 <string>
 <string>Powerful Combo
 <string><REF ActionGuideDataNameText_Wp05_m787884800>
-<string><ICON WP05 PL_MOVE_FRONT><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_MOVE_FRONT> + <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>
 <string>A powerful combo. Overhead Smash<lf>produces two notes, allowing you to<lf>deal a lot of damage while stocking<lf>notes on your musical staff.
 <string>
 <string><REF ActionGuideDataNameText_Wp05_2056927744>
-<string><ICON WP05 PL_MOVE_FRONT><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_MOVE_FRONT> + <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>
 <string>
 <string>Basic Perform Combo
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string><ICON WP05 PL_MOVE_FRONT><ICON PLUS><ICON WP05 PL_ATTACK_SP>
+<string><ICON WP05 PL_MOVE_FRONT> + <ICON WP05 PL_ATTACK_SP>
 <string>A Performance combo that takes<lf>advantage of gaps in a monster's<lf>defense.
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
-<string><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>
 <string>
 <string>Triple Melody Effect Combo
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string><ICON WP05 PL_MOVE_FRONT><ICON PLUS><ICON WP05 PL_ATTACK_SP>
+<string><ICON WP05 PL_MOVE_FRONT> + <ICON WP05 PL_ATTACK_SP>
 <string>A powerful combo useful against<lf>toppled monsters.<lf><lf>Time the Melody Effect usage with<lf>Performance Beat and Encore to deal<lf>massive damage.
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
@@ -688,15 +688,15 @@
 <string><ICON WP05 PL_ATTACK_SP>
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
-<string><ICON WP05 PL_ATTACK_SP> or <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_ATTACK_SP> or <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>
 <string>
 <string>Quick Perform Combo
 <string>Basic Attack
-<string><ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>
 <string>Using Perform after a Hilt Stab will<lf>activate Melody Effects faster than<lf>normal.
 <string>
 <string><REF ActionGuideDataNameText_Wp05_386094144>
-<string><ICON WP05 PL_MOVE_BACK><ICON PLUS><ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_MOVE_BACK> + <ICON WP05 PL_ATTACK_00> or <ICON WP05 PL_ATTACK_01> or <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
 <string><ICON WP05 PL_ATTACK_SP>
@@ -711,11 +711,11 @@
 <string>A basic combo starter that thrusts<lf>upwards. While in Focus Mode, the<lf>direction of the attack corresponds<lf>to the direction of the camera.<lf><lf>You can string the attack up to three<lf>times, with High Thrust III chaining<lf>into Charge Counter—its damage<lf>increasing the longer you charge<lf>the attack with <ICON WP06 PL_ATTACK_01>. Time this with<lf>a monster's attack to unleash the<lf>powerful Double Counter-thrust.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_m1479629056>
-<string><ICON WP06 PL_ATTACK_00><ICON PLUS><ICON WP06 PL_ATTACK_01>
+<string><ICON WP06 PL_ATTACK_00> + <ICON WP06 PL_ATTACK_01>
 <string>A thrusting attack performed while<lf>leaping forward.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_2049287808>
-<string><ICON WP06 PL_ATTACK_00><ICON PLUS><ICON WP06 PL_ATTACK_01> During Combo
+<string><ICON WP06 PL_ATTACK_00> + <ICON WP06 PL_ATTACK_01> During Combo
 <string>A large sweeping attack that can be<lf>performed during combos.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_m222102848>
@@ -732,14 +732,14 @@
 <string><ICON WP06 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
-<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string>A guard that triggers an automatic counter-<lf>attack after blocking an attack. Hold <ICON WP06 PL_ATTACK_SP> or<lf><ICON WP06 PL_ATTACK_01> to charge, and if you release at the right<lf>time in response to an incoming attack, you<lf>will trigger a Double Counter-thrust.<lf><lf>While charging a Charge Counter, you can<lf>transition into Power Guard with <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>.<lf>Power Guard greatly reduces guard <lf>reactions, at the cost of draining your <lf>stamina while you maintain the stance.
-<string>The counterattack following a Power Guard<lf>increases in power based on the number of<lf>attacks guarded and their strength.
+<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP06 PL_ATTACK_01>
+<string>A guard that triggers an automatic<lf>counterattack after blocking an attack.<lf>Hold <ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> or <ICON WP06 merge="PL_ATTACK_01,HOLD_ON"> to charge, and if you<lf>release at the right time in response<lf>to an incoming attack, you will trigger<lf>a Double Counter-thrust.<lf><lf>While readying a Charge Counter,<lf>you can transition into Power Guard<lf>with <ICON WP06 PL_ATTACK_SP> + <ICON WP06 PL_DODGE>. Power Guard greatly<lf>reduces guard reactions, at the cost<lf>of draining your stamina while you<lf>maintain the stance.
+<string>The counterattack following a Power<lf>Guard increases in power based on<lf>the number of consecutive attacks<lf>guarded and their strength.
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
-<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
+<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP06 PL_DODGE>
 <string>
 <string><REF ActionGuideDataNameText_Wp06_105937912>
-<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_00><ICON PLUS><ICON WP06 PL_ATTACK_01>
+<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP06 PL_ATTACK_00> + <ICON WP06 PL_ATTACK_01>
 <string><INPUTMSG MsgGUI600200_01_016>
 <string><INPUTMSG MsgGUI600200_01_016_01>
 <string><REF ActionGuideDataNameText_Wp06_1760401280>/<REF ActionGuideDataNameText_Wp06_1210626816>
@@ -754,10 +754,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_894130624>
 <string><ICON WP06 PL_ATTACK_01> After Successful Guard
-<string>A forward-stepping counterattack<lf>that can be performed after using<lf>Guard. While it deals more damage<lf>than a Return Thrust, it will leave<lf>you open for longer.
+<string>A forward-stepping counterattack<lf>that can be performed after guarding.<lf>While it deals more damage than a<lf>Return Thrust, it will leave you open<lf>for longer.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1728314368>
-<string><ICON WP06 PL_AIM><ICON PLUS><ICON WP06 PL_ATTACK_SP_B>
+<string><ICON WP06 PL_AIM> + <ICON WP06 PL_ATTACK_SP_B>
 <string>A shield attack that is effective against<lf>wounds. Hitting a monster's wound<lf>or weak point will allow you to deal<lf>damage multiple times.<lf><lf>Press <ICON WP06 PL_ATTACK_SP_B> during a Focus Strike to<lf>finish the attack at any time.
 <string>
 <string>Basic Combo into Triple Thrust
@@ -800,7 +800,7 @@
 <string><ICON WP06 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp06_13135>
-<string><ICON WP06 PL_ATTACK_00><ICON PLUS><ICON WP06 PL_ATTACK_01>
+<string><ICON WP06 PL_ATTACK_00> + <ICON WP06 PL_ATTACK_01>
 <string>
 <string><ICON WP_GUNLANCE> Gunlance
 <string><REF ActionGuideDataNameText_Wp07_1940934784>
@@ -808,11 +808,11 @@
 <string>A forward thrust attack. Use <ICON WP07 PL_ATTACK_00><lf>to chain into Lateral Thrust II,<lf>then <ICON WP07 PL_ATTACK_00> again to use Wide Sweep.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m318721248>
-<string><ICON WP07 PL_MOVE_FRONT><ICON PLUS><ICON WP07 PL_ATTACK_00>
-<string>A forward-stepping thrust.<lf><lf>It can be chained into Overhead Smash<lf>with <ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>, then Burst Fire with <ICON WP07 PL_ATTACK_01><lf>or Wide Sweep with <ICON WP07 PL_ATTACK_00>.
+<string><ICON WP07 PL_MOVE_FRONT> + <ICON WP07 PL_ATTACK_00>
+<string>A forward-stepping thrust.<lf><lf>It can be chained into Overhead Smash<lf>with <ICON WP07 PL_ATTACK_00> + <ICON WP07 PL_ATTACK_01>, then Burst Fire with <ICON WP07 PL_ATTACK_01><lf>or Wide Sweep with <ICON WP07 PL_ATTACK_00>.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1347992960>
-<string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
+<string><ICON WP07 PL_ATTACK_00> + <ICON WP07 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1677525760>
 <string><ICON WP07 PL_ATTACK_01>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><ICON WP07 PL_ATTACK_00> After Wide Sweep
-<string>An attack that fires your Wyrmstake<lf>Cannon. It deals repeated damage to<lf>the part it hits before ending with an<lf>explosion, inflicting fire damage that<lf>burns through the monster's hide.
-<string>
+<string>Press <ICON WP07 PL_ATTACK_00> to fire a Wyrmstake Shot<lf>from your Wyrmstake Cannon. It<lf>deals repeated damage to the part<lf>it hits before ending with an explosion,<lf>inflicting fire damage that burns<lf>through the monster's hide.<lf><lf>Repeatedly press <ICON WP07 merge="PL_ATTACK_01,REPEAT_ON"> to follow up<lf>with a Wyrmstake Rapid Burst that<lf>fires shells. When you run out of<lf>shells, the Wyrmstake Cannon will<lf>fire a final explosion.
+<string>After firing your Wyrmstake Cannon<lf>or a Wyrmstake Rapid Burst, press <ICON WP07 PL_ATTACK_00><lf>to follow up with a Loading Slash,<lf>which reloads shells and the<lf>Wyrmstake Cannon.
 <string><REF ActionGuideDataNameText_Wp07_646080000>
-<string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01> After Wide Sweep
-<string>An attack that fires all remaining<lf>shells and the Wyrmstake Cannon.<lf><lf>Press <ICON WP07 PL_ATTACK_00> or <ICON WP07 PL_ATTACK_01> after a Wyrmstake<lf>Full Blast to follow up with a Multi<lf>Wyrmstake Full Blast.
+<string><ICON WP07 PL_ATTACK_00> + <ICON WP07 PL_ATTACK_01> After Wide Sweep
+<string>An attack that fires all remaining<lf>shells and a Wyrmstake Shot.<lf><lf>Press <ICON WP07 PL_ATTACK_00> or <ICON WP07 PL_ATTACK_01> after a Wyrmstake<lf>Full Blast to follow up with a Multi<lf>Wyrmstake Full Blast.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,10 +837,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string>An attack that charges shells before<lf>firing them all at once, dealing fire<lf>damage that burns through the<lf>monster's hide.
+<string>An attack that charges shells before<lf>firing them all at once, initiating<lf>a blast imbued with your weapon's<lf>elemental attribute. The resulting<lf>damage pierces a monster's hide.<lf><lf>Charge time is greatly reduced when<lf>performed after a Perfect Guard, after<lf>destroying a wound with a Focus Strike:<lf>Drake Auger, or after a Loading Slash.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
-<string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
+<string><ICON WP07 PL_ATTACK_00> + <ICON WP07 PL_ATTACK_01>
 <string>An upwards slash.<lf><lf>Press <ICON WP07 PL_ATTACK_01> after a Rising Slash to<lf>perform a Shelling attack, or <ICON WP07 PL_ATTACK_00><lf>to perform an Overhead Smash.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1588566656>
@@ -848,20 +848,20 @@
 <string>Press <ICON WP07 PL_ATTACK_00> while guarding to perform<lf>Guard Thrust I.<lf><lf>If you successfully execute a Perfect<lf>Guard, press <ICON WP07 PL_ATTACK_00> for Overhead Smash.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
-<string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>Reload shells and the Wyrmstake<lf>Cannon. You will automatically<lf>block attacks while reloading.
+<string><ICON WP07 PL_ATTACK_SP> + <ICON WP07 PL_ATTACK_01>
+<string>Reloads shells and the Wyrmstake<lf>Shot. You will automatically<lf>block attacks while reloading.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
-<string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01> During Combo
-<string>Reload shells only. You will<lf>automatically block attacks<lf>while reloading.
+<string><ICON WP07 PL_ATTACK_SP> + <ICON WP07 PL_ATTACK_01> During Combo
+<string>Reloads shells only. You will<lf>automatically block attacks<lf>while reloading.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m26915160>
-<string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
+<string><ICON WP07 PL_ATTACK_SP> + <ICON WP07 PL_ATTACK_00> + <ICON WP07 PL_ATTACK_01>
 <string>Use one half of the Wyvern's Fire Gauge<lf>to unleash the powerful Wyvern's Fire,<lf>inflicting fire damage that penetrates<lf>a monster's hide.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
-<string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>A thrusting drill attack effective<lf>against wounds. Hit a monster's<lf>wound or weak point to extend the<lf>length of the attack and allow you to<lf>finish by firing the Wyrmstake Cannon.<lf><lf>You can also fire the Wyrmstake Cannon<lf>early by pressing <ICON WP07 PL_ATTACK_SP_B> during the<lf>drill attack.
+<string><ICON WP07 PL_AIM> + <ICON WP07 PL_ATTACK_SP_B>
+<string>A thrusting drill attack effective<lf>against wounds. Hit a monster's<lf>wound or weak point to extend<lf>the length of the attack, then<lf>finish with a Wyrmstake Shot.<lf><lf>You can also fire a Wyrmstake<lf>Shot early by pressing <ICON WP07 PL_ATTACK_SP_B><lf>during the drill attack.
 <string>
 <string><REF RefEquipment_SORT_0004>
 <string>There are three types of shelling:<lf>normal, wide, and long.<lf><lf>Normal shells have the most capacity.<lf>Wide shells make for more powerful<lf>Shelling and Wyvern's Fire attacks.<lf>Long shells make for more powerful<lf>Wyrmstake Cannon attacks.
@@ -898,14 +898,14 @@
 <string><INPUTMSG MsgGUI600200_01_020>
 <string>
 <string><REF ActionGuideDataNameText_Wp07_646080000>
-<string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
+<string><ICON WP07 PL_ATTACK_00> + <ICON WP07 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp07_372457152>
 <string><ICON WP07 PL_ATTACK_00> or <ICON WP07 PL_ATTACK_01>
 <string>
 <string>Burst Fire Combo
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
-<string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
+<string><ICON WP07 PL_ATTACK_00> + <ICON WP07 PL_ATTACK_01>
 <string>A basic combo that chains into<lf>Burst Fire.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1347992960>
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE> Switch Axe
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string>A basic Axe Mode combo:<lf><ICON WP08 PL_ATTACK_00> Axe: Overhead Slash →<lf><ICON WP08 PL_ATTACK_00> Axe: Side Slash →<lf><ICON WP08 PL_ATTACK_00> Axe: Spiral Burst Slash.<lf><lf>An Axe: Spiral Burst Slash will replenish<lf>a large amount of your Switch Gauge.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> to perform an Axe:<lf>Forward Slash, a mid-range, forward-<lf>moving attack.
+<string>A basic Axe Mode combo:<lf><ICON WP08 PL_ATTACK_00> Axe: Overhead Slash →<lf><ICON WP08 PL_ATTACK_00> Axe: Double Side Slash →<lf><ICON WP08 PL_ATTACK_00> Axe: Spiral Burst Slash.<lf><lf>An Axe: Spiral Burst Slash will replenish<lf>a large amount of your Switch Gauge.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT> + <ICON WP08 PL_ATTACK_00> to perform an Axe:<lf>Forward Slash—a mid-range, forward-<lf>moving attack.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> will repeatedly perform an Axe:<lf>Wild Swing. After executing an Axe:<lf>Wild Swing at least twice, press <ICON WP08 PL_ATTACK_00><lf>to perform an Axe: Heavy Slam, which<lf>will transition you into Power Axe Mode.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01> to perform an Axe:<lf>Forward Overhead Slash, a long-range,<lf>forward-moving attack.
+<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> will repeatedly perform an Axe:<lf>Wild Swing. After executing an Axe:<lf>Wild Swing at least twice, press <ICON WP08 PL_ATTACK_00><lf>to perform an Axe: Heavy Slam,<lf>which will transition you into Power<lf>Axe Mode.<lf><lf>After the third hit, Axe: Wild Swing<lf>increases in power, also boosting<lf>the power of the following Axe:<lf>Heavy Slam and Axe: Morph Sweep.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
-<string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>An upwards slash that can offset<lf>monster attacks.<lf><lf>If your attack knocks a monster back,<lf>press <ICON WP08 PL_ATTACK_00> to follow up with an Axe:<lf>Follow-up Heavy Slam, which will<lf>transition you into Power Axe Mode<lf>or press <ICON WP08 PL_ATTACK_SP> to follow up with an Axe:<lf>Follow-up Morph Slash, which will<lf>transition you into Sword Mode.
+<string><ICON WP08 PL_ATTACK_00> + <ICON WP08 PL_ATTACK_01>
+<string>An upwards slash that can offset<lf>monster attacks. The timing of the<lf>attack can be delayed with<lf><ICON WP08 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP08 merge="PL_ATTACK_01,HOLD_ON">.<lf><lf>If your attack knocks a monster back,<lf>press <ICON WP08 PL_ATTACK_00> to follow up with an Axe:<lf>Follow-up Heavy Slam, which will<lf>transition you into Power Axe Mode<lf>or press <ICON WP08 PL_ATTACK_SP> to follow up with an Axe:<lf>Follow-up Morph Slash, which will<lf>transition you into Sword Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><ICON WP08 PL_ATTACK_00> Upon Perfect Offset
@@ -937,7 +937,7 @@
 <string><ICON WP08 PL_ATTACK_SP> Upon Perfect Offset
 <string>
 <string><REF ActionGuideDataNameText_Wp08_1185187840>
-<string><ICON WP08 PL_MOVE_BACK><ICON PLUS><ICON WP08 PL_ATTACK_01> During Combo
+<string><ICON WP08 PL_MOVE_BACK> + <ICON WP08 PL_ATTACK_01> During Combo
 <string>A high-reaching attack while<lf>moving backwards.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m454460192>
@@ -945,7 +945,7 @@
 <string><INPUTMSG MsgGUI600200_01_021>
 <string><INPUTMSG MsgGUI600200_01_021_01>
 <string><REF ActionGuideDataNameText_Wp08_486853024>
-<string><ICON WP08 PL_AIM><ICON PLUS><ICON WP08 PL_ATTACK_SP_B>
+<string><ICON WP08 PL_AIM> + <ICON WP08 PL_ATTACK_SP_B>
 <string>A slashing attack that is effective<lf>against wounds.<lf><lf>Hitting a monster's wound or weak<lf>point will land multiple hits that chain<lf>into a Power Axe Finisher, dealing<lf>massive damage. Alternatively, use <ICON WP08 PL_ATTACK_SP><lf>mid-attack to morph into Sword Mode<lf>to conclude with an Element Discharge<lf>Finisher.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m1280417792>
@@ -960,23 +960,23 @@
 <string>Press <ICON WP08 PL_ATTACK_01> after Sword: Double Slash for<lf>Sword: Heavenward Flurry, which will<lf>fill the Amp Gauge by a large amount.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m1381817088>
-<string><ICON WP08 PL_ATTACK_SP><ICON PLUS><ICON WP08 PL_ATTACK_00>
+<string><ICON WP08 PL_ATTACK_SP> + <ICON WP08 PL_ATTACK_00>
 <string>Perform a Sword: Counter Rising Slash<lf>right when a monster attacks and you<lf>will unleash a two-hit counterattack.<lf>Succeeding will also prevent you from<lf>being knocked back or sent flying.<lf>Press <ICON WP08 PL_ATTACK_01> after the counterattack to<lf>follow up with a Sword: Heavenward<lf>Flurry.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m28020688>
-<string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
+<string><ICON WP08 PL_ATTACK_00> + <ICON WP08 PL_ATTACK_01>
 <string>Press <ICON WP08 merge="PL_ATTACK_00,REPEAT_ON"> repeatedly after Element<lf>Discharge for an explosive finishing<lf>attack. You will automatically morph<lf>into Axe Mode after the explosion.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_52943932>
-<string><ICON WP08 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP08 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP08 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP08 merge="PL_ATTACK_01,HOLD_ON">
 <string>You can unleash a Zero Sum Discharge<lf>by performing an Element Discharge<lf>in the Amped State. Once grabbed onto<lf>the side of the monster, use <ICON WP08 merge="PL_ATTACK_00,REPEAT_ON"> to<lf>perform a Zero Sum Discharge Finisher.<lf>After the finisher, your weapon will<lf>return to Axe Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m84158064>
-<string><ICON WP08 PL_ATTACK_SP><ICON PLUS><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
+<string><ICON WP08 PL_ATTACK_SP> + <ICON WP08 PL_ATTACK_00> + <ICON WP08 PL_ATTACK_01>
 <string>A powerful attack available in Sword<lf>Mode. An extra damage-dealing<lf>explosion will occur if used in the<lf>Amped State. You will morph into<lf>Axe Mode after the attack.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_26943142>
-<string><ICON WP08 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
+<string><ICON WP08 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP08 PL_ATTACK_00> + <ICON WP08 PL_ATTACK_01>
 <string>A powerful attack only available in<lf>the Amped State.<lf><lf>You can also use <ICON WP08 merge="PL_ATTACK_SP,HOLD_ON"> to follow up an<lf>Element Discharge with a Full Release<lf>Slash. After the attack, you will morph<lf>into Axe Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m454460192>
@@ -984,7 +984,7 @@
 <string><INPUTMSG MsgGUI600200_01_023>
 <string><INPUTMSG MsgGUI600200_01_023_01>
 <string><REF ActionGuideDataNameText_Wp08_486853024>
-<string><ICON WP08 PL_AIM><ICON PLUS><ICON WP08 PL_ATTACK_SP_B>
+<string><ICON WP08 PL_AIM> + <ICON WP08 PL_ATTACK_SP_B>
 <string>A slashing attack that is effective<lf>against wounds.<lf><lf>Hitting a monster's wound or weak<lf>point will land multiple hits that chain<lf>into an Element Discharge Finisher,<lf>dealing massive damage. Alternatively,<lf>use <ICON WP08 PL_ATTACK_SP> mid-attack to morph into Axe<lf>Mode to conclude with a Power Axe<lf>Finisher.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m694198912>
@@ -1011,9 +1011,9 @@
 <string>Combo for Quick Switch Gauge Fill
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string>A basic combo to fill the Switch Gauge<lf>while in Axe Mode.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> to start the combo with<lf>an Axe: Forward Slash or use <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01> to<lf>start it with an Axe: Forward Overhead<lf>Slash.<lf><lf>Positioning is key so choose your attack<lf>based on the distance to your target.
+<string>A basic combo to fill the Switch Gauge<lf>while in Axe Mode.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT> + <ICON WP08 PL_ATTACK_00> to start the combo with<lf>an Axe: Forward Slash or use <ICON WP08 PL_MOVE_FRONT> + <ICON WP08 PL_ATTACK_01> to<lf>start it with an Axe: Forward Overhead<lf>Slash.<lf><lf>Positioning is key so choose your attack<lf>based on the distance to your target.
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string>Axe: Double Side Slash
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1054,7 +1054,7 @@
 <string>
 <string>Powerful Combo When Monster is Open
 <string><REF ActionGuideDataNameText_Wp08_m28020688>
-<string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
+<string><ICON WP08 PL_ATTACK_00> + <ICON WP08 PL_ATTACK_01>
 <string>A powerful combo when you have<lf>an opening against a monster.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m1280417792>
@@ -1073,22 +1073,22 @@
 <string>The Sword: Charged Double Slash<lf>requires careful timing to perform.<lf><ICON WP09 merge="PL_ATTACK_01,HOLD_ON"> to charge the attack then release<lf>it right when the monster attacks. If<lf>the timing is off, you will perform a<lf>Sword: Charged Rising Slash instead.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m324722336>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>A lunging slash that moves you forward.<lf><lf><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> Sword: Forward Slash →<lf><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> Sword: Shield Thrust →<lf><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> Axe: Amped Element Discharge
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>
+<string>A lunging slash that moves you forward.<lf><lf><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> Sword: Forward Slash →<lf><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> Sword: Shield Thrust →<lf><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> Axe: Amped Element Discharge
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Guard against attacks using your<lf>shield. Guarding at just the right time<lf>will result in a Perfect Guard.<lf><lf>If successful, press <ICON WP09 PL_ATTACK_00> for Savage Axe<lf>Slash.
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><ICON WP09 PL_ATTACK_00> After Perfect Guard
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
-<string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
+<string><ICON WP09 PL_ATTACK_SP> + <ICON WP09 PL_ATTACK_00>
 <string>An attack that will morph your weapon<lf>from Sword Mode to Axe Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_327145088>
-<string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_01>
+<string><ICON WP09 PL_ATTACK_SP> + <ICON WP09 PL_ATTACK_01>
 <string>Use accumulated Sword Energy to fill<lf>the Charge Blade's phials. If the phials<lf>are already full, the surplus will enhance<lf>them.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1699645312>
@@ -1096,7 +1096,7 @@
 <string>Spend phials to give your shield<lf>an Element Boost, which will enhance<lf>your guard and allow you to perform<lf>an Axe: Super Amped Element Discharge.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> While Charging
+<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> While Charging with Element Boost
 <string>Boosts the charge blade's sword after<lf>an Element Boost. While empowered,<lf>sword attacks will not deflect off of a<lf>monster's hide.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
@@ -1104,7 +1104,7 @@
 <string><INPUTMSG MsgGUI600200_01_026>
 <string><INPUTMSG MsgGUI600200_01_026_01>
 <string><REF ActionGuideDataNameText_Wp09_708029760>
-<string><ICON WP09 PL_AIM><ICON PLUS><ICON WP09 PL_ATTACK_SP_B>
+<string><ICON WP09 PL_AIM> + <ICON WP09 PL_ATTACK_SP_B>
 <string>A slashing attack effective against<lf>wounds.<lf><lf>Performs a leaping sword attack<lf>from either Sword Mode or Axe<lf>Mode. Hitting a wound will put<lf>you into Power Axe Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m2127622656>
@@ -1116,22 +1116,22 @@
 <string>A multi-hit attack that consumes one<lf>phial.<lf><lf><ICON WP09 PL_ATTACK_01> Axe: Element Discharge I →<lf><ICON WP09 PL_ATTACK_01> Axe: Element Discharge II →<lf><ICON WP09 PL_ATTACK_01> Axe: Amped Element Discharge<lf><lf>Hold <ICON WP09 PL_ATTACK_01> while in Power Axe Mode to<lf>perform a multi-hit attack that deals<lf>massive damage.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>Amped Element Discharge can be<lf>chained with <ICON WP09 PL_ATTACK_01> into Axe: Amped<lf>Element Discharge Follow-up.<lf><lf>Hold <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> or <ICON WP09 PL_ATTACK_01> while in Power<lf>Axe Mode to unleash a multi-hit attack<lf>that deals massive damage.<lf><lf>Press <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> (with Element Boost) to<lf>perform an Axe: Super Amped Element<lf>Discharge or <ICON WP09 PL_ATTACK_SP> (while readying Axe:<lf>Amped Element Discharge) to perform<lf>an Elemental Roundslash which also<lf>activates Element Boost.
-<string>
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>
+<string>Amped Element Discharge can be<lf>chained with <ICON WP09 PL_ATTACK_01> into Axe: Amped<lf>Element Discharge Follow-up.<lf><lf>Hold <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> or <ICON WP09 PL_ATTACK_01> while in Power<lf>Axe Mode to unleash a multi-hit attack<lf>that deals massive damage. Press <ICON WP09 PL_ATTACK_01><lf>for an Axe: Amped Element Discharge<lf>Follow-up, which has an offset effect.<lf>You can also delay the attack's timing<lf>by using <ICON WP09 merge="PL_ATTACK_01,HOLD_ON">.
+<string>With Element Boost, press <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01><lf>to perform an Axe: Super Amped Element<lf>Discharge. While readying an Axe: Amped<lf>Element Discharge, press <ICON WP09 PL_ATTACK_SP> to perform<lf>an Elemental Roundslash, which also<lf>activates Element Boost.
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
 <string>An attack that will morph your weapon<lf>from Axe Mode to Sword Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_708029760>
-<string><ICON WP09 PL_AIM><ICON PLUS><ICON WP09 PL_ATTACK_SP_B>
+<string><ICON WP09 PL_AIM> + <ICON WP09 PL_ATTACK_SP_B>
 <string>A slashing attack effective against<lf>wounds.<lf><lf>Performs a leaping sword attack<lf>from either Sword Mode or Axe<lf>Mode. Hitting a wound will put<lf>you into Power Axe Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m970370816>⇔<REF ActionGuideDataNameText_Wp09_1106936064>
 <string>The charge blade is able to morph<lf>between two modes: Sword Mode<lf>and Axe Mode. If your shield is readied<lf>while morphing, you will automatically<lf>guard against attacks.
 <string>
 <string>Guarding Attacks
-<string>Some attacks in Sword Mode can also<lf>guard. Timing a move so the shield<lf>faces the incoming attack will let you<lf>automatically guard.<lf><lf>After successfully guarding with one<lf>of these Sword Mode attacks, press<lf><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> (with Element Boost) to<lf>follow up with an Axe: Super Amped<lf>Element Discharge.
+<string>Some attacks in Sword Mode can also<lf>guard. Timing a move so the shield<lf>faces the incoming attack will let you<lf>automatically guard.<lf><lf>After successfully guarding with one<lf>of these Sword Mode attacks, press<lf><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> (with Element Boost) to<lf>follow up with an Axe: Super Amped<lf>Element Discharge.
 <string>
 <string>Charge Gauge
 <string>Sword attacks will store Sword Energy,<lf>which can then be used to fill phials<lf>when the gauge is yellow or above.<lf><lf>Accumulating too much Sword Energy<lf>will make your attacks deflect.
@@ -1153,7 +1153,7 @@
 <string>
 <string>Sword: Basic Combo
 <string><REF ActionGuideDataNameText_Wp09_m324722336>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>
 <string>A combo that allows you to close in<lf>from afar using a Sword: Shield Thrust.<lf><lf>Using a Sword: Charged Double Slash<lf>instead of a Sword: Return Stroke will<lf>quickly fill the Charge Gauge.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_530797824>
@@ -1163,7 +1163,7 @@
 <string><ICON WP09 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m406475264>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>
 <string>
 <string>Element Boost Combo
 <string><REF ActionGuideDataNameText_Wp09_1630431488>
@@ -1171,35 +1171,35 @@
 <string>A combo that allows you to execute<lf>a Shield: Element Boost, which can<lf>also be performed by charging during<lf>any basic combo.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_327145088>
-<string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_01>
+<string><ICON WP09 PL_ATTACK_SP> + <ICON WP09 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1699645312>
 <string><ICON WP09 merge="PL_ATTACK_01,HOLD_ON">
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m406475264>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>
 <string>
 <string>3+ Phial Elemental Discharge Combo
 <string><REF ActionGuideDataNameText_Wp09_m406475264>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>
 <string>A combo that chains a Sword: Shield<lf>Thrust into an Axe: Amped Element<lf>Discharge.<lf><lf>The combo ends with an Axe: Super<lf>Amped Element Discharge, dealing<lf>massive damage.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1126951936>
 <string><ICON WP09 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_2057398656>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>
 <string>
 <string>Axe: Super Amped Element Discharge Combo
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
-<string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
+<string><ICON WP09 PL_ATTACK_SP> + <ICON WP09 PL_ATTACK_00>
 <string>After guarding with a guarding attack,<lf>you can unleash an Axe: Super Amped<lf>Element Discharge.<lf><lf>Using Element Boost will reduce the<lf>vulnerability window after guarding,<lf>making this combo easier to perform.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_2057398656>
-<string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> After Guarding with an Attack that Guards
+<string><ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> After Guarding with an Attack that Guards
 <string>
 <string><ICON WP_INSECTGLAIVE> Insect Glaive
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
@@ -1211,30 +1211,30 @@
 <string>A sweeping attack that covers a wide<lf>area. It will also recall Kinsects if used<lf>while in Focus Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_816598592>
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
-<string>Commands your Kinsect to attack<lf>a monster part marked by your reticle<lf>in order to gather Extract.<lf><lf>Hold <ICON WP10 PL_ATTACK_SP>: Display the reticle<lf>Press <ICON WP10 PL_ATTACK_SP>: Mark Target
+<string><ICON WP10 PL_ATTACK_SP> + <ICON WP10 PL_ATTACK_00>
+<string>Commands your Kinsect to attack<lf>a monster part marked by your reticle<lf>in order to gather Extract.<lf><lf>Hold <ICON WP10 PL_ATTACK_SP>: Display the reticle<lf>Press <ICON WP10 PL_ATTACK_SP>: Mark Target<lf><lf>While the Kinsect is stationary in<lf>midair, it enters a charged state.<lf>Using Kinsect: Harvest Extract again<lf>will unleash a more powerful rush.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_SP> + <ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
 <string><ICON WP10 merge="PL_ATTACK_00,HOLD_ON"> will charge your Kinsect's attack,<lf>allowing them to gather Extract from<lf>each part of the monster that it<lf>passes through.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_607158400>
 <string><ICON WP10 PL_ATTACK_00><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1536680576>
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01> While Kinsect is in Flight
+<string><ICON WP10 PL_ATTACK_SP> + <ICON WP10 PL_ATTACK_01> While Kinsect is in Flight
 <string>Orders the Kinsect to return to you,<lf>and the Extracts it brings back will<lf>strengthen you.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string>Kinsect: Mark Target I
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Marking a target directs your Kinsect<lf>to focus their attacks on a specific<lf>part of a monster.<lf><lf>When your Kinsect attacks the marked<lf>part, they leave behind Kinsect Powder.
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
-<string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>Mark a monster part from long-range<lf><lf>Your Kinsect will attack the marked<lf>body part, leaving behind Kinsect<lf>Powder.
+<string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP10 PL_ATTACK_SP_B>
+<string>Marks a monster part from long-range.<lf><lf>Your Kinsect will attack the marked<lf>body part, leaving behind Kinsect<lf>Powder.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_DODGE>
+<string><ICON WP10 PL_ATTACK_SP> + <ICON WP10 PL_DODGE>
 <string><INPUTMSG MsgGUI600200_01_029>
 <string><INPUTMSG MsgGUI600200_01_029_01>
 <string><REF ActionGuideDataNameText_Wp01_m203637856>
@@ -1247,18 +1247,18 @@
 <string><ICON WP10 PL_DODGE> (Midair)
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
-<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>A thrusting attack that is effective<lf>against wounds.<lf><lf>After hitting a wound or weak point,<lf>your Kinsect will pierce through the<lf>monster, collecting Red, White, and<lf>Orange Extracts as it passes through.
+<string><ICON WP10 PL_AIM> + <ICON WP10 PL_ATTACK_SP_B>
+<string>A thrusting attack that is effective<lf>against wounds. Can also be<lf>performed while in midair.<lf><lf>After hitting a wound or weak point,<lf>your Kinsect will pierce through the<lf>monster, collecting Red, White, and<lf>Orange Extracts as it passes through.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON"> With Red Extract
-<string>With Red Extract stocked, you can hold <ICON WP10 PL_ATTACK_01><lf>to charge, and the charge will sustain<lf>even while performing other actions.<lf>Release <ICON WP10 PL_ATTACK_01> after a short time to perform<lf>a Descending Slash (if released while<lf>on the ground) or a Descending Thrust<lf>(while in the air). These moves can be<lf>chained into from a variety of other<lf>attacks, and can also be performed<lf>without the need to charge with <ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>.
-<string>Press <ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> (with all three Extracts<lf>stocked) after a Descending Slash or<lf>Thrust to unleash a powerful finisher.<lf>While the finisher consumes all three<lf>Extracts, your Kinsect will restock it<lf>with Extract it has gathered during<lf>the finisher.
+<string>With Red Extract stocked, you can hold<lf><ICON WP10 PL_ATTACK_01> to charge, and the charge will sustain<lf>even while performing other actions.<lf>Release <ICON WP10 PL_ATTACK_01> after a short time to perform<lf>a Descending Slash (if released while<lf>on the ground) or a Descending Thrust<lf>(while in the air).<lf><lf>These moves can be chained into from<lf>a variety of other attacks, and can also<lf>be performed without the need to<lf>charge with <ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>.
+<string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
-<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> With Three Extracts
+<string><ICON WP10 PL_AIM> + <ICON WP10 PL_ATTACK_01> With 3 Extracts
 <string>
 <string>Kinsects
 <string>Insects that fight alongside you via<lf>orders from your Insect Glaive.<lf>Kinsects can gather different Extracts<lf>from monsters that will power you up.<lf>There are a wide variety of Kinsects<lf>you can equip and strengthen.
@@ -1267,14 +1267,14 @@
 <string>If you attack while in Focus Mode<lf>(using <ICON WP10 PL_AIM>), your Kinsect will attack<lf>at the same time while simultaneously<lf>harvesting Extract.<lf><lf>Your Kinsect's trajectory will also<lf>change in accordance with your attacks.
 <string>
 <string><REF RefStatus_0008_002_00>
-<string>Kinsects will leave behind a cloud<lf>of dust called Kinsect Powder when<lf>attacking a marked monster part.<lf>Attacking the powder will detonate<lf>it, triggering a number of different<lf>effects.<lf><lf><COLOR preset="TXT_Accent">Blast</COLOR>: Builds up blast<lf><COLOR preset="TXT_Accent">Poison</COLOR>: Builds up poison<lf><COLOR preset="TXT_Accent">Paralysis</COLOR>: Builds up paralysis<lf><COLOR preset="TXT_Accent">Recover</COLOR>: Slightly restores your health
-<string>
+<string>Kinsects will leave behind a cloud<lf>of dust called Kinsect Powder when<lf>attacking a marked monster part.<lf><lf>Detonate the powder by attacking<lf>with an Overhead Smash, a Tornado<lf>Slash, or an Inverted Tornado Slash,<lf>triggering a number of different<lf>effects. Using multiple types of<lf>Kinsect Powder at once enhances<lf>their effects.
+<string><COLOR preset="TXT_Accent">Blast</COLOR>: Builds up blast<lf><COLOR preset="TXT_Accent">Poison</COLOR>: Builds up poison<lf><COLOR preset="TXT_Accent">Paralysis</COLOR>: Builds up paralysis<lf><COLOR preset="TXT_Accent">Recover</COLOR>: Slightly restores your health
 <string>Extracts
 <string>A substance extracted from monsters.<lf>There are four kinds: Red, White,<lf>Orange, and Green. The color you can<lf>extract differs depending on the parts<lf>of each monster.<lf><lf>Absorb gathered Extracts by recalling<lf>your Kinsect. Each color grants a<lf>different effect, but multiple colors<lf>at once will yield even more effects.<lf><lf>The effects end after some time.
 <string>
 <string>Extract Effects
-<string>Different colors of Extracts provide<lf>different effects. Combine multiple<lf>colors to produce even more effects.<lf><lf><COLOR preset="TXT_Accent">Red</COLOR>: Allows you to charge with <ICON WP10 PL_ATTACK_01><lf><COLOR preset="TXT_Accent">White</COLOR>: Increases movement speed<lf>and jump height<lf><COLOR preset="TXT_Accent">Orange</COLOR>: Negates knockback while<lf>weapon is drawn<lf><COLOR preset="TXT_Accent">Red + White</COLOR>: Increases attack<lf><COLOR preset="TXT_Accent">White + Orange</COLOR>: Increases defense<lf><COLOR preset="TXT_Accent">Red + White + Orange</COLOR>: Alters some<lf>attacks, reduces wind pressure, tremors,<lf>and roars, and further increases attack.
-<string>
+<string>Different colors of Extracts provide<lf>different effects. Combine multiple<lf>colors to produce even more effects.
+<string><COLOR preset="TXT_Accent">Red</COLOR>: Allows you to charge with <ICON WP10 PL_ATTACK_01><lf><COLOR preset="TXT_Accent">White</COLOR>: Increases movement speed<lf>and jump height<lf><COLOR preset="TXT_Accent">Orange</COLOR>: Negates knockback while<lf>weapon is drawn<lf><COLOR preset="TXT_Accent">Green</COLOR>: Recovers health<lf><COLOR preset="TXT_Accent">Red + White</COLOR>: Increases attack<lf><COLOR preset="TXT_Accent">White + Orange</COLOR>: Increases defense<lf><COLOR preset="TXT_Accent">Red + White + Orange</COLOR>: Alters some<lf>attacks, reduces wind pressure, tremors,<lf>and roars, and further increases attack.
 <string>Basic Combo
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
 <string><ICON WP10 PL_ATTACK_00>
@@ -1290,19 +1290,19 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Kinsect Powder Combo
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>A combo that involves marking<lf>a target for your Kinsect to attack,<lf>evading backwards, then advancing<lf>forwards in order to detonate the<lf>powder your Kinsect left behind.<lf><lf>Can be followed up with other attacks,<lf>as well.
+<string>A combo that involves marking<lf>a target for your Kinsect to attack,<lf>then following up with a slam<lf>to detonate the powder your<lf>Kinsect left behind.
 <string>
-<string>Vault (Backward)
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Midair Combo
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_DODGE>
+<string><ICON WP10 PL_ATTACK_SP> + <ICON WP10 PL_DODGE>
 <string>A combo that allows you to travel<lf>a large distance in the air.<lf><lf>You can also chain into a Descending<lf>Thrust if you have Red Extract stored.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_632633472>
@@ -1313,17 +1313,17 @@
 <string>
 <string>Powerful Combo with 3 Extracts
 <string><REF ActionGuideDataNameText_Wp10_1401028864>
-<string><ICON WP10 PL_MOVE_FRONT><ICON PLUS><ICON WP10 PL_ATTACK_01>
+<string><ICON WP10 PL_MOVE_FRONT> + <ICON WP10 PL_ATTACK_01>
 <string>A powerful combo that consumes<lf>all three Extracts.<lf><lf>You can pair a Kinsect Combo with<lf>a Leaping Slash up to the Tornado<lf>Slash portion of the combo.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
-<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
+<string><ICON WP10 PL_AIM> + <ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_041>
@@ -1340,23 +1340,23 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><ICON WP13 PL_ATTACK_01> After Firing
-<string>While in Focus Mode, press <ICON WP13 PL_ATTACK_01><lf>after firing to perform a Chaser<lf>Shot, which is stronger than and<lf>restores more Rapid Fire Gauge<lf>than a normal shot.<lf><lf>It cannot be chained into after firing<lf>a Focus Blast or Special Ammo.
+<string>While in Focus Mode, press <ICON WP13 PL_ATTACK_01> after<lf>firing to perform a Chaser Shot, which<lf>is stronger than a normal shot and<lf>fills more of the Rapid Fire Gauge.<lf><lf>It cannot be chained into after firing<lf>Special Ammo or a Focus Blast.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
-<string>Reload the selected ammo.<lf>Hold <ICON WP13 merge="PL_ATTACK_00,HOLD_ON"> to reload all ammo in order.
+<string>Reloads the selected ammo.<lf>Hold <ICON WP13 merge="PL_ATTACK_00,HOLD_ON"> to reload all ammo in order.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>Switch your current firing mode to Rapid<lf>Fire Mode, allowing you to rapidly fire<lf>certain types of ammo.<lf><lf>Pressing <ICON WP13 PL_ATTACK_01> again will switch you back<lf>to Standard Mode.
+<string>Switches your current firing mode to<lf>Rapid Fire Mode, allowing you to quickly<lf>unleash certain types of ammo.<lf><lf>Pressing <ICON WP13 PL_ATTACK_01> again will switch you back<lf>to Standard Mode.<lf><lf>While your weapon is sheathed, press<lf><ICON WP13 PL_ATTACK_SP> + <ICON WP13 PL_ATTACK_01> or <ICON WP13 PL_ATTACK_00> + <ICON WP13 PL_ATTACK_01> to draw your<lf>weapon while simultaneously<lf>switching to Rapid Fire Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
-<string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string>Use equipped Special Ammo.<lf><lf>You can place Wyvernblast, or load<lf>Adhesive Ammo and fire with <ICON WP13 PL_ATTACK_SP>.
+<string><ICON WP13 PL_ATTACK_01> + <ICON WP13 PL_ATTACK_00>
+<string>Uses equipped Special Ammo.<lf><lf>You can place a Wyvernblast or load<lf>Adhesive Ammo and fire with <ICON WP13 PL_ATTACK_SP>.<lf><lf>Wyvern Countershot has an offset<lf>effect.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
-<string>Select ammo.
+<string>Selects ammo.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1387257216>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
@@ -1374,17 +1374,17 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>Switch your current firing mode<lf>to Standard Mode.
+<string>Switches your current firing mode<lf>to Standard Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1387257216>
-<string>Fire multiple shots of certain types<lf>of ammo by consuming the Rapid<lf>Fire Gauge.<lf><lf>The gauge will automatically replenish<lf>while in Standard Mode, but can also<lf>be recovered by landing hits on monsters.<lf><lf>The amount restored depends on the type<lf>of ammo used.
+<string>Fire multiple shots of certain types<lf>of ammo by consuming the Rapid<lf>Fire Gauge.<lf><lf>The gauge will automatically replenish<lf>while in Standard Mode, but can also<lf>be recovered by landing hits on monsters.<lf><lf>The amount restored depends on the<lf>type of ammo used.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><REF ActionGuideDataNameText_Wp13_m70162400>
 <string>Places a bomb that detonates when<lf>attacked. This explosive ammo will<lf>gradually be restored over time.
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>After loading it, use <ICON WP13 PL_ATTACK_SP> to fire<lf>a special kind of ammo that sticks<lf>to monsters. Attacking it while<lf>it's stuck to a monster will increase<lf>the damage it will deal when it<lf>explodes.<lf><lf>Ammo will gradually be restored<lf>over time.
+<string>After loading Adhesive Ammo,<lf>use <ICON WP13 PL_ATTACK_SP> to fire a special kind<lf>of round that sticks to monsters.<lf><lf>Continue attacking the attached<lf>round to increase the damage<lf>when it explodes. The explosion<lf>also fills the Rapid Fire Gauge.<lf><lf>Ammo will gradually be restored<lf>over time.
 <string>
 <string><ICON WP_HEAVYBOWGUN> Heavy Bowgun
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,25 +1400,25 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string>Reload the selected ammo.<lf>Use <ICON WP12 merge="PL_ATTACK_00,HOLD_ON"> to reload all ammo in order.
+<string>Reloads the selected ammo.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string>Switch your current firing mode to<lf>Ignition Mode, allowing you to fire<lf>Special Ammo.<lf><lf>Pressing <ICON WP12 PL_ATTACK_01> again will switch you back<lf>to Standard Mode.
+<string>Switches your current firing mode to<lf>Ignition Mode, allowing you to fire<lf>Special Ammo.<lf><lf>Pressing <ICON WP12 PL_ATTACK_01> again will switch you back<lf>to Standard Mode.<lf><lf>While your weapon is sheathed,<lf>use <ICON WP12 PL_ATTACK_SP> + <ICON WP12 PL_ATTACK_01> or <ICON WP12 PL_ATTACK_00> + <ICON WP12 PL_ATTACK_01> to draw<lf>your weapon while simultaneously<lf>switching to Ignition Mode.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00> + <ICON WP12 PL_ATTACK_01>
 <string>A guard using your heavy bowgun.<lf><lf>Time it well to perform a Perfect Guard,<lf>allowing you to use a special sidestep.<lf><lf>You can also Auto-Guard without input<lf>depending on your stance.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_031>
-<string>Select ammo.
+<string>Selects ammo.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1404200832>
 <string>Consume the Ignition Gauge to fire<lf>Special Ammo.<lf><lf>The gauge will recover automatically <lf>while in Standard Mode, or whenever<lf>a shot hits.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1049174784>
-<string>Automatically guard against a head-on<lf>attack during an action that allows<lf>you to Auto-Guard.<lf><lf>You cannot use Perfect Guard while<lf>Auto-Guarding.
+<string>Automatically guard against a head-on<lf>attack during an action that allows<lf>you to Auto-guard.<lf><lf>You cannot use Perfect Guard while<lf>Auto-guarding.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><REF ActionGuideDataNameText_Wp12_903581824>
@@ -1428,17 +1428,17 @@
 <string>Special Ammo that can be used during<lf>Ignition Mode.<lf><lf>This ammo will slowly pierce through<lf>targets, increasing in power the more<lf>it hits your target.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string>Special ammo that can be used during<lf>Ignition Mode.<lf><lf>Unleashes a close-range attack with<lf>an offset effect. Press and hold <ICON WP12 PL_ATTACK_00><lf>to increase power when firing.
+<string>Special Ammo that can be used during<lf>Ignition Mode.<lf><lf>Unleashes a close-range attack with<lf>an offset effect. Press and hold <ICON WP12 merge="PL_ATTACK_00,HOLD_ON"><lf>to increase power when firing.<lf><lf>Successfully performing an offset<lf>refills the Ignition Gauge.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
-<string>Special ammo that can be used during<lf>Ignition Mode.<lf><lf>Unleashes a mid-range attack that<lf>hits a wide area.
+<string>Special Ammo that can be used during<lf>Ignition Mode. Fires a mid-range shot<lf>that spreads over a wide area.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>Hit a monster's wound or weak point<lf>to cause a piercing explosion, dealing<lf>significant damage.<lf><lf>Ammo will automatically restore<lf>over time.
+<string>Hit a monster's wound or weak point<lf>to cause a piercing explosion, dealing<lf>significant damage that refills the<lf>Ignition Gauge.<lf><lf>Ammo will automatically restore<lf>over time.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
-<string>Display an aiming reticle in the<lf>center of the screen.
+<string>Displays an aiming reticle in the<lf>center of the screen.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1018903168>
 <string><ICON WP11 PL_ATTACK_01>
@@ -1447,14 +1447,14 @@
 <string><ICON WP_BOW> Bow
 <string><REF ActionGuideDataNameText_Wp11_381447008>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Draw your bow to shoot arrows.<lf><lf>Hold <ICON WP11 PL_ATTACK_SP> to increase your charge<lf>level.<lf><lf>The higher your charge level, the more<lf>potent you attacks will be.<lf><lf>Press <ICON WP11 PL_ATTACK_01> after shooting to perform<lf>Power Shot.
+<string>Draws your bow to shoot arrows.<lf><lf>Hold <ICON WP11 PL_ATTACK_SP> to increase your charge<lf>level.<lf><lf>The higher your charge level, the more<lf>potent your attacks will be.<lf><lf>Press <ICON WP11 PL_ATTACK_01> after shooting to perform<lf>a Power Shot.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1800729216>
 <string><ICON WP11 PL_ATTACK_SP><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_713120064>
 <string><ICON WP11 PL_ATTACK_01> During Combo
-<string>Unleash a number of powerful arrows<lf>in a wide range using your current<lf>charge level.<lf><lf>Press <ICON WP11 PL_ATTACK_01> after shooting to perform<lf>Power Shot.
+<string>Unleashes a number of powerful<lf>arrows in a wide range using your<lf>current charge level.<lf><lf>Press <ICON WP11 PL_ATTACK_01> after shooting to perform<lf>Power Shot.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1871211648>
 <string><ICON WP11 PL_ATTACK_01>
@@ -1465,47 +1465,48 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>A special step that can be performed<lf>while aiming.<lf><lf>Time it against a monster's incoming<lf>attack to perform a Discerning Dodge.<lf>This will increase your Charge Level,<lf>restore stamina, and fill the Trick<lf>Arrow Gauge.<lf><lf>A perfectly timed Discerning Dodge<lf>will restore even more stamina and<lf>fill the Trick Arrow Gauge to a greater<lf>extent.
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
-<string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
+<string><ICON WP11 PL_ATTACK_00> + <ICON WP11 PL_ATTACK_01>
 <string>A powerful piercing shot. Can trigger<lf>Fuse Arrow and Tracer detonations.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_374745664>
-<string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01> During Combo
+<string><ICON WP11 PL_ATTACK_00> + <ICON WP11 PL_ATTACK_01> During Combo
 <string>A quick and powerful piercing shot.<lf>Can trigger Fuse Arrow and Tracer<lf>detonations.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1657138304>
-<string><ICON WP11 PL_ATTACK_SP><ICON PLUS><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
-<string>Fire multiple arrows at once. Can<lf>trigger Fuse Arrow and Tracer<lf>detonations.
+<string><ICON WP11 PL_ATTACK_SP> + <ICON WP11 PL_ATTACK_00> + <ICON WP11 PL_ATTACK_01>
+<string>Fires multiple arrows at once.<lf>Can trigger Fuse Arrow and<lf>Tracer detonations.
 <string>
 <string>Select Coating
 <string><INPUTMSG MsgGUI600200_01_033>
-<string>Select a coating.
+<string>Selects a coating.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>Load the selected coating.<lf><lf>While loaded, open the coating<lf>menu and press <ICON WP11 PL_ATTACK_00> to unequip<lf>the selected coating.
+<string>Loads the selected coating.<lf><lf>Select Unequip in the coating<lf>menu and press <ICON WP11 PL_ATTACK_00> to remove<lf>the current coating.<lf><lf>While your weapon is sheathed,<lf>press <ICON WP11 PL_ATTACK_SP> + <ICON WP11 PL_ATTACK_00> to draw your weapon<lf>and apply the selected coating<lf>simultaneously.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
-<string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
+<string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON PL_ITEM>
 <string>Loads a Tracer.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>An attack that is effective against<lf>wounds. Aim your reticle at a wound or<lf>Tracer to launch a tracking arrow that<lf>will hit multiple places on the monster.<lf><lf>Charge up to level three to increase the<lf>amount of arrows and unleash a follow-up<lf>attack when hitting a wound.
+<string>An attack that is effective against<lf>wounds. Aim your reticle at a wound<lf>or Tracer to launch a tracking arrow<lf>that will hit multiple places on the<lf>monster.<lf><lf>Charge up to level three to increase<lf>the amount of arrows and unleash<lf>a follow-up attack when hitting<lf>a wound.<lf><lf>After the follow-up attack hits, you<lf>will be at Charge Level three.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string>A gauge required to load Tracers and<lf>coatings.<lf><lf>Landing attacks or successfully<lf>performing Discerning Dodge will<lf>fill the gauge. Loading a Tracer or<lf>coating will consume the gauge.
 <string>
 <string>Tracer & Tracking Arrows
-<string>After shooting a Tracer, subsequent<lf>arrows will home in on the Tracer<lf>until it explodes.
+<string>After shooting a Tracer at a monster,<lf>subsequent arrows will home in on it.<lf>The Tracer will detonate after a set<lf>period, ending the homing effect.<lf><lf>While the Tracer is active, arrows can<lf>be fired at around maximum charge<lf>without charging. However, the action<lf>of charging is still possible.
 <string>
 <string>Coating Types
-<string>Use coatings to add effects to your<lf>arrows.<lf><lf>- Power Coating: Increases arrow<lf>damage<lf>- Close-range Coating: Reduces<lf>arrow range but increases damage<lf>- Piercing Coating: Allows arrows<lf>to pierce<lf>- Poison Coating: Inflicts poison<lf>- Paralysis Coating: Inflicts paralysis<lf>- Sleep Coating: Inflicts sleep<lf>- Blast Coating: Inflicts blast<lf>- Exhaust Coating: Inflicts stun/exhaust
+<string>Use coatings to add effects to your<lf>arrows.<lf><lf><COLOR preset="TXT_Accent">Power Coating</COLOR>: Increases arrow<lf>damage<lf><COLOR preset="TXT_Accent">Close-range Coating</COLOR>: Reduces<lf>arrow range but increases damage<lf><COLOR preset="TXT_Accent">Piercing Coating</COLOR>: Allows arrows<lf>to pierce<lf><COLOR preset="TXT_Accent">Poison Coating</COLOR>: Inflicts poison<lf><COLOR preset="TXT_Accent">Paralysis Coating</COLOR>: Inflicts paralysis<lf><COLOR preset="TXT_Accent">Sleep Coating</COLOR>: Inflicts sleep<lf><COLOR preset="TXT_Accent">Blast Coating</COLOR>: Inflicts blast<lf><COLOR preset="TXT_Accent">Exhaust Coating</COLOR>: Inflicts stun/exhaust
 <string>
 <string>Dragon Piercer Combo
 <string><REF ActionGuideDataNameText_Wp11_m445205632>
@@ -1519,7 +1520,7 @@
 <string><ICON WP11 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
-<string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
+<string><ICON WP11 PL_ATTACK_00> + <ICON WP11 PL_ATTACK_01>
 <string>
 <string>Thousand Dragons Combo
 <string><REF ActionGuideDataNameText_Wp11_m445205632>
@@ -1537,7 +1538,7 @@
 <string>
 <string>Tracer Combo
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
-<string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
+<string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON PL_ITEM>
 <string>A combo that unleashes a Tracer at a<lf>high charge level, followed by Power<lf>Shot and Power Volley while<lf>maintaining your charge. <lf><lf>Use Charging Sidestep in time with<lf>a monster's attack to perform Flying<lf>Swallow Shot, putting distance between<lf>you and your target.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_713120064>
@@ -1558,6 +1559,6 @@
 <string><INPUTMSG MsgGUI600200_01_056>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
-<string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
+<string><ICON WP11 PL_ATTACK_00> + <ICON WP11 PL_ATTACK_01>
 <string>
 <string><ICON ST_STRENGTH_SELF><ICON ST_STRENGTH_SELF_HIGH> Self-Improvement

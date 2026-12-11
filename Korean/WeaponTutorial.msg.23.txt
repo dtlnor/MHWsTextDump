@@ -23,7 +23,7 @@
 <string>
 <string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON"> 모으기 후 <ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string><REF ActionGuideDataNameText_Wp00_m1688233344> 효과가 있는 <REF ActionGuideDataNameText_Wp00_146633456> 공격.<lf>몬스터 공격에 <REF RefEquipment_0001_000>으로 공격해<lf><REF ActionGuideDataNameTextCommon_817397888> 로 몬스터가 크게 움츠렸을 때,<lf><ICON WP00 PL_ATTACK_00>으로 <REF ActionGuideDataNameText_Wp00_1516761216>로<lf>파생된다.
+<string>상쇄 효과가 있는 베어올리기 공격.<lf>몬스터의 공격에 타이밍을 잘 맞춰<lf>대검 공격으로 상쇄에 성공하면,<lf>몬스터가 크게 움츠렸을 때,<lf><ICON WP00 PL_ATTACK_00>을 눌러<lf><REF ActionGuideDataNameText_Wp00_1516761216>로<lf>파생할 수 있다.<lf><lf>납도 상태에서도 실행 가능하며, 이동 중에<lf>발도해서 모으기로 넘어갈 수 있다.
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
@@ -33,7 +33,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
 <string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>상처에 효과적인 베어넘기기 공격.<lf>상처나 약점에 맞으면 여러 번<lf>대미지를 줄 수 있다.<lf><lf>베어넘기는 도중에 <ICON WP00 PL_ATTACK_SP_B>로 임의 타이밍에<lf>피니시할 수 있다.
+<string>상처에 효과적인 베어넘기기 공격.<lf>상처나 약점에 맞으면 여러 번<lf>대미지를 줄 수 있다.<lf><lf>베어넘기는 도중에 임의 타이밍의<lf><ICON WP00 PL_ATTACK_SP_B>로 피니시 가능.<lf><lf>납도 시 <ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B><ICON PLUS><ICON WP00 PL_ATTACK_SP><ICON PLUS><ICON WP00 PL_ATTACK_00><ICON PLUS><ICON WP00 PL_ATTACK_01>로<lf>집중 관통 베기를 발동할 수 있다.
 <string>
 <string>【<REF ActionGuideDataNameText_Wp00_2095506176>를 이용한 연계】
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -75,7 +75,7 @@
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>기본적인 연계 공격을 한다.<lf><lf><REF ActionGuideDataNameText_Wp03_1472591744> 후 <ICON WP03 PL_ATTACK_00>으로 <REF ActionGuideDataNameText_Wp03_m1997082496>Ⅱ로,<lf><REF ActionGuideDataNameText_Wp03_m1997082496>Ⅱ 후 <ICON WP03 PL_ATTACK_00>으로 <REF ActionGuideDataNameText_Wp03_m1065507968>로 파생된다.<lf><lf>게이지가 빨간색일 때는 각 기술이<lf>강화된다.
+<string>기본적인 연계 공격을 한다.<lf><lf><REF ActionGuideDataNameText_Wp03_m1997082496> 후 <ICON WP03 PL_ATTACK_00>으로 <REF ActionGuideDataNameText_Wp03_1472591744>로,<lf><REF ActionGuideDataNameText_Wp03_1472591744> 후 <ICON WP03 PL_ATTACK_00>으로 <REF ActionGuideDataNameText_Wp03_m1065507968>로 파생된다.<lf><lf>게이지가 빨간색일 때는 각 기술이<lf>강화된다.
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp03_1048614016> 후 <ICON WP03 PL_ATTACK_01>으로 <REF ActionGuideDataNameText_Wp01_m1093479680>로 파생된다.
@@ -103,7 +103,7 @@
 <string>
 <string>공격 후 <ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE>
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>특수한 납도 액션.<lf><lf><REF ActionGuideDataNameText_Wp03_m1559988736> 후 <ICON WP03 PL_ATTACK_00>으로 <REF ActionGuideDataNameText_Wp03_1506281344>,<lf><REF ActionGuideDataNameText_Wp03_m1559988736> 후 <ICON WP03 PL_ATTACK_SP>으로<lf><REF ActionGuideDataNameText_Wp03_491596736>로 파생.<lf><lf><REF ActionGuideDataNameText_Wp03_1506281344>를 맞히면 <REF ActionGuideDataNameText_Wp03_m1592986112>가<lf>일정 시간 동안 계속해서 회복되며,<lf>몬스터의 공격에 타이밍을 잘 맞춰<lf><REF ActionGuideDataNameText_Wp03_491596736>를 맞히면 게이지<lf>색 단계가 올라간다.
+<string><INPUTMSG MsgGUI600200_MR_010>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1592986112>를 올리는 기본 연계.
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>【<REF ActionGuideDataNameText_Wp03_m462769664>를 올리는 연계】
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string><REF ActionGuideDataNameText_Wp03_m1592986112> 단계를 올리는 기본 연계.
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><REF ActionGuideDataNameText_Wp01_105498080> 중 <ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
-<string><REF ActionGuideDataNameText_Wp01_105498080> 중에 파생 가능한 <REF ActionGuideDataNameText_Wp01_m278451072>는<lf>몬스터에게 명중하면 뛰어올라서<lf><REF ActionGuideDataNameText_Wp01_m1979692928>나 <REF ActionGuideDataNameText_Wp01_m76675704>로<lf>파생시킬 수 있다.
+<string><REF ActionGuideDataNameText_Wp01_105498080> 중에 파생 가능한 <REF ActionGuideDataNameText_Wp01_m278451072>는<lf>몬스터에게 명중하면 뛰어올라서<lf><REF ActionGuideDataNameText_Wp01_MR_24479>나, <lf><REF ActionGuideDataNameText_Wp01_m76675704> 등으로 파생할 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp01_MR_24479> 후에도<lf><ICON WP01 PL_ATTACK_00>을 누르면 <REF ActionGuideDataNameText_Wp01_m1979692928>, <lf><ICON WP01 PL_ATTACK_01>을 누르면 <REF ActionGuideDataNameText_Wp01_m76675704> 등으로 파생할 수 있다.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>점프 중 <ICON WP01 PL_ATTACK_00>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>점프 중 <ICON WP01 PL_ATTACK_01>
@@ -219,10 +219,10 @@
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
 <string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string><REF RefEquipment_0001_001>은 발도한 상태로<lf>일부 아이템을 사용할 수 있다.
+<string>한손검은 발도한 상태로<lf>일부 아이템을 사용할 수 있다.<lf><lf>아이템 사용 시작 직후, <ICON WP01 PL_ATTACK_00>을 누르면<lf>공격하면서 아이템을 사용할 수 있는<lf><REF ActionGuideDataNameText_Wp01_MR_30701>로 파생할 수 있다.<lf>일부 아이템은 검에 아이템을 덧대어<lf>종류에 따라 강화할 수 있다.
 <string>
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>상처에 효과적인 찌르기 공격.<lf>상처나 약점에 맞으면<lf><ICON WP01 PL_ATTACK_00>으로 <REF ActionGuideDataNameText_Wp01_66514560>, <lf><ICON WP01 PL_ATTACK_01>으로 <REF ActionGuideDataNameText_Wp01_m1023472960>으로<lf>파생할 수 있다.
+<string>상처에 효과적인 찌르기 공격.<lf>공중에서도 파생 가능하다.<lf><lf>상처나 약점에 명중하면<lf><ICON WP01 PL_ATTACK_00>을 눌러 <REF ActionGuideDataNameText_Wp01_66514560>, <lf><ICON WP01 PL_ATTACK_01>을 누르면 <REF ActionGuideDataNameText_Wp01_m1023472960>으로<lf>파생할 수 있다.
 <string>
 <string>【기본적인 연계】
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -273,13 +273,13 @@
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>【<REF ActionGuideDataNameText_Wp01_m278451072>에서 연계】
-<string><REF ActionGuideDataNameText_Wp01_m278451072>에서 연계.<lf><REF ActionGuideDataNameText_Wp01_m1979692928>는 탑승이 쉽고,<lf><REF ActionGuideDataNameText_Wp01_m76675704>는 기절치가 높고,<lf><REF ActionGuideDataNameText_Wp01_m1201359616>는 위력이 높다.
+<string><REF ActionGuideDataNameText_Wp01_m278451072>에서 연계.<lf><REF ActionGuideDataNameText_Wp01_MR_24479>는 올라타기 쉽고,<lf><REF ActionGuideDataNameText_Wp01_m76675704>는 기절치가 높고,<lf><REF ActionGuideDataNameText_Wp01_m1201359616>는 위력이 높다.
 <string>
 <string>
 <string>몬스터에게 명중
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
@@ -402,11 +402,11 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>몬스터에게 명중할 때마다<lf>사용할 수 있는 내려치기 공격.<lf><lf>4번 내려친 다음에는<lf>강력한 <REF ActionGuideDataNameText_Wp04_m232315824>로 파생된다.<lf><lf>한 번이라도 몬스터에게 맞지 않으면<lf>중간에 연계가 멈추니 주의할 것.
+<string>반복 실행 가능한 내려치기 공격.<lf><lf>4번 내려치기를 한 다음에는<lf>강력한 <REF ActionGuideDataNameText_Wp04_m232315824>로 파생된다.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string><ICON WP04 PL_ATTACK_SP>을 길게 눌러 스태미나를 소비해서<lf>힘을 모은다. 모으기 시간에 따라<lf>공격 종류가 3단계로 변화한다.<lf><lf><REF ActionGuideDataNameText_Wp04_67403672> 중 <ICON WP04 PL_ATTACK_01>으로 쓰는 <REF ActionGuideDataNameText_Wp04_m1391311232>은<lf><REF ActionGuideDataNameText_Wp04_67403672>를 유지하며 몬스터의 공격을<lf>회피할 수 있다.
+<string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">로 스태미나를 소비해서<lf>힘을 모은다. 모으기 시간에 따라<lf>공격 종류가 3단계로 변화한다.<lf><lf><REF ActionGuideDataNameText_Wp04_67403672> 중 <ICON WP04 PL_ATTACK_01>으로 쓰는 <REF ActionGuideDataNameText_Wp04_m1391311232>은<lf><REF ActionGuideDataNameText_Wp04_67403672>를 유지하며 몬스터의 공격을<lf>회피할 수 있다.
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
@@ -417,7 +417,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
 <string>모으기Ⅲ 중 <ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>최대로 모은 상태에서 <REF ActionGuideDataNameText_Wp04_424161632>로<lf>파생할 수 있으며, 그 상태에서<lf><REF ActionGuideDataNameText_Wp04_424161632>를 최대로 모으면<lf>강력한 <REF ActionGuideDataNameText_Wp04_807319680>로 파생된다.
+<string>최대로 모은 상태에서 <REF ActionGuideDataNameText_Wp04_1534779136>로<lf>파생할 수 있으며, 그 상태에서<lf><REF ActionGuideDataNameText_Wp04_1534779136>를 최대로 모으면<lf>강력한 <REF ActionGuideDataNameText_Wp04_807319680>로 파생된다.<lf><lf><REF ActionGuideDataNameText_Wp04_m536417184>나, <REF ActionGuideDataNameText_Wp04_m232315824><lf>에서도 <REF ActionGuideDataNameText_Wp04_1534779136>로 파생 가능.
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
@@ -428,7 +428,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
 <string><ICON WP04 PL_AIM><ICON PLUS><ICON WP04 PL_ATTACK_SP_B>
 <string><REF ActionGuideDataNameText_Wp04_m1790485120>
-<string>상처에 효과적인<lf>후려쳐서 내려치기 공격.<lf>상처나 약점에 맞으면 회전해서<lf>연속으로 대미지를 줄 수 있다.<lf><lf>또한 회전 중에 <ICON WP04 PL_ATTACK_SP>으로<lf>액션을 취하면서 모으기도 가능하다.
+<string>상처에 효과적인<lf>후려쳐서 내려치기 공격.<lf>상처나 약점에 맞으면 회전해서<lf>연속으로 대미지를 줄 수 있다.<lf><lf>또한, 회전 중에 <ICON WP04 PL_ATTACK_SP>으로<lf>액션을 취하면서 모으기도 가능하다.
 <string>
 <string>【기본적인 연계】
 <string><ICON WP04 PL_ATTACK_00>
@@ -504,7 +504,7 @@
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string><REF RefStatus_0008_000_00>를 발생시키는 특수 공격.<lf>스톡된 선율이 여러 개일 경우에는<lf>위에서부터 <REF ActionGuideDataNameText_Wp05_m208341008>하지만, <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><REF RefGeneral_0001_006><ICON WP05 PL_ATTACK_01>으로<lf>처음 <REF ActionGuideDataNameText_Wp05_m208341008>할 선율을 선택할 수도 있다.<lf><lf>여러 선율을 <REF ActionGuideDataNameText_Wp05_m208341008> 중 <ICON WP05 PL_ATTACK_SP>으로<lf>강력한 <REF ActionGuideDataNameText_Wp05_m1751799040>으로 파생된다.<lf><REF ActionGuideDataNameText_Wp05_m208341008> 후 <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>으로 <REF ActionGuideDataNameText_Wp05_m6258827>를 사용하면<lf><REF RefStatus_0008_000_00>의 시간 연장 및 강화가 가능하다.<lf><lf><REF ActionGuideDataNameText_Wp05_m1751799040>과 <REF ActionGuideDataNameText_Wp05_m6258827>는 <REF RefStatus_0008_000_00> 발동 타이밍에<lf>맞추면 위력이 상승한다.
+<string>복수 <REF ActionGuideDataNameText_Wp05_m208341008> 중, <ICON WP05 PL_ATTACK_SP>으로 강력한 <REF ActionGuideDataNameText_Wp05_m1751799040>으로 파생.<lf><REF ActionGuideDataNameText_Wp05_m208341008> 후, <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>으로 <REF ActionGuideDataNameText_Wp05_m6258827>로 파생하면, <lf><REF RefStatus_0008_000_00> 시간 연장 및<lf>강화 진행을 할 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp05_m1751799040>과 <REF ActionGuideDataNameText_Wp05_m6258827>는 <REF RefStatus_0008_000_00> 발동 타이밍에<lf>맞추면 위력이 상승한다.
 <string>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
@@ -513,9 +513,9 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string><REF RefStatus_0006_000_01>을 설치하는 특수한 기술.<lf><REF RefEquipment_0001_005>에 설정된 종류의 <REF RefStatus_0006_000_01>을<lf>설치할 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp05_m466143936>을 발동 하는 동안<lf><ICON WP05 PL_ATTACK_01><REF RefGeneral_0001_006><ICON WP05 PL_ATTACK_00><REF RefGeneral_0001_006><ICON WP05 PL_ATTACK_01><ICON PLUS><ICON WP05 PL_ATTACK_00>으로 <lf>최대 3개의 <REF RefStatus_0006_000_00>을 <lf>발생시킬 수 있다.
+<string><REF RefStatus_0006_000_01>을 설치하는 특수한 기술.<lf><REF RefEquipment_0001_005>에 설정된 종류의 <REF RefStatus_0006_000_01>을<lf>설치할 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp05_m466143936>을 발동 하는 동안<lf><ICON WP05 PL_ATTACK_01><REF RefGeneral_0001_006><ICON WP05 PL_ATTACK_00><REF RefGeneral_0001_006><ICON WP05 PL_ATTACK_01><ICON PLUS><ICON WP05 PL_ATTACK_00>으로 <lf>최대 3개의 <REF RefStatus_0006_000_00>을 <lf>발생시킬 수 있다.<lf><lf>납도 후에도, <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>로 <REF RefStatus_0006_000_01> 설치 가능.
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
 <string>선율 스톡 시 <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>일반 <REF ActionGuideDataNameText_Wp05_m208341008>와 달리<lf><REF RefEquipment_0001_005>에 설정된 개별 <REF RefStatus_0008_000_00>를<lf>발생시키는 연주.<lf><lf>한 번 스톡하면<lf>다른 선율로 덮어씌워지지 않고<lf>계속해서 유지된다.
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string><REF ActionGuideDataNameText_Wp05_m466143936> 발동 후 범위 안에 있을 때만<lf>특수한 <REF RefStatus_0008_000_00>를 얻는다.<lf><lf>또 <REF ActionGuideDataNameText_Wp05_m208341008>나 <REF RefStatus_0006_000_00>을 발생시키는<lf>공격에 공명하여 근처에 있는<lf>몬스터에게 대미지를 줄 수 있다.
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>상쇄 효과가 있는 특수 <REF ActionGuideDataNameText_Wp05_m208341008> 공격.<lf>위력도 높으며 일반 공격으로도<lf>쓸 수 있다.
+<string>상쇄 효과가 있는 특수 <REF ActionGuideDataNameText_Wp05_m208341008> 공격.<lf>위력도 높으며 일반 공격으로도<lf>쓸 수 있다.<lf><lf>선율은 여러 번 스톡할 수 있다.
 <string>
 <string>위력이 높고 여러 번 때리는<lf>특수 <REF ActionGuideDataNameText_Wp05_m208341008> 공격. 공격이<lf>몬스터에게 맞으면 관통 효과가 있는<lf>음파가 나와 더 큰 대미지를 준다.
 <string>
@@ -733,7 +733,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string>공격을 받으면 자동으로 반격하는 <REF ActionGuideDataNameText_Wp06_327006624>.<lf><ICON WP06 PL_ATTACK_SP><REF RefGeneral_0001_006><ICON WP06 PL_ATTACK_01>을 길게 누르면 모으기가 가능하다.<lf>정확한 타이밍에 놓으면 발동하는 찌르기를<lf>몬스터의 공격에 타이밍을 잘 맞추면<lf>강력한 <REF ActionGuideDataNameText_Wp06_1959362048>로 파생한다.<lf>모으기 중 <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>을 눌러 그 자리에 <lf>앉아서 발동하는 철벽 방어,<lf><REF ActionGuideDataNameText_Wp06_m938479488>로 파생 가능하다.<lf>스태미나를 서서히 소비하지만,<lf>가드 리액션을 크게 감소시킬 수 있다.<lf><REF ActionGuideDataNameText_Wp06_327006624>한 횟수와 받은 공격의 위력에 따라<lf>직후 반격의 위력이 상승한다.
+<string>공격을 받으면 자동으로 반격하는 가드.<lf><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><REF RefGeneral_0001_006><ICON WP06 merge="PL_ATTACK_01,HOLD_ON">을 길게 누르면 모으기가 가능하다.<lf>버튼을 놓으면 발동하는 찌르기를<lf>몬스터의 공격에 맞추면, 강력한<lf><REF ActionGuideDataNameText_Wp06_1959362048>로 파생한다.<lf><lf>모으기 중 <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>을 눌러 그 자리에 <lf>앉아서 발동하는 철벽 방어,<lf><REF ActionGuideDataNameText_Wp06_m938479488>로 파생 가능하다.<lf>스태미나를 서서히 소비하지만,<lf>가드 리액션을 크게 감소시킬 수 있다.<lf>연속 <REF ActionGuideDataNameText_Wp06_327006624> 횟수와 받은 공격의 위력에<lf>따라 일정 시간 동안 공격 위력도 상승한다.<lf>또한, 직후의 반격은 위력이 더욱 높아진다.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
@@ -754,7 +754,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_894130624>
 <string><REF ActionGuideDataNameText_Wp06_327006624> 성공 후 <ICON WP06 PL_ATTACK_01>
-<string><REF ActionGuideDataNameText_Wp06_327006624>한 뒤 내디뎌서 반격한다.<lf>약반격보다 위력이 높지만<lf>빈틈이 크다.
+<string><REF ActionGuideDataNameText_Wp06_327006624>한 뒤 내디뎌서 반격한다.<lf><REF ActionGuideDataNameText_Wp06_245901408>보다 위력이 높지만<lf>빈틈이 크다.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1728314368>
 <string><ICON WP06 PL_AIM><ICON PLUS><ICON WP06 PL_ATTACK_SP_B>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><REF ActionGuideDataNameText_Wp10_m2131028480> 후 <ICON WP07 PL_ATTACK_00>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>를 쏘는 공격.<lf>명중 부위에 연속해 대미지를 주고,<lf>마지막 폭발은 몬스터의 육질을<lf>무시하는 <REF RefStatus_0002_000>을 포함한<lf>대미지를 준다.
+<string><REF ActionGuideDataNameText_Wp07_1497865856>를 찌르는 공격.<lf><lf><ICON WP07 PL_ATTACK_00>로 <REF ActionGuideDataNameText_Wp07_m1336808448>을 발사.<lf>명중한 부위에 연속으로 대미지를 주고, <lf>마지막 폭발은 몬스터의 육질을 무시하는<lf>화속성 포함 대미지를 준다.<lf><lf><ICON WP07 merge="PL_ATTACK_01,REPEAT_ON">로 포탄을 쏘고<lf><REF ActionGuideDataNameText_Wp07_MR_28831>로 파생.<lf>포탄이 떨어지면<lf>마지막으로 <REF ActionGuideDataNameText_Wp07_m1336808448>을 발사하고 폭발시킨다.<lf><REF ActionGuideDataNameText_Wp07_1497865856>, <REF ActionGuideDataNameText_Wp07_MR_25354> 후에, <lf><ICON WP07 PL_ATTACK_00>로 <REF ActionGuideDataNameText_Wp07_MR_32602>로 파생. 베어내면서<lf>포탄과 <REF ActionGuideDataNameText_Wp07_m1336808448>을 빠르게 장전한다.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_646080000>
 <string><REF ActionGuideDataNameText_Wp10_m2131028480> 후 <ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>남아 있는 <REF ActionGuideDataNameText_Wp07_1497865856>와 <REF ActionGuideDataNameText_Wp07_m2033396096>을<lf>모두 발사하는 공격.<lf><REF ActionGuideDataNameText_Wp07_646080000> 후 <ICON WP07 PL_ATTACK_00>이나 <ICON WP07 PL_ATTACK_01>을 누르면<lf><REF ActionGuideDataNameText_Wp07_372457152>로 파생된다.
+<string>남아 있는 <REF ActionGuideDataNameText_Wp07_m1336808448>과 <REF ActionGuideDataNameText_Wp07_m2033396096>을<lf>모두 발사하는 공격.<lf><REF ActionGuideDataNameText_Wp07_646080000> 후 <ICON WP07 PL_ATTACK_00>이나 <ICON WP07 PL_ATTACK_01>을 누르면<lf><REF ActionGuideDataNameText_Wp07_372457152>로 파생된다.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,7 +837,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string><REF ActionGuideDataNameText_Wp07_m2033396096>을 모아 한 번에 쏘는<lf>공격. 몬스터 육질을 무시하는<lf><REF RefStatus_0002_000>을 포함한 대미지를 준다.
+<string><REF ActionGuideDataNameText_Wp07_m2033396096>을 모아 한 번에 쏘는<lf>공격. 몬스터 육질을 무시하는<lf><REF RefStatus_0002_000>을 포함한 대미지를 준다.<lf><lf>또한, 모으기 시간은 <lf><REF ActionGuideDataNameText_Wp07_1205828736> 후,<lf><REF ActionGuideDataNameText_Wp07_m915528384>로 상처 파괴 후, <lf><REF ActionGuideDataNameText_Wp07_MR_32602> 후 등에서 파생할 경우<lf>대폭으로 단축된다.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -849,7 +849,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string><REF ActionGuideDataNameText_Wp07_m2033396096>과 <REF ActionGuideDataNameText_Wp07_1497865856>를 장전한다.<lf>사용 직후에 가드 판정이 있다.
+<string><REF ActionGuideDataNameText_Wp07_m2033396096>과 <REF ActionGuideDataNameText_Wp07_m1336808448>을 장전한다.<lf>사용 직후에 가드 판정이 있다.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
 <string>콤보 중 <ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -861,7 +861,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
 <string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>상처에 효과적인 드릴 찌르기.<lf>상처나 약점에 맞으면 드릴 공격이<lf>연장되고 피니시로 <REF ActionGuideDataNameText_Wp07_1497865856>를<lf>발사한다.<lf><lf>드릴 공격 중 <ICON WP07 PL_ATTACK_SP_B>을 누르면 원하는<lf>타이밍에 <REF ActionGuideDataNameText_Wp07_1497865856>를 쏠 수 있다.
+<string>상처에 효과적인 드릴 찌르기.<lf>상처나 약점에 맞으면 드릴 공격이<lf>연장되고 피니시로 <REF ActionGuideDataNameText_Wp07_m1336808448>을<lf>발사한다.<lf><lf>드릴 공격 중 <ICON WP07 PL_ATTACK_SP_B>을 누르면 원하는<lf>타이밍에 <REF ActionGuideDataNameText_Wp07_1497865856>를 쏠 수 있다.
 <string>
 <string><REF RefEquipment_SORT_0004>
 <string>'일반', '확산', '방사'로<lf>타입이 나뉜다.<lf><lf>'일반'은 장탄 수가 많다.<lf>'확산'은 <REF ActionGuideDataNameText_Wp07_703375872>과 <REF ActionGuideDataNameText_Wp07_m26915160> 위력이<lf>높다.<lf>'방사'는 <REF ActionGuideDataNameText_Wp07_1497865856> 위력이 높다.
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE><REF RefEquipment_0001_008>
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string><REF ActionGuideDataNameText_Wp08_143967248> 후 <ICON WP08 PL_ATTACK_00>을 누르면 <lf><REF ActionGuideDataNameText_Wp08_1338690432>로 파생.<lf><REF ActionGuideDataNameText_Wp08_1338690432> 후 <ICON WP08 PL_ATTACK_00>을 누르면<lf><REF ActionGuideDataNameText_Wp08_372106112>로 파생.<lf><REF ActionGuideDataNameText_Wp08_372106112>는 <REF ActionGuideDataNameText_Wp08_1814127872><lf>회복량이 많다.<lf><lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>을 누르면 중거리 앞을 공격하는<lf><REF ActionGuideDataNameText_Wp08_m1194476416>를 발동한다.
+<string><REF ActionGuideDataNameText_Wp08_143967248> 후 <ICON WP08 PL_ATTACK_00>을 누르면 <lf><REF ActionGuideDataNameText_Wp08_MR_9438>로 파생.<lf><REF ActionGuideDataNameText_Wp08_MR_9438> 후 <ICON WP08 PL_ATTACK_00>을 누르면<lf><REF ActionGuideDataNameText_Wp08_372106112>로 파생.<lf><REF ActionGuideDataNameText_Wp08_372106112>는 <REF ActionGuideDataNameText_Wp08_1814127872><lf>회복량이 많다.<lf><lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>을 누르면 중거리 앞을 공격하는<lf><REF ActionGuideDataNameText_Wp08_m1194476416>를 발동한다.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON">을 누르면 <REF ActionGuideDataNameText_Wp08_366492192>를<lf>지속할 수 있다.<lf><REF ActionGuideDataNameText_Wp08_366492192>를 두 번 이상 쓴 다음<lf><ICON WP08 PL_ATTACK_00>을 누르면 <lf><REF ActionGuideDataNameText_Wp08_m255976208>로 파생되어<lf><REF ActionGuideDataNameText_Wp08_503110624>로 넘어갈 수 있다.<lf><lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>을 누르면 장거리 앞을 공격하는<lf><REF ActionGuideDataNameText_Wp08_1711220352>를 발동한다.
+<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON">을 누르면 <lf><REF ActionGuideDataNameText_Wp08_m1140363264> 지속이 가능하다.<lf><lf><REF ActionGuideDataNameText_Wp08_m1140363264>를 두 번 이상 쓴 다음<lf><ICON WP08 PL_ATTACK_00>을 누르면 <lf><REF ActionGuideDataNameText_Wp08_m255976208>로 파생되어<lf><REF ActionGuideDataNameText_Wp08_503110624>로 넘어갈 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp08_m1140363264>는 3회째 이후 위력 상승.<lf>또한, 직후의 <REF ActionGuideDataNameText_Wp08_m255976208>, <lf><REF ActionGuideDataNameText_Wp08_m1972073600> 위력이 상승한다.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
 <string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>상쇄 효과가 있는 베어올리기 공격.<lf>상쇄로 몬스터가 크게 움츠렸을 때,<lf><ICON WP08 PL_ATTACK_00>을 누르면 <REF ActionGuideDataNameText_Wp08_166716544>로 파생.<lf><REF ActionGuideDataNameText_Wp08_503110624>로 넘어갈 수 있다.<lf><ICON WP08 PL_ATTACK_SP>을 누르면 <REF ActionGuideDataNameText_Wp08_1659893248>로 파생되어<lf><REF ActionGuideDataNameText_Wp08_971569344>로 넘어갈 수 있다.
+<string>상쇄 효과가 있는 베어올리기 공격.<lf><ICON WP08 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP08 merge="PL_ATTACK_01,HOLD_ON">로<lf>기술 발동 타이밍을 늦출 수 있다.<lf><lf>상쇄로 몬스터가 크게 움츠렸을 때,<lf><ICON WP08 PL_ATTACK_00>을 누르면 <lf><REF ActionGuideDataNameText_Wp08_166716544>로 파생.<lf><REF ActionGuideDataNameText_Wp08_503110624>로 넘어갈 수 있다.<lf><lf><ICON WP08 PL_ATTACK_SP>을 누르면<lf><REF ActionGuideDataNameText_Wp08_1659893248>로 파생.<lf><REF ActionGuideDataNameText_Wp08_971569344>로 넘어갈 수 있다.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><REF ActionGuideDataNameTextCommon_m234605296> 시 <ICON WP08 PL_ATTACK_00>
@@ -1013,7 +1013,7 @@
 <string><ICON WP08 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp08_m1422082944>의 <REF ActionGuideDataNameText_Wp08_1814127872>를 회복하는<lf>기본 연계.<lf>1콤보에 <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>을 누르면 <REF ActionGuideDataNameText_Wp08_m1194476416>,<lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>을 누르면 <REF ActionGuideDataNameText_Wp08_1711220352>에서도<lf>2콤보로 이어지므로<lf>공격 거리를 선택할 수 있다.
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string><REF ActionGuideDataNameText_Wp08_MR_9438>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1078,10 +1078,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>한 손에 든 방패를 쓰는 <REF ActionGuideDataNameText_Wp09_m888161664>.<lf>타이밍을 잘 맞춰 <REF ActionGuideDataNameText_Wp09_m888161664>하면<lf><REF ActionGuideDataNameText_Wp09_m1202631296>가 발생된다.<lf><lf><REF ActionGuideDataNameText_Wp09_m1202631296> 후<lf><ICON WP09 PL_ATTACK_00>을 누르면 <REF ActionGuideDataNameText_Wp09_m1536274816>로 파생된다.
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><REF ActionGuideDataNameText_Wp09_m1202631296> 후 <ICON WP09 PL_ATTACK_00>
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
 <string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
@@ -1096,7 +1096,7 @@
 <string>병을 소비해 <REF ActionGuideDataNameText_Wp09_650824320>가 된다.<lf><REF ActionGuideDataNameText_Wp09_m888161664> 성능이 올라가고<lf><REF ActionGuideDataNameText_Wp09_266499504>를<lf>사용할 수 있다.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string>차지 중 <ICON WP09 merge="PL_ATTACK_00,HOLD_ON">
+<string><REF ActionGuideDataNameText_Wp09_650824320>에서 차지 중 <ICON WP09 merge="PL_ATTACK_00,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp09_650824320>에서 더욱 검을 강화한다.<lf>검 공격이 강화되어<lf>튕겨 나가지 않게 된다.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
@@ -1117,7 +1117,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
 <string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>고출력 속성해방베기 연계.<lf><ICON WP09 PL_ATTACK_01>을 누르면 <lf><REF ActionGuideDataNameText_Wp09_1126951936><lf>로 파생된다.<lf><lf><REF ActionGuideDataNameText_Wp09_m701543936> 중 <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>이나 <ICON WP09 PL_ATTACK_01>을<lf>누르고 있으면 여러 번 대미지를<lf>줄 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp09_650824320> 중 <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>을 누르면<lf><REF ActionGuideDataNameText_Wp09_266499504>로 파생된다.<lf><lf>또한 예비 동작 중에 <ICON WP09 PL_ATTACK_SP>로 <lf><REF ActionGuideDataNameText_Wp09_m1288729984>로 파생하고<lf><REF ActionGuideDataNameText_Wp09_650824320>로 넘어갈 수 있다.
+<string>고출력 속성해방베기 연계.<lf><REF ActionGuideDataNameText_Wp09_m701543936> 중에는 <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>나 <ICON WP09 PL_ATTACK_01>을<lf>누르고 있으면<lf>여러 번 대미지를 줄 수 있다.<lf><lf><ICON WP09 PL_ATTACK_01>을 누르면, 상쇄 효과가 있는 <lf><REF ActionGuideDataNameText_Wp09_1126951936>로 파생한다.<lf><ICON WP09 merge="PL_ATTACK_01,HOLD_ON">으로 기술 발동 타이밍을<lf>늦출 수도 있다.<lf><lf>예비 동작 중에 <ICON WP09 PL_ATTACK_SP>을 누르면,<lf><REF ActionGuideDataNameText_Wp09_m1288729984>로 파생하고<lf><REF ActionGuideDataNameText_Wp09_650824320>로 넘어갈 수 있다.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
@@ -1131,7 +1131,7 @@
 <string>무기를 변형시켜 모드를 전환한다.<lf>변형할 때, 방패를 든 타이밍에<lf><REF ActionGuideDataNameText_Wp09_m888161664> 판정이 있다.
 <string>
 <string>가드 판정이 있는 공격
-<string><REF ActionGuideDataNameText_Wp09_m970370816>의 일부 공격에는 <REF ActionGuideDataNameText_Wp09_m888161664> 판정이<lf>있어, 정면에 방패를 드는 타이밍에<lf>공격을 받으면 자동으로 <REF ActionGuideDataNameText_Wp09_m888161664>한다.<lf><lf>그 상태에서 <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>을 누르면<lf><REF ActionGuideDataNameText_Wp09_266499504>로 파생시킬 수<lf>있다.
+<string><REF ActionGuideDataNameText_Wp09_m970370816>의 일부 공격에는 <REF ActionGuideDataNameText_Wp09_m888161664> 판정이<lf>있어, 정면에 방패를 드는 타이밍에<lf>공격을 받으면 자동으로 <REF ActionGuideDataNameText_Wp09_m888161664>한다.<lf><lf><REF ActionGuideDataNameText_Wp09_650824320>에서는, <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>을 누르면<lf><REF ActionGuideDataNameText_Wp09_266499504>로 파생 가능.
 <string>
 <string>차지 게이지
 <string>검으로 공격하면 <REF ActionGuideDataNameText_Wp09_1690804608>가 축적되며<lf>게이지가 노란색 이상일 때 차지하면<lf>병을 모을 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp09_1690804608>를 너무 축적하면 공격이<lf>튕겨 나가는 상태가 된다.
@@ -1212,7 +1212,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_816598592>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
-<string><REF RefEquipment_0001_010_0>에게 돌진 지시를 내려<lf>몬스터의 부위에 명중하면<lf><REF ActionGuideDataNameText_Wp10_m508432000>을 채취한다.<lf><lf><REF RefEquipment_0001_010_0>는 <ICON WP10 PL_ATTACK_SP>을 누르면 표시되는<lf>조준 방향을 향해 돌진한다.
+<string><REF RefEquipment_0001_010_0>에게 돌진 지시를 내려<lf>몬스터의 부위에 명중하면<lf><REF ActionGuideDataNameText_Wp10_m508432000>을 채취한다.<lf><lf><REF RefEquipment_0001_010_0>는 <ICON WP10 PL_ATTACK_SP>을 누르면 표시되는<lf>조준 방향을 향해 돌진한다.<lf><lf>공중에서 정지 중에는 모으기 상태가 되며,<lf>다시 <REF ActionGuideDataNameText_Wp10_816598592>로<lf>강화된 돌진이 가능하다.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
@@ -1225,9 +1225,9 @@
 <string><REF RefEquipment_0001_010_0> 비행 중 <ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01>
 <string>헌터에게서 멀어진 <REF RefEquipment_0001_010_0>를 부르는<lf>지시. <REF RefEquipment_0001_010_0>가 가져온 진액을<lf>받으면 헌터는 강화 상태가 된다.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string><REF RefEquipment_0001_010_0>가 노리는 마크를<lf>부여하는 공격.<lf><lf>마크가 부여된 부위에 <REF RefEquipment_0001_010_0>가<lf>돌진해 <REF RefStatus_0008_002_00>를 설치한다.
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
 <string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
@@ -1248,11 +1248,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>상처에 효과적인 찌르기 공격.<lf><lf>약점 공격에 성공하면 <REF RefEquipment_0001_010_0>가<lf>돌진해 빨강, 하양, 주황 진액을<lf>동시에 채취해 준다.
+<string>상처에 효과적인 찌르기 공격.<lf>공중 사용 가능.<lf><lf>약점 공격에 성공하면 <REF RefEquipment_0001_010_0>가<lf>돌진해 빨강, 하양, 주황 진액을<lf>동시에 채취해 준다.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><REF ActionGuideDataNameText_Wp10_m508432000>【빨강】 상태에서 <ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
-<string>【빨강】을 흡수해 쓰는 모으기<lf>상태. 일정 시간 모은 뒤 <ICON WP10 PL_ATTACK_01><ICON RELEASE>을<lf>지상에서는 <REF ActionGuideDataNameText_Wp10_m851556800>,<lf>공중에서는 <REF ActionGuideDataNameText_Wp10_m295633312>를 한다.<lf>다양한 공격에서 파생 가능하며<lf>모으기 없이<lf><ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>로도 가능.<lf>또한, 사용 후 강화 상태는 해제되나,<lf>세 진액 흡수 상태인<lf><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>으로 한 번에 여러 개의<lf>진액을 채취하는 강력한 공격이 가능.<lf>
+<string>강화 진액【빨강】상태에서 가능한 모으기<lf>상태. 각 행동 중에도 유지 가능하다.<lf><lf>일정 시간 모은 뒤 <ICON WP10 PL_ATTACK_01><ICON RELEASE>을<lf>지상에서는 <REF ActionGuideDataNameText_Wp10_m851556800>,<lf>공중에서는 <REF ActionGuideDataNameText_Wp10_m295633312>를 한다.<lf><lf>또한, 이 기술들은 다양한 공격에서도<lf>파생될 수 있으며, 모으기 조작 없이도<lf><ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>로도 사용 가능하다.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
@@ -1267,13 +1267,13 @@
 <string><ICON WP10 PL_AIM>으로 <REF ActionGuideDataNameText_Wp10_440870464> 중에 공격하면<lf><REF RefEquipment_0001_010_0>가 동시에 공격해<lf>진액을 채취해 준다.<lf><lf>헌터의 공격에 따라 <REF RefEquipment_0001_010_0>가<lf>돌진하는 궤도도 변한다.
 <string>
 <string><REF RefStatus_0008_002_00>
-<string>헌터가 부여한 마크 부위에 <REF RefEquipment_0001_010_0>가<lf><REF RefStatus_0008_002_00>를 설치해 준다.<lf>가루를 공격하면 폭발하며, 타입에<lf>따라 다양한 효과를 줄 수 있다.<lf><lf><REF RefStatus_0008_002_04>: 몬스터에게 <REF RefStatus_0008_002_04> 축적<lf><REF RefStatus_0008_002_02>: 몬스터에게 <REF RefStatus_0008_002_02> 축적<lf><REF RefStatus_0008_002_03>: 몬스터에게 <REF RefStatus_0008_002_03> 축적<lf>회복: 헌터의 체력을 약간 회복
+<string>헌터가 부여한 마크 부위에<lf><REF RefEquipment_0001_010_0>가 <REF RefStatus_0008_002_00>를 설치한다.<lf>폭발하려면 <REF ActionGuideDataNameText_Wp10_2066406784>, <REF ActionGuideDataNameText_Wp10_m587319424>, 또는<lf><REF ActionGuideDataNameText_Wp10_MR_18386> 히트가 필요.<lf><lf>폭발 시에는 <REF RefEquipment_0001_010_0> 타입에 따라<lf>다양한 효과가 발휘된다.<lf>여러 개의 <REF RefStatus_0008_002_00>가 중첩된 경우에는<lf>해당 효과가 상승한다.<lf><lf><REF RefStatus_0008_002_04>: 몬스터에게 <REF RefStatus_0008_002_04> 축적<lf><REF RefStatus_0008_002_02>: 몬스터에게 <REF RefStatus_0008_002_02> 축적<lf><REF RefStatus_0008_002_03>: 몬스터에게 <REF RefStatus_0008_002_03> 축적<lf>회복: 헌터의 체력을 약간 회복
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m508432000>이란
 <string>몬스터에게서 채취할 수 있는 진액.<lf>빨강, 하양, 주황, 초록 4종류로<lf>각 몬스터의 부위에 따라 채취하는<lf>색이 다르다.<lf><lf>채취한 <REF ActionGuideDataNameText_Wp10_m508432000>은 벌레 부르기로<lf>회수하며 색에 따라 효과가 다르다.<lf>여러 색을 조합하면 더욱 다양한<lf>효과를 얻을 수 있다.<lf><lf>강화 상태는 일정 시간이 지나면<lf>해제된다.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m508432000> 효과
-<string>채취한 진액 색에 대응하는 효과를<lf>얻는다. 여러 색을 조합하면 더욱<lf>다양한 효과를 얻을 수 있다.<lf><lf>빨강: <ICON WP10 PL_ATTACK_01><REF ActionGuideDataNameText_Wp10_724987328> 가능<lf>하양: 이동 속도, <REF ActionGuideDataNameText_Wp10_m1303595904> 고도 상승<lf>주황: 발도 시 움츠림 무효<lf>빨강+하양: 공격력 UP<lf>하양+주황: 방어력 UP<lf>빨강+하양+주황: 일부 액션 변화,<lf>                         풍압, 진동, 포효를 경감<lf>                         공격력 UP
+<string>채취한 진액 색에 대응하는 효과를<lf>얻는다. 여러 색을 조합하면 더욱<lf>다양한 효과를 얻을 수 있다.<lf><lf>빨강: <ICON WP10 PL_ATTACK_01><REF ActionGuideDataNameText_Wp10_724987328> 가능<lf>하양: 이동 속도, <REF ActionGuideDataNameText_Wp10_m1303595904> 고도 상승<lf>주황: 발도 시 움츠림 무효<lf>초록: 체력 회복<lf>빨강+하양: 공격력 UP<lf>하양+주황: 방어력 UP<lf>빨강+하양+주황: 일부 액션 변화,<lf>                         풍압, 진동, 포효를 경감<lf>                         공격력 UP
 <string>
 <string>【기본적인 연계】
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
@@ -1290,15 +1290,15 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>【<REF RefStatus_0008_002_00>를 이용한 연계】
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>표식을 남겨서 가루로 공격을<lf>명령한 다음, 빠르게 회피한 후<lf>가루를 폭파하는 연계.<lf><lf>사용 후에도 원하는 대로 계속해서<lf>추가 공격할 수 있다.
+<string>대상에게 표식을 남겨서, 사냥벌레에게<lf>가루 공격을 명령한 다음, 내려치기한 후<lf>바로 가루를 폭파하는 연계.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_m1303595904>(뒤)
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>【공중에서의 연계】
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
@@ -1317,10 +1317,10 @@
 <string>진액을 모두 소비하는 대신<lf>강력한 연계를 사용할 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp10_m587319424>까지는 <REF ActionGuideDataNameText_Wp10_m1304673664>도 가능.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
@@ -1340,7 +1340,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><REF ActionGuideDataNameText_Wp13_m1628573952> 후 <ICON WP13 PL_ATTACK_01>
-<string><REF ActionGuideDataNameText_Wp13_m471861504> 중, <REF ActionGuideDataNameText_Wp13_m1628573952> 후 <ICON WP13 PL_ATTACK_01>으로 <REF ActionGuideDataNameText_Wp13_1238769920>으로 파생돼<lf>일반 탄보다 위력이 높고<lf><REF ActionGuideDataNameText_Wp13_929297600>를 더 회복하기 쉬운 탄을<lf>그 자리에서 <REF ActionGuideDataNameText_Wp13_m1628573952>한다.<lf><lf>집중특효탄이나 <REF ActionGuideDataNameText_Wp13_m1879452288> <REF ActionGuideDataNameText_Wp13_m1628573952> 후에는<lf>파생시킬 수 없다.
+<string><REF ActionGuideDataNameText_Wp13_m471861504> 중,<lf><REF ActionGuideDataNameText_Wp13_m1628573952> 후 <ICON WP13 PL_ATTACK_01>으로 <REF ActionGuideDataNameText_Wp13_1238769920>으로 파생돼<lf>일반 탄보다 위력이 높고<lf><REF ActionGuideDataNameText_Wp13_929297600>를 더 회복하기 쉬운 탄을<lf>그 자리에서 <REF ActionGuideDataNameText_Wp13_m1628573952>한다.<lf><lf>집중특효탄이나 <REF ActionGuideDataNameText_Wp13_m1879452288> <REF ActionGuideDataNameText_Wp13_m1628573952> 후에는<lf>파생시킬 수 없다.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
@@ -1348,11 +1348,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string><REF ActionGuideDataNameText_Wp12_402012768>를 <REF ActionGuideDataNameText_Wp13_1387257216>로 전환해<lf>특정한 탄을 속사할 수 있게 된다.<lf><lf><ICON WP13 PL_ATTACK_01>을 다시 누르면<lf><REF ActionGuideDataNameText_Wp12_m640497792>로 전환할 수 있다.
+<string>사격 모드를 속사 모드로 전환하고,<lf>특정 탄을 속사할 수 있게 된다.<lf><lf>다시 <ICON WP13 PL_ATTACK_01>을 누르면,<lf>통상 모드로 전환할 수 있다.<lf><lf>납도 시  <ICON WP13 PL_ATTACK_SP><ICON PLUS><ICON WP13 PL_ATTACK_01> 또는 <ICON WP13 PL_ATTACK_00><ICON PLUS><ICON WP13 PL_ATTACK_01>을 누르면,<lf>속사 모드로 전환하면서 발도할 수 있다.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string><REF RefEquipment_0001_013>에 설정된 <REF ActionGuideDataNameText_Wp13_m1879452288>을<lf>사용할 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp13_m70162400>은 그 자리에 설치, <lf><REF ActionGuideDataNameText_Wp13_14729>은 장전 후, <lf><ICON WP13 PL_ATTACK_SP>로 <REF ActionGuideDataNameText_Wp13_m1628573952>할 수 있다.
+<string><REF RefEquipment_0001_013>에 설정된 특수탄을<lf>사용할 수 있다.<lf><lf><REF ActionGuideDataNameText_Wp13_m70162400>은 그 자리에 설치, <lf><REF RefEquipment_0007_03_01>은 장전 후, <lf><ICON WP13 PL_ATTACK_SP>로 발사 가능하다.<lf><REF ActionGuideDataNameText_Wp13_MR_3757>은 상쇄 가능한 탄을 <lf>발사한다.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
@@ -1384,7 +1384,7 @@
 <string>공격하면 폭발하는 폭탄을 설치한다.<lf>폭탄 수는 일정 시간 후 회복된다.
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>장전 후, <ICON WP13 PL_ATTACK_SP>로 몬스터에게 달라붙는<lf>특별한 탄을 <REF ActionGuideDataNameText_Wp13_99602184>한다.<lf><lf>일정 시간 몬스터에게 달라붙어 있는<lf><REF ActionGuideDataNameText_Wp13_14729>을 계속 공격하면 폭발 시의<lf>대미지가 커진다.<lf><lf>폭탄 수는 일정 시간 후 회복된다.
+<string>장전 후, <ICON WP13 PL_ATTACK_SP>로 특별한 탄을 발사하고<lf>일정 시간 동안, 탄이 몬스터의 몸에<lf>달라붙게 할 수 있다.<lf><lf>탄을 계속 공격하면 폭발 시의<lf>대미지가 커진다. 또한, 폭발 시에는<lf>속사 게이지가 회복된다.<lf><lf>탄수는 일정 시간이 지나면 회복된다.
 <string>
 <string><ICON WP_HEAVYBOWGUN><REF RefEquipment_0001_012>
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,14 +1400,14 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string>선택한 탄을 <REF ActionGuideDataNameText_Wp12_m1896048256>한다.<lf><ICON WP12 merge="PL_ATTACK_00,HOLD_ON">을 누르면 모든 탄을 순서대로<lf><REF ActionGuideDataNameText_Wp12_m1896048256>할 수 있다.
+<string>선택한 탄을 <REF ActionGuideDataNameText_Wp12_m1896048256>한다.<lf>
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string><REF ActionGuideDataNameText_Wp12_402012768>를 <REF ActionGuideDataNameText_Wp12_m1404200832>로 변경해<lf><REF ActionGuideDataNameText_Wp13_m1879452288>을 <REF ActionGuideDataNameText_Wp13_99602184>할 수 있게 된다.<lf><lf><ICON WP12 PL_ATTACK_01>을 다시 누르면 <REF ActionGuideDataNameText_Wp12_m640497792>로<lf>전환할 수 있다.
+<string>사격 모드를 <REF ActionGuideDataNameText_Wp12_m1404200832>로 변경하고,<lf>특수탄을 발사할 수 있다.<lf><lf>다시 <ICON WP12 PL_ATTACK_01>을 누르면 <REF ActionGuideDataNameText_Wp12_m640497792>로<lf>전환할 수 있다.<lf><lf>납도 시에는, <ICON WP12 PL_ATTACK_SP><ICON PLUS><ICON WP12 PL_ATTACK_01> 또는 <ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01>을 누르면<lf><REF ActionGuideDataNameText_Wp12_m1404200832>로 전환하면서 발도할 수 있다.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01>
 <string><REF RefEquipment_0001_012>을 꺼내서 하는 <REF ActionGuideDataNameText_Wp12_1687699840>.<lf><lf>타이밍을 잘 맞춰 입력하면 특수한<lf>스텝으로 파생되는 <REF ActionGuideDataNameText_Wp12_125997408>가<lf>발생한다.<lf><lf>입력을 하지 않았어도 자세에 따라<lf><REF ActionGuideDataNameText_Wp12_1049174784>가 발생한다.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
@@ -1428,13 +1428,13 @@
 <string><REF ActionGuideDataNameText_Wp12_m1404200832> 중 사용 가능한 <REF ActionGuideDataNameText_Wp13_m1879452288>.<lf><lf>탄은 천천히 관통하며, 명중한 수가<lf>많을수록 위력이 상승한다.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string><REF ActionGuideDataNameText_Wp12_m1404200832> 중 사용 가능한 <REF ActionGuideDataNameText_Wp13_m1879452288>.<lf><lf>상쇄 효과가 있는 근거리 사격.<lf><ICON WP12 PL_ATTACK_00>을 길게 누르면<lf><REF ActionGuideDataNameText_Wp13_99602184> 시 위력이 상승한다.
+<string><REF ActionGuideDataNameText_Wp12_m1404200832> 중 사용 가능한 특수탄.<lf><lf>상쇄 효과가 있는 근거리 사격.<lf><ICON WP12 merge="PL_ATTACK_00,HOLD_ON">으로<lf>발사 시의 위력이 상승한다.<lf><lf>상쇄 성공 시, 용열 게이지를 회복한다.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
-<string><REF ActionGuideDataNameText_Wp12_m1404200832> 중 사용 가능한 <REF ActionGuideDataNameText_Wp13_m1879452288>.<lf><lf><REF ActionGuideDataNameText_Wp13_99602184> 후 넓은 범위에 퍼지는<lf>중거리 사격.
+<string><REF ActionGuideDataNameText_Wp12_m1404200832> 중 사용 가능한 특수탄.<lf><lf>발사 후, 넓은 범위에 퍼지는 중거리 사격.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>상처나 약점에 맞으면 폭발해서<lf>관통으로 큰 대미지를 준다.<lf><lf><REF ActionGuideDataNameText_Wp13_99602184>한 탄환은 시간이 지나면<lf>자동 회복된다.
+<string>상처나 약점에 맞으면 폭발하면서 관통하고<lf>큰 대미지를 준다. 또한, 용열 게이지를<lf>회복한다.<lf><lf>발사된 탄환은 시간이<lf>지나면 자동으로 회복된다.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
@@ -1465,10 +1465,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>조준 중 사용 가능한 특수 스텝.<lf>몬스터의 공격에 타이밍을 잘 맞추면<lf>간파 회피로 파생한다.<lf>모으기 단계가 올라가며, 스태미나와<lf>특수 화살 게이지가 회복된다.<lf><lf>더욱 정확한 타이밍에 회피에<lf>성공하면 스태미나와 특수 화살 게이지가<lf>많이 회복된다.
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
 <string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
@@ -1488,7 +1489,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>선택 중인 병을 장전한다.<lf>장전 중에는 '장전 해제'를 선택한<lf>상태에서 <ICON WP11 PL_ATTACK_00>을 누르면 해제된다.
+<string>선택 중인 병을 장전한다.<lf>장전 중에는 '장전 해제'를 선택한<lf>상태에서 <ICON WP11 PL_ATTACK_00>을 누르면,<lf>장전 중인 병을 해제할 수 있다.<lf><lf>납도 시에는 <lf><ICON WP11 PL_ATTACK_SP><ICON PLUS><ICON WP11 PL_ATTACK_00>을 눌러 병을 장전하면서<lf>발도할 수 있다.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
@@ -1496,13 +1497,13 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>상처에 효과적인 사격.<lf>상처나 <REF ActionGuideDataNameText_Wp11_m966116480>을 조준하면<lf>여러 곳을 향해<lf>동시에 추적하는 화살을<lf>쏠 수 있다.<lf>계속 조준하면 3단계까지<lf>화살 수가 늘어나며,<lf>상처에 맞으면<lf>추가 쏘기로 파생된다.
+<string>상처에 효과적인 사격.<lf>상처나 <REF ActionGuideDataNameText_Wp11_m966116480>을 조준하면<lf>여러 곳을 향해<lf>동시에 추적하는 화살을<lf>쏠 수 있다.<lf><lf>계속 조준하면 3단계까지<lf>화살 수가 늘어나며,<lf>상처에 맞으면<lf>추가 쏘기로 파생된다.<lf>추가 쏘기 후에는, 모으기 단계가<lf>최대가 된다.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string><REF ActionGuideDataNameText_Wp11_m966116480>이나 병을 장전할 때<lf>필요한 게이지. 공격을 맞히거나<lf><REF ActionGuideDataNameText_Wp11_2085642240>를 성공시키거나<lf>모으기를 하면 게이지가 상승한다.<lf><REF ActionGuideDataNameText_Wp11_m966116480>이나 병을 장전하면 소비한다.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m966116480>/추적하는 화살
-<string><REF ActionGuideDataNameText_Wp11_m966116480>을 쏜 뒤, 폭발할 때까지<lf>화살이 <REF ActionGuideDataNameText_Wp11_m966116480> 위치를 추적한다.
+<string><REF ActionGuideDataNameText_Wp11_m966116480>이 몬스터에게 명중하면,<lf>다음 화살은 <REF ActionGuideDataNameText_Wp11_m966116480>의 위치를 추적한다.<lf>일정 시간이 지나면 폭발하며,<lf>추적 효과는 사라진다.<lf><lf>이 상태에서는 모으기 조작이 불필요하며,<lf>모으기 단계가 최대일 때와<lf>동등한 화살이 발사된다.<lf>(실제로는 모으기 단계가 진행되지 않았으므로,<lf>모으기 조작 자체는 가능하다)
 <string>
 <string>병 종류
 <string>장전하면 병의 효과가<lf>화살에 부여된다.<lf><lf><REF Item_IT_677>: 화살 위력 증가<lf><REF Item_IT_676>: 사거리 감소, 위력 대폭 증가<lf><REF Item_IT_678>: 화살 관통<lf><REF RefStatus_0008_002_02>병: <REF RefStatus_0008_002_02>속성 부여<lf><REF RefStatus_0008_002_03>병: <REF RefStatus_0008_002_03>속성 부여<lf><REF Item_IT_681>: 수면속성 부여<lf><REF Item_IT_682>: <REF RefStatus_0008_002_04>속성 부여<lf><REF Item_IT_683>: 기절/기력 감소 효과 부여

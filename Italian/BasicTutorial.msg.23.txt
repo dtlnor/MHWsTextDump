@@ -82,12 +82,6 @@
 <string><REF Item_IT_155>
 <string><REF Item_IT_EXP_155>
 <string>
-<string><REF Item_IT_813>
-<string><REF Item_IT_EXP_813>
-<string>
-<string><REF Item_IT_814>
-<string><REF Item_IT_EXP_814>
-<string>
 <string><REF Item_IT_189>
 <string><REF Item_IT_EXP_189>
 <string>
@@ -132,9 +126,6 @@
 <string>
 <string><REF Item_IT_469>
 <string><REF Item_IT_EXP_469>
-<string>
-<string><REF Item_IT_820>
-<string>Antica arma che si può caricare<lf>sulla fionda, ottenuta staccandola<lf>dal manto del Gogmazios.<lf><lf>Carica l'energia con <ICON merge="PL_SLINGER_SHOOT,HOLD_ON"> per sparare<lf>un potente raggio energetico.<lf><lf>Nota che puoi caricarla mentre cavalchi<lf>il tuo Seikret e puoi annullare la<lf>carica attivando la mira della fionda.<lf>Non puoi caricare con spada<lf>e scudo sguainati.
 <string>
 <string>Coltelli da lancio
 <string><REF Item_IT_EXP_182>
@@ -312,9 +303,6 @@
 <string><ICON ST_MEAL_UP> Effetti pasto
 <string>Indica che hai ottenuto effetti<lf>dai pasti.<lf><lf>Come si ottiene di solito:<lf>- Mangiando
 <string>
-<string><ICON ST_POISON> Veleno
-<string>Uno stato che riduce progressivamente<lf>la vita. Si verifica dopo che lo stato<lf>si è accumulato a sufficienza.<lf><lf>Come si cura di solito:<lf>- Usando un antidoto o un rimedio<lf>erboristico.<lf>- Aspettando che l'effetto svanisca.
-<string>
 <string><ICON ST_PARALYSIS> Paralisi
 <string><INPUTMSG MsgGUI600200_00_020>
 <string><INPUTMSG MsgGUI600200_00_020_01>
@@ -333,7 +321,7 @@
 <string><ICON ST_STUN> Stordimento con lampo
 <string><INPUTMSG MsgGUI600200_00_022>
 <string><INPUTMSG MsgGUI600200_00_022_01>
-<string><ICON ST_STRING> Tela di ragno
+<string><ICON ST_STRING_SMALL> Intrappolamento (S) / <ICON ST_STRING> Intrappolamento (L)
 <string><INPUTMSG MsgGUI600200_00_023>
 <string><INPUTMSG MsgGUI600200_00_023_01>
 <string><ICON ST_ICE_RESTRAINT> Malus da gelo
@@ -381,9 +369,6 @@
 <string>Caldo
 <string>Uno stato che fa diminuire<lf>la tua salute in certe aree.<lf><lf>Di solito si cura così:<lf>- Consumando bevande fredde<lf>- Raccogliendo insetti gelomanto
 <string>
-<string><ICON ST_COLABO01_00> Penalità ai PV
-<string>Riduce la salute massima per un certo<lf>periodo di tempo. Accumuli aggiuntivi<lf>dell'effetto di stato ridurranno<lf>ulteriormente la salute massima.<lf><lf>Come curarsi:<lf>- L'effetto svanisce dopo un po' di<lf>tempo se si perde l'ostilità (puoi<lf>vedere verso chi è l'ostilità del mostro<lf>dalla linea rossa che punta verso uno<lf>dei cacciatori).
-<string>
 <string>Arma rinfoderata
 <string><INPUTMSG MsgGUI600200_00_025>
 <string><INPUTMSG MsgGUI600200_00_025_01>
@@ -408,15 +393,9 @@
 <string><REF Item_IT_21>
 <string>La cote è un oggetto che ripristina<lf>l'acutezza delle armi. È sempre<lf>disponibile tra gli strumenti base<lf>nella tua barra oggetti.<lf><lf>Si può usare anche quando l'arma<lf>è estratta se la assegni a una scorciatoia<lf>o al menu di scelta rapida.
 <string>
-<string>Abilità delle armature - Artigiano
-<string>Artigiano è un'abilità che allunga la<lf>barra acutezza. Dopo l'uso, il colore<lf>della barra dipende dall'arma.<lf><lf>I dettagli sull'aumento della barra<lf>possono essere visualizzati in Info<lf>equipaggiamento nel menu di gioco.
-<string>
-<string>Abilità delle armature - Strato protettivo
-<string>Strato protettivo è un'abilità<lf>che si attiva quando usi una cote.<lf>Riduce il consumo di acutezza.
-<string>
 <string>Modalità precisione
 <string>Modalità precisione
-<string>La modalità precisione consente<lf>di prendere attentamente la mira<lf>per il tuo attacco o la tua guardia.<lf><lf>Gli insetti guida evidenzieranno<lf>le ferite o i punti deboli del mostro.<lf><lf>Inoltre, puoi cambiare il bersaglio dell'aggancio automatico durante la modalità precisione guardando un mostro e premendo <ICON PL_CAMERA_LOCK_CHANGE>. Puoi farlo anche con l'arma nel fodero.
+<string>La modalità precisione consente<lf>di prendere attentamente la mira<lf>per il tuo attacco o la tua guardia.<lf><lf>Gli insetti guida evidenzieranno<lf>le ferite o i punti deboli del mostro.<lf><lf>Inoltre, puoi cambiare il bersaglio<lf>dell'aggancio automatico durante<lf>la modalità precisione guardando<lf>un mostro e premendo <ICON PL_CAMERA_LOCK_CHANGE>.<lf>Puoi farlo anche con l'arma nel fodero.
 <string>
 <string>Modalità precisione
 <string><ICON ME PL_AIM> con arma estratta
@@ -450,18 +429,6 @@
 <string><REF RefMenu_110_14>
 <string><REF Item_IT_161>
 <string>Il mantello mimetico si può usare per<lf>nascondersi temporaneamente dai<lf>mostri. Attaccare o subire danni<lf>terminerà l'effetto a prescindere<lf>dal tempo rimasto.<lf><lf>A differenza di altri strumenti dedicati,<lf>il mantello mimetico fa parte degli<lf>strumenti base che porti sempre con te.
-<string>
-<string><REF Item_IT_626>
-<string>Il mantello stabilità resiste ad alcuni<lf>attacchi, e avrai protezione da<lf>pressione di vento, ruggiti e sisma.<lf>I danni sono ridotti.<lf><lf>Subire danni accorcerà la durata<lf>dell'effetto.
-<string>
-<string><REF Item_IT_627>
-<string>Il Mantello salute fa recuperare<lf>gradualmente la salute. Quando<lf>ti attaccano, la velocità di recupero<lf>aumenta se non subisci danni per<lf>un certo lasso di tempo.<lf><lf>Recuperi la salute anche quando<lf>attacchi i mostri.
-<string>
-<string><REF Item_IT_628>
-<string>Il Mantello evasione<lf>attiva una schivata speciale,<lf>che ti impedisce di subire danni<lf>se schivi l'attacco di un mostro<lf>al momento giusto.<lf><lf>Una schivata riuscita<lf>aumenta il tuo potere d'attacco.
-<string>
-<string><REF Item_IT_629>
-<string>Se equipaggiato, il mantello corrotto<lf>riduce la salute ma aumenta l'affinità<lf>e le prestazioni con le armi. Attacchi<lf>ripetuti ai mostri faranno aumentare<lf>ulteriormente l'attacco e l'affinità.
 <string>
 <string>Consigli per la caccia
 <string>In groppa
@@ -537,114 +504,4 @@
 <string>Intrappolare i mostri
 <string>
 <string>Sfere soporifere
-<string>
-<string>Frenesia
-<string>Quando i mostri sono infettati<lf>dal virus della frenesia,<lf>entrano in uno stato frenetico.<lf><lf>I mostri frenetici rinunciano<lf>a mangiare e a dormire,<lf>ma si comportano<lf>in maniera più aggressiva e violenta<lf>rispetto agli esemplari sani.<lf>Gli effetti della frenesia<lf>riducono la speranza di vita<lf>di un mostro e la sua salute.
-<string>
-<string>Guardiani
-<string>I guardiani sono mostri artificiali<lf>creati da un'antica civiltà.<lf>Non possono riprodursi e non cacciano<lf>perché possono nutrirsi di latte di wyvern.<lf><lf>L'energia fornitagli dal latte<lf>gli permette di curare le ferite<lf>e li rende altamente resistenti.<lf>Si tratta di mostri fortemente<lf>territoriali che si stabiliscono<lf>vicino a luoghi che contengono<lf>fonti di energia.
-<string>
-<string>Mostri temprati
-<string>I mostri temprati sono mostri<lf>sopravvissuti a numerose battaglie.<lf>Hanno una salute e un attacco<lf>significativamente più elevati<lf>degli altri esemplari,<lf>il che li rende avversari molto forti.<lf>A causa di precedenti scontri violenti<lf> è probabile abbiano <COLOR preset="TXT_Danger">ferite temprate</COLOR>.
-<string>
-<string>Ferite temprate
-<string>Le ferite temprate ricoprono i corpi<lf>dei mostri temprati e sono i segni<lf>delle battaglie affrontate.<lf>A differenza dei mostri normali,<lf>i mostri temprati recano già queste<lf>ferite quando li incontri.<lf>È possibile riaprirle gradualmente<lf>con dei colpi per creare dei<lf>punti deboli.
-<string>
-<string>Carcasse antiche
-<string>Le carcasse dei mostri<lf>marciranno nel tempo. <lf>I materiali che puoi ricavarne<lf>variano in base alla carcassa,<lf>se è fresca o si è decomposta.<lf><lf>Dai mostri piccoli in decomposizione<lf>puoi ottenere resti di ossa<lf>o germogli wyvern<lf>da cui ricavare dei materiali. <lf>Le carcasse dei guardiani<lf>si cristallizzano<lf>e generano materiali unici.
-<string>
-<string>Caccia subacquea
-<string>Caccia subacquea
-<string>Cacciare il Lagiacrus sott'acqua<lf>permette azioni e movimenti diversi da<lf>quando ci si trova sulla terraferma.<lf>Oltre al movimento tridimensionale<lf>verso l'alto e il basso, è anche<lf>possibile aggrapparsi al corpo<lf>del mostro.
-<string>
-<string>Spostati
-<string><INPUTMSG MsgGUI600200_00_048>
-<string><INPUTMSG MsgGUI600200_00_046>
-<string>
-<string><REF ActionGuideDataNameTextCommon_24512>
-<string><INPUTMSG MsgGUI600200_00_047>
-<string><INPUTMSG MsgGUI600200_00_049>
-<string>
-<string><REF ActionGuideDataNameTextCommon_12267>
-<string><ICON PL_BT_RIDE_ATTACK_WP> mentre si è aggrappati
-<string>Attaccare con l'arma equipaggiata<lf>mentre si è aggrappati a un mostro<lf>infliggerà danni considerevoli, ma<lf>ti farà anche lasciare la presa.
-<string>
-<string><REF ActionGuideDataNameTextCommon_11718>
-<string><ICON PL_BT_RIDE_ATTACK_S><REF RefGeneral_0001_006><ICON PL_BT_RIDE_ATTACK_L> mentre si è aggrappati
-<string>Si possono anche eseguire attacchi<lf>con il coltello mentre si è aggrappati<lf>al mostro. Potrebbero non infliggere<lf>tanti danni quanto un attacco con <lf>l'arma, ma sono più efficaci nel<lf>provocare ferite e nel far rilasciare <lf>materiali al mostro. Inoltre, non ti<lf>fanno lasciare la presa, consentendo<lf>attacchi continui.
-<string>
-<string><REF ActionGuideDataNameTextCommon_18139>
-<string><ICON PL_DODGE><REF RefGeneral_0001_006><ICON PL_BT_RIDE_CANCEL> mentre si è aggrappati
-<string>Lascia il Lagiacrus.
-<string>
-<string><REF TutorialCategory_CATEGORY_30105>
-<string>Chi è Akuma?
-<string>Un combattente demoniaco<lf>che ha accolto in sé il Satsui no<lf>Hado nel cammino per diventare<lf>maestro del pugno.
-<string>
-<string>Abilità
-<string>La tua arma primaria equipaggiata<lf>influisce sulla potenza<lf>delle mosse d'attacco di Akuma.<lf><lf>Inoltre, indossare il set di armatura<lf>completo di Akuma:<lf>- Aumenta maggiormente la potenza<lf>d'attacco rispetto allo stile armatura.<lf>- Rende il Drive impact un attacco<lf>di reazione.<lf>- Aggiunge stordimento agli attacchi<lf>Combo automatica.
-<string>
-<string><REF ActionGuideDataNameTextCommon_24360>
-<string><ICON PL_ITEM> con arma nel fodero
-<string>Seleziona e usa l'oggetto Combo automatica<lf>per eseguire la Combo automatica 1.<lf>Usa <ICON PL_ITEM> e poi di nuovo <ICON PL_ITEM> per la combo.<lf>Puoi eseguire fino a tre attacchi.<lf><lf>Puoi eseguire anche combo aggiuntive:<lf>- Durante la combo, usa <ICON PL_BT_RIDE_ATTACK_L><lf>per concatenarti alla <lf>Combo automatica 2.<lf>- Durante la combo, usa <ICON PL_BT_RIDE_ATTACK_S><lf>per concatenarti alla <lf>Combo automatica 3.
-<string>
-<string><REF ActionGuideDataNameTextCommon_26652>
-<string><ICON PL_BT_RIDE_ATTACK_L> durante la Combo automatica 1
-<string>Una combo eseguibile a partire dalla <lf>Combo automatica 1.<lf><lf>Dopo la Combo automatica 1, usa <ICON PL_BT_RIDE_ATTACK_L> e poi <lf>di nuovo <ICON PL_BT_RIDE_ATTACK_L> per continuare la combo. <lf>Puoi eseguire fino a tre attacchi.<lf><lf>Durante la combo, usa <ICON PL_BT_RIDE_ATTACK_S> per passare<lf>alla Combo automatica 3.<lf><lf>Nota: su tastiera, questa azione condivide <lf>il comando con gli attacchi con coltello.
-<string>
-<string><REF ActionGuideDataNameTextCommon_14220>
-<string><ICON PL_BT_RIDE_ATTACK_S> durante la Combo automatica 1 o 2
-<string>Un attacco eseguibile a partire dalle <lf>Combo automatiche 1 o 2.<lf><lf>Dopo aver avviato una Combo automatica, <lf>usa <ICON PL_BT_RIDE_ATTACK_S> e poi di nuovo <ICON PL_BT_RIDE_ATTACK_S> per passare <lf>alla Combo automatica 3. Puoi eseguire<lf>fino a tre attacchi.<lf><lf>Nota: su tastiera, questa azione condivide <lf>il comando con gli attacchi con coltello.
-<string>
-<string>Drive Impact
-<string><ICON PL_ITEM> con arma nel fodero
-<string>Un attacco eseguibile dalla<lf>barra oggetti oppure premendo <ICON PL_AIM> <ICON PLUS> <ICON PL_ATTACK_SP_B><lf>durante una combo. Puoi eseguirlo solo<lf>quando l'indicatore Drive è pieno.<lf><lf>Colpendo una ferita o il punto debole<lf>di un mostro, l'attacco diventa Shun<lf>Goku Satsu. Con il set di armatura<lf>completo di Akuma, l'attacco ottiene<lf>proprietà di reazione.<lf><lf>Attivare lo Shun Goku Satsu<lf>o un attacco di reazione<lf>consuma l'indicatore Drive.
-<string>
-<string><REF ActionGuideDataNameTextCommon_2219>
-<string>Una tecnica segreta che travolge<lf>l'avversario con una miriade di<lf>attacchi effettuati in un secondo.<lf>Efficace contro le ferite<lf>e i punti deboli dei mostri.<lf><lf>Potrebbe esserci anche un altro modo<lf>per eseguire questa mossa...
-<string>
-<string><REF ActionGuideDataNameTextCommon_4962>
-<string>Indicatore che si riempie nel tempo.<lf>Quando è pieno, puoi usare un Drive<lf>Impact. <lf>Attivare lo Shun Goku Satsu<lf>o un attacco di reazione<lf>consuma l'indicatore Drive.<lf><lf>(Indossare il set di armatura completo<lf>rende il Drive Impact un attacco di reazione.)
-<string>
-<string><REF Gesture_NAME_31>
-<string>Un gesto che simula un attacco<lf>montante.<lf><lf>Se usato dopo l'ultima mossa<lf>di una Combo automatica, diventa<lf>un attacco Gou Shoryuken, più potente.<lf>Registralo nel menu<lf><COLOR preset="I_YELLOW">Personalizza scelta rapida</COLOR><lf>per selezionarlo facilmente.<lf>Potrebbe esserci anche un altro modo<lf>per eseguire questa mossa...
-<string>
-<string><REF ActionGuideDataNameTextCommon_5188>
-<string><INPUTMSG MsgGUI600200_00_031> con arma nel fodero
-<string><INPUTMSG MsgGUI600200_00_045>
-<string>
-<string>Collaborazione speciale FFXIV
-<string>Pittomanti
-<string>La pittomanzia è una scuola di magia<lf>fondata da un'artista e maga itinerante<lf>che abbandonò il bastone per un<lf>pennello incantato, capace di dare<lf>vita a immagini astratte. I maestri di<lf>questa disciplina arcana plasmano le<lf>vivaci sfumature dell'etere per<lf>evocare creature mitologiche, armi e<lf>paesaggi. Il loro potere non risiede<lf>nell'abilità artistica, ma nella<lf>ricchezza dell'immaginazione con cui<lf>puntano a dipingere un futuro radioso.
-<string>
-<string><REF ActionGuideDataNameTextCommon_24467>
-<string><ICON PL_ITEM> quando l'arma è rinfoderata
-<string>La magia si utilizza selezionandola<lf>dalla barra oggetti.<lf><lf>La prima volta che viene usata,<lf>dipingi il pon-pon di un Moguri.<lf><lf>La seconda volta che viene usata,<lf>dipingi le ali di un Moguri.<lf><lf>La terza volta che viene usata, unisci<lf>pon-pon e ali per creare un Moguri,<lf>incanalando un potente raggio magico.
-<string>
-<string><REF ActionGuideDataNameTextCommon_29752>
-<string>
-<string><REF ActionGuideDataNameTextCommon_6613>
-<string>
-<string><REF ActionGuideDataNameTextCommon_3529>
-<string>
-<string>Cavalieri neri
-<string>Solo alcuni valorosi impugnano le armi<lf>per difendere gli oppressi e osano<lf>amministrare la giustizia alla<lf>sacrosanta élite che vive al di sopra<lf>della legge. Nemmeno i pii sacerdoti<lf>e i cavalieri possono sfuggire al loro<lf>giudizio. Paria della loro terra,<lf>sono noti come "cavalieri neri".<lf>Queste sentinelle non portano scudi<lf>che dimostrino la loro fedeltà,<lf>ma sono i loro spadoni a guidare i<lf>deboli attraverso l'oscurità.
-<string>
-<string><REF ActionGuideDataNameTextCommon_3530>
-<string><ICON PL_ITEM> quando l'arma è rinfoderata
-<string>Un'azione che diventa disponibile<lf>attivando La notte più nera (abilità<lf>set conferita da un'armatura specifica).<lf>Se selezionata dalla barra oggetti,<lf>consuma salute per creare una barriera<lf>che blocca attacchi di vario genere;<lf>finché è attiva, premi <ICON PL_BT_RIDE_ATTACK_L> per scatenare<lf>Lama dell'ombra. Si scatena automaticamente<lf>anche al termine della barriera e,<lf>se infranta, l'intera barra della salute diventa<lf>recuperabile e si attiva Vespro.
-<string>Associando questa azione a una scorciatoia <lf>di scelta rapida, è possibile inoltre eseguirla<lf>mentre l'arma è nel fodero.
-<string><REF ActionGuideDataNameTextCommon_162>
-<string><ICON PL_BT_RIDE_ATTACK_L> durante La notte più nera
-<string>
-<string><REF ActionGuideDataNameTextCommon_31664>
-<string>
-<string><ICON ST_COLABO01_01>Undead Redemption
-<string>Un potenziamento conferito<lf>scatenando Vespro.<lf><lf>Mentre è attivo, la parte rossa della<lf>barra salute non si riduce anche se<lf>subisci attacchi e la tua difesa<lf>aumenta notevolmente.<lf><lf>Inoltre, attaccando continuamente<lf>i mostri, la tua salute si rigenera<lf>leggermente (la quantità varia<lf>in base al tipo di arma).
-<string>
-<string><ICON ST_COLABO01_03> Sintonia locale
-<string>Questo potenziamento aumenta<lf>l'affinità del cacciatore quando la<lf>Sintonia Omega (abilità set conferita<lf>da un'armatura specifica) è attiva,<lf>e quando ti trovi entro una certa<lf>distanza da altri cacciatori.
-<string>
-<string><ICON ST_COLABO01_04> Sintonia remota
-<string>Questo potenziamento aumenta<lf>l'attacco del cacciatore quando la<lf>Sintonia Omega (abilità set conferita<lf>da un'armatura specifica) è attiva,<lf>e quando ti trovi oltre una certa<lf>distanza da tutti gli altri cacciatori.
 <string>

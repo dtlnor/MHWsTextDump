@@ -19,7 +19,7 @@
 <string>هجوم مميز
 <string>إستراتيجية مقترحة
 <string>تلميحات مفيدة
-<string>إخفاء
+<string>إخفاء الصلابة
 <string>إستراتيجية مفصلة
 <string>هجوم عناصري موصى به
 <string>تأثيرات الوضعية الفعَّالة
@@ -41,6 +41,9 @@
 <string>الأصغر
 <string>العناصر/المهارات ذات الصلة
 <string>ألقاب قابلة للفتح
+<string><PLATMSG RefQuest_0000_00>
+<string>يشل <LSNR "حركتكَ" "حركتكِ"> مؤقتًا.<lf>التحرك أو الضغط على الأزرار<lf>أو تلقي ضربة يزيل الحالة.
+<string>يشل <LSNR "حركتكَ" "حركتكِ"> مؤقتًا.<lf>التحرك أو الضغط على الأزرار<lf>أو تلقي ضربة يزيل الحالة.
 <string>الصيد
 <string>الذبح
 <string>الأسر
@@ -78,6 +81,7 @@
 <string><COLOR preset="TXT_Danger">لا يمكن استخدامه مع إعدادات المَهمة الحالية.</COLOR>
 <string><COLOR preset="TXT_Danger">لا يمكن نشر هذه المَهمة لأنها لم تُفتح بعد.</COLOR>
 <string><COLOR preset="TXT_Danger">لا <LSNR "يمكنكَ" "يمكنكِ"> حاليًا قبول المهام عبر الإنترنت فقط.</COLOR>
+<string><COLOR preset="TXT_Danger">لا يمكنك حاليًا قبول مهام التحدي المتاحة عبر الإنترنت فقط.</COLOR>
 <string>العودة إلى الشاشة الرئيسية
 <string>إعادة المحاولة
 <string>ذبح {0}
@@ -145,6 +149,7 @@
 <string>مهام الحدث <COLOR preset="TXT_Danger">(بدون اتصال بالإنترنت)</COLOR>
 <string>مهام الحلبة
 <string>مهام التحدي
+<string>مهام التحدي <COLOR preset="TXT_Danger">(بدون اتصال بالإنترنت)</COLOR>
 <string>الإعدادات
 <string>الوطن
 <string>عرض الكل
@@ -264,7 +269,7 @@
 <string>تحديث
 <string>نوع المَهمة
 <string>غير محدد
-<string>صعوبة المَهمة
+<string>الصعوبة
 <string><LSNR "ابحث" "ابحثي"> عن مهام بالصعوبة المحددة.
 <string>نوع المَهمة
 <string><LSNR "ابحث" "ابحثي"> عن مهام بالنوع المحدد.
@@ -310,6 +315,7 @@
 <string>مهام إشارة الاستغاثة ({0})
 <string>مهام الحلبة
 <string>مهام التحدي
+<string>مهام التحدي <COLOR preset="TXT_Danger">(بدون اتصال بالإنترنت)</COLOR>
 <string>مهام التحدي الحُر
 <string>مَهام صيد الأسماك
 <string>مَهام صيد الأسماك (محدودة)

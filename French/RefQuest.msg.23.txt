@@ -41,6 +41,9 @@
 <string>Taille min
 <string>Objets/Talents liés
 <string>Titres associés
+<string><PLATMSG RefQuest_0000_00>
+<string>Vous immobilise momentanément.<lf>Bouger, appuyer sur les boutons<lf>ou se faire toucher annule l'effet.
+<string>Vous immobilise momentanément.<lf>Bouger, appuyer sur les boutons<lf>ou se faire toucher annule l'effet.
 <string>Chasse
 <string>Élimination
 <string>Capture
@@ -75,9 +78,10 @@
 <string><COLOR preset="TXT_Danger">Impossible de commencer l'enquête de terrain car un membre relié consulte les résultats de quête.</COLOR>
 <string><COLOR preset="TXT_Danger">Indisponible durant cette quête.</COLOR>
 <string><COLOR preset="TXT_Danger">Impossible d'accepter cette quête en dehors du Grand-Camp.</COLOR>
-<string><COLOR preset="TXT_Danger">Utilisation impossible pendant cette quête.</COLOR>
+<string><COLOR preset="TXT_Danger">Utilisation impossible avec les paramètres de quête actuels.</COLOR>
 <string><COLOR preset="TXT_Danger">Cette quête ne peut pas être publiée, car elle n'est pas débloquée.</COLOR>
 <string><COLOR preset="TXT_Danger">Vous ne pouvez pas accepter de quêtes exclusivement en ligne pour le moment.</COLOR>
+<string><COLOR preset="TXT_Danger">Vous ne pouvez pas accepter de Quêtes Défi exclusivement en ligne pour le moment.</COLOR>
 <string>Retour à l'écran titre
 <string>Réessayer
 <string>Éliminer : {0}
@@ -145,6 +149,7 @@
 <string>Quêtes Événement <COLOR preset="TXT_Danger">(hors ligne)</COLOR>
 <string>Quêtes Arène
 <string>Quêtes Défi
+<string>Quêtes Défi <COLOR preset="TXT_Danger">(hors ligne)</COLOR>
 <string>Paramètres
 <string>Accueil
 <string>Tout afficher
@@ -264,7 +269,7 @@
 <string>Chercher à nouveau
 <string>Type de quête
 <string>Tout
-<string>Difficulté des quêtes
+<string>Difficulté
 <string>Rechercher des quêtes de la difficulté sélectionnée.
 <string>Type de quête
 <string>Rechercher des quêtes du type sélectionné.
@@ -310,6 +315,7 @@
 <string>Quêtes Fusée de détresse ({0})
 <string>Quêtes Arène
 <string>Quêtes Défi
+<string>Quêtes Défi <COLOR preset="TXT_Danger">(hors ligne)</COLOR>
 <string>Quêtes Défi libre
 <string>Quêtes de pêche
 <string>Quêtes de pêche (spéciales)

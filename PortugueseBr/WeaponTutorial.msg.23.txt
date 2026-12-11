@@ -23,7 +23,7 @@
 <string>
 <string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON">, depois <ICON RELEASE> após energizar
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string>Um ataque de corte ascendente capaz<lf>de inibir ataques de monstros.<lf><lf>Se você energizar um Corte Ascendente,<lf>soltá-lo no momento exato em que um<lf>monstro ataca e esse ataque empurrar<lf>o monstro, pressione <ICON WP00 PL_ATTACK_00> para segui-lo<lf>com um Corte Cruzado.
+<string>Um ataque de corte ascendente capaz<lf>de inibir ataques de monstros.<lf><lf>Se você energizar um Corte Ascendente,<lf>soltá-lo no momento exato em que um<lf>monstro ataca e esse ataque empurrar<lf>o monstro, pressione <ICON WP00 PL_ATTACK_00> para seguir<lf>para um Corte Cruzado.<lf><lf>Também pode ser realizado enquanto<lf>a arma está embainhada, permitindo<lf>que você a empunhe já energizando.
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
@@ -33,7 +33,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
 <string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>Uma varrida com o espadão eficaz<lf>contra ferimentos. Atingir os ferimentos<lf>ou pontos fracos de um monstro permite<lf>que você cause muito dano várias vezes.<lf><lf>Pressione <ICON WP00 PL_ATTACK_SP_B> durante o ataque para<lf>finalizar o ataque mais cedo.
+<string>Uma varrida com o espadão eficaz<lf>contra ferimentos. Atingir os ferimentos<lf>ou pontos fracos de um monstro permite<lf>que você cause muito dano várias vezes.<lf>Quando usado no ar, você realizará um<lf>corte descendente até aterrissar.<lf><lf>Pressione <ICON WP00 PL_ATTACK_SP_B> durante o ataque para<lf>finalizar o ataque mais cedo.<lf><lf>Enquanto a arma estiver embainhada,<lf>use <ICON WP00 PL_AIM> + <ICON WP00 PL_ATTACK_SP_B> + <ICON WP00 PL_ATTACK_SP> + <ICON WP00 PL_ATTACK_00> + <ICON WP00 PL_ATTACK_01> para<lf>executar um Corte Focal: Perfuração.
 <string>
 <string>Combo de Corte Energizado Real
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -75,7 +75,7 @@
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>Este ataque padrão pode ser usado<lf>para executar um combo básico:<lf><lf>Pressione <ICON WP03 PL_ATTACK_00> para realizar um Corte<lf>Descendente, então pressione de novo<lf>para outro Corte Descendente e,<lf>por fim, pressione <ICON WP03 PL_ATTACK_00> para realizar<lf>um Corte Crescente.<lf><lf>Todos os ataques são fortalecidos<lf>quando a Barra Espiritual está vermelha.
+<string>Este ataque padrão pode ser usado<lf>para executar um combo básico:<lf><lf>Pressione <ICON WP03 PL_ATTACK_00> para realizar um Corte<lf>Descendente I, pressione de novo<lf>para realizar um Corte Descendente II<lf>e, por fim, pressione <ICON WP03 PL_ATTACK_00> para realizar<lf>um Corte Crescente.<lf><lf>Todos os ataques são fortalecidos<lf>quando a Barra Espiritual está<lf>vermelha.
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string>Pressione <ICON WP03 PL_ATTACK_01> após Estocada<lf>para executar um Corte Ascendente.
@@ -103,8 +103,8 @@
 <string>
 <string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE> após atacar
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>Ação especial que embainha a sua arma.<lf><lf>Após Embainhamento Especial, pressione<lf><ICON WP03 PL_ATTACK_00> para usar o Corte Iai ou <ICON WP03 PL_ATTACK_SP> para usar o<lf>Corte Espiritual Iai.<lf><lf>Acertar um Corte Iai fará a Barra<lf>Espiritual se preencher automaticamente<lf>por um breve período. Sincronizar o<lf>Corte Espiritual Iai com o ataque de<lf>um monstro aumenta em um nível<lf>a sua Barra Espiritual.
-<string>
+<string><INPUTMSG MsgGUI600200_MR_010>
+<string>Desferir um Corte Iai fará sua Barra<lf>Espiritual encher automaticamente<lf>por um curto período de tempo.<lf><lf>Desferir um Corte Espiritual Iai no<lf>momento exato do ataque de um<lf>monstro aumentará o nível da sua<lf>Barra Espiritual em um nível. Caso<lf>seja executado quando a bainha<lf>brilhar, o ataque se torna ainda<lf>mais poderoso.
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
 <string>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>Um combo básico para preencher<lf>rapidamente a Barra Espiritual.
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>Combo para Evoluir Barra Espiritual
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string>Um combo básico que aumenta o nível<lf>da Barra Espiritual.
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> durante Recuada
-<string>Executar um Corte Energizado após<lf>uma Recuada permite que você salte<lf>nas alturas. Enquanto estiver no ar,<lf>você pode seguir com ataques aéreos<lf>como Corte Aéreo ou Golpe em Queda.
+<string>Executar um Corte Energizado após<lf>uma Recuada permite que você salte<lf>nas alturas. Enquanto estiver no ar,<lf>você pode seguir com ataques aéreos<lf>como o Corte Aéreo Ascendente ou<lf>o Golpe em Queda.<lf><lf>Após um <REF ActionGuideDataNameText_Wp01_m203637856>,<lf>pressione <ICON WP01 PL_ATTACK_00> para realizar um Corte<lf>Aéreo, ou <ICON WP01 PL_ATTACK_01> para realizar um Golpe<lf>em Queda.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string><ICON WP01 PL_ATTACK_00> enquanto pula
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string><ICON WP01 PL_ATTACK_01> enquanto pula
@@ -219,10 +219,10 @@
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
 <string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string>Você pode usar certos itens<lf>com a arma empunhada.
+<string>Você pode usar certos itens com a<lf>arma empunhada.<lf><lf>Enquanto usa um item, pressione<lf><ICON WP01 PL_ATTACK_00> para realizar um Corte Revestidor.<lf>Assim, você poderá atacar enquanto<lf>usa o item.<lf><lf>Alguns itens revestem a sua lâmina,<lf>concedendo efeitos diversos, que<lf>dependem do item usado.
 <string>
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>Um ataque perfurante eficaz<lf>contra ferimentos. Após atingir um<lf>ferimento ou ponto fraco de um<lf>monstro, pressione <ICON WP01 PL_ATTACK_00> para executar<lf>um Corte Descendente e depois <ICON WP01 PL_ATTACK_01><lf>para um Golpe Ascendente com o <lf>escudo.
+<string>Um ataque perfurante eficaz contra<lf>ferimentos. Também pode ser usado<lf>enquanto estiver no ar.<lf><lf>Após atingir um ferimento ou ponto<lf>fraco de um monstro, pressione <ICON WP01 PL_ATTACK_00><lf>para realizar um Corte Descendente<lf>ou <ICON WP01 PL_ATTACK_01> para realizar um Golpe<lf>Ascendente.
 <string>
 <string>Combo Básico
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -273,13 +273,13 @@
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>Combo de Corte Energizado
-<string>Corte Energizado pode ser encadeado<lf>nos seguintes ataques:<lf><lf>- Corte Aéreo: Facilita montar<lf>em monstros.<lf>- Golpe em Queda: Causa dano<lf>atordoante.<lf>- Estocada Cravada: Causa muito dano.
+<string>Corte Energizado pode ser encadeado<lf>nos seguintes ataques:<lf><lf>- Corte Aéreo Ascendente: Facilita<lf>montar em monstros.<lf>- Golpe em Queda: Causa dano<lf>atordoante.<lf>- Estocada Cravada: Causa muito dano.
 <string>
 <string>
 <string>Após acerto bem-sucedido
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
@@ -402,11 +402,11 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>Ataque esmagador implacável que pode<lf>ser repetido cada vez que atinge<lf>um monstro.<lf><lf>O poderoso Big Bang Rematador pode ser<lf>usado após acertar o quarto Big Bang<lf>(Big Bang IV).<lf><lf>Errar sequer uma vez interrompe todo<lf>o combo.
+<string>Ataque esmagador implacável que<lf>pode ser repetido.<lf><lf>O poderoso Big Bang Rematador pode<lf>ser usado após acertar quatro golpes.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Segure <ICON WP04 PL_ATTACK_SP> para gastar vigor e<lf>acumular poder. Existem três níveis<lf>de energização, cada um com a sua<lf>própria variação do ataque.<lf><lf>Pressione <ICON WP04 PL_ATTACK_01> para executar Passo<lf>Energizado enquanto energiza, o que<lf>permitirá que você desvie de ataques<lf>sem perder a sua carga.
+<string>Segure <ICON WP04 merge="PL_ATTACK_SP,HOLD_ON"> para gastar vigor e<lf>acumular poder. Existem três níveis<lf>de energização, cada um com a sua<lf>própria variação do ataque.<lf><lf>Pressione <ICON WP04 PL_ATTACK_01> para executar Passo<lf>Energizado enquanto energiza, o que<lf>permitirá que você desvie de ataques<lf>sem perder a sua carga.
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
@@ -417,7 +417,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01> no Nível 3 de Energização
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>Quando seu martelo estiver totalmente<lf>energizado (nível 3), é possível<lf>realizar um Avanço Poderoso. Soltar<lf>a energização antes realiza um Avanço<lf>Poderoso Ascendente, mas energizar<lf>o Avanço Poderoso por completo<lf>permite que execute a Pancada do<lf>Avanço Poderoso.
+<string>Quando seu martelo estiver totalmente<lf>energizado (nível 3), você pode realizar<lf>um Avanço Poderoso. Soltar a sua<lf>energização antes realiza um Avanço<lf>Poderoso Ascendente, mas energizar<lf>o Avanço Poderoso por completo<lf>permite executar a Pancada do<lf>Avanço Poderoso.<lf><lf>Você também pode encadear um<lf>Big Bang Energizado ou um Big Bang<lf>Rematador com um Avanço Poderoso.
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
@@ -463,7 +463,7 @@
 <string>Combo Espancador Giratório
 <string><REF ActionGuideDataNameText_Wp04_86757720>
 <string><ICON WP04 PL_ATTACK_00>
-<string>Um combo baseado no<lf>Espancador Giratório.
+<string>Um combo que encaixa no<lf>Espancador Giratório.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01>
@@ -504,7 +504,7 @@
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string>Ataque que ativa Efeitos de Melodia.<lf>Melodias reservadas serão tocadas em<lf>ordem, mas você pode escolher uma<lf>melodia específica usando <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00> ou <ICON WP05 PL_ATTACK_01>.<lf><lf>Enquanto Toca múltiplas melodias,<lf>pressione <ICON WP05 PL_ATTACK_SP> para uma poderosa Batida<lf>Melódica. Então, toque um Bis com <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01><lf>para reforçar e estender Efeitos de Melodia.<lf><lf>O poder da Batida Melódica e do Bis<lf>aumentará se coordenar o ritmo com<lf>a ativação dos Efeitos de Melodia.
+<string>Enquanto Toca múltiplas melodias,<lf>pressione <ICON WP05 PL_ATTACK_SP> para realizar uma poderosa<lf>Batida Melódica. Então, toque um Bis<lf>com <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> para reforçar e estender<lf>os Efeitos de Melodia.<lf><lf>O poder da Batida Melódica e do Bis<lf>aumentará se coordenar o ritmo com<lf>a ativação dos Efeitos de Melodia.
 <string>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
@@ -513,9 +513,9 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string>Ataque especial que produz uma<lf>Bolha de Eco. O tipo de Bolha de Eco<lf>que você pode criar é determinado<lf>pelo berrante de caça equipado.<lf><lf>Ao criar uma Bolha de Eco, você<lf>pode produzir até três notas com<lf><ICON WP05 PL_ATTACK_00>,  ou <ICON WP05 PL_ATTACK_01>, ou <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>.
+<string>Ataque especial que produz uma<lf>Bolha de Eco. O tipo de Bolha de Eco<lf>que você pode criar é determinado<lf>pelo berrante de caça equipado.<lf><lf>Ao criar uma Bolha de Eco, você<lf>pode produzir até três notas com<lf><ICON WP05 PL_ATTACK_00>, ou <ICON WP05 PL_ATTACK_01>, ou <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>.<lf><lf>Mesmo quando sua arma estiver<lf>embainhada, você pode pressionar<lf><ICON WP05 PL_ATTACK_SP> + <ICON WP05 PL_DODGE> para criar uma Bolha de Eco.
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> com Melodia Reservada
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>Diferente de performances comuns,<lf>Performances Especiais executam o<lf>Efeito de Melodia único associado ao<lf>berrante de caça equipado.<lf><lf>Quando reservada, esta melodia<lf>não pode ser substituída por<lf>novas melodias.
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string>Ao criar uma Bolha de Eco,<lf>você recebe um Efeito de Melodia<lf>especial, desde que você esteja<lf>dentro da área de efeito da bolha.<lf><lf>Ela também ressoa quando você Toca<lf>ou soa Notas, causando dano a<lf>qualquer monstro próximo.
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>Ataque de Performance Especial que<lf>pode inibir ataques de monstros.<lf><lf>Seu dano alto garante sua utilidade<lf>como um ataque normal também.
+<string>Ataque de Performance Especial que<lf>pode inibir ataques de monstros. Seu<lf>dano alto garante sua utilidade como<lf>um ataque normal também.<lf><lf>Além disso, você pode reservar várias<lf>melodias.
 <string>
 <string>Ataque único e poderoso de Tocar<lf>que atinge várias vezes. Atingir um<lf>monstro com o ataque libera uma<lf>onda de som perfurante que causa<lf>dano adicional significante.
 <string>
@@ -716,7 +716,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_2049287808>
 <string><ICON WP06 PL_ATTACK_00><ICON PLUS><ICON WP06 PL_ATTACK_01> durante o combo
-<string>Um ataque em arco grande que pode<lf>ser executado durante combos.
+<string>Um amplo ataque em arco que pode<lf>ser executado durante combos.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_m222102848>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON">
@@ -733,8 +733,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string>Um bloqueio que ativa um contra-ataque<lf>automático após bloquear um ataque.<lf>Segure <ICON WP06 PL_ATTACK_SP> ou <ICON WP06 PL_ATTACK_01> para energizar. Ao soltar<lf>o botão no momento exato de um ataque,<lf>você ativará uma Contraestocada Dupla.<lf><lf>Enquanto energiza um Contra-ataque<lf>Energizado, você pode transicionar para<lf>um Bloqueio Poderoso com <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>.<lf>O Bloqueio Poderoso reduz muito a<lf>reação de bloqueio, mas consome o seu<lf>vigor enquanto você mantiver a postura.
-<string>O contra-ataque realizado após um<lf>Bloqueio Poderoso ganha mais poder,<lf>que é baseado no número de ataques<lf>bloqueados e sua força.
+<string>Um bloqueio que ativa um contra-ataque<lf>automático após bloquear um ataque.<lf>Segure <ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> ou <ICON WP06 merge="PL_ATTACK_01,HOLD_ON"> para energizar.<lf>Ao soltar o botão no momento exato<lf>de um ataque, você ativará uma<lf>Contraestocada Dupla.<lf><lf>Enquanto prepara um Contra-ataque<lf>Energizado, você pode transicionar para<lf>um Bloqueio Poderoso com <ICON WP06 PL_ATTACK_SP> + <ICON WP06 PL_DODGE>.<lf>O Bloqueio Poderoso reduz muito a<lf>reação de bloqueio, mas consome o seu<lf>vigor enquanto você mantiver a postura.
+<string>O contra-ataque realizado após um<lf>Bloqueio Poderoso ganha mais poder,<lf>que é baseado no número de ataques<lf>consecutivos bloqueados e sua força.
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
 <string>
@@ -754,7 +754,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_894130624>
 <string><ICON WP06 PL_ATTACK_01> após bloqueio bem-sucedido
-<string>Um contra-ataque com uma passada<lf>à frente que pode ser executado após<lf>usar Bloqueio. Apesar de causar mais<lf>dano que a Estocada de Retorno, deixa<lf>você vulnerável por mais tempo.
+<string>Um contra-ataque com uma passada<lf>à frente que pode ser executado após<lf>bloquear. Apesar de causar mais dano<lf>que a Estocada de Retorno, deixa você<lf>vulnerável por mais tempo.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1728314368>
 <string><ICON WP06 PL_AIM><ICON PLUS><ICON WP06 PL_ATTACK_SP_B>
@@ -809,7 +809,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m318721248>
 <string><ICON WP07 PL_MOVE_FRONT><ICON PLUS><ICON WP07 PL_ATTACK_00>
-<string>Uma estocada com passada à frente.<lf><lf>Pode ser encadeada em Golpe Descendente<lf>com <ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01> e então Rajada com <ICON WP07 PL_ATTACK_01> ou<lf>Rasteira Ampla com <ICON WP07 PL_ATTACK_00>.
+<string>Uma estocada com passada à frente.<lf><lf>Pode ser seguida com Golpe Descendente<lf>pressionando <ICON WP07 PL_ATTACK_00> + <ICON WP07 PL_ATTACK_01>, e então Rajada<lf>com <ICON WP07 PL_ATTACK_01> ou Rasteira Ampla com <ICON WP07 PL_ATTACK_00>.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1347992960>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><ICON WP07 PL_ATTACK_00> após Rasteira Ampla
-<string>Ataque que dispara o seu Canhão<lf>Serpestaca. Causa dano recorrente<lf>na parte atingida e finaliza em uma<lf>explosão, causando dano de fogo<lf>que atravessa o couro do monstro.
-<string>
+<string>Pressione <ICON WP07 PL_ATTACK_00> para disparar um Tiro<lf>de Serpestaca. Causa dano recorrente<lf>na parte atingida e finaliza com uma<lf>explosão, infligindo dano de fogo<lf>que atravessa o couro do monstro.<lf><lf>Pressione <ICON WP07 merge="PL_ATTACK_01,REPEAT_ON"> repetidamente<lf>para seguir com uma Rajada Veloz<lf>Serpestaca que dispara morteiros.<lf>Quando seus morteiros se esgotam,<lf>o Canhão Serpestaca dispara uma<lf>explosão final.
+<string>Após disparar o Canhão Serpestaca<lf>ou uma Rajada Veloz Serpestaca,<lf>pressione <ICON WP07 PL_ATTACK_00> para seguir com um<lf>Corte Recarregador, que recarrega<lf>os morteiros e o Canhão Serpestaca.
 <string><REF ActionGuideDataNameText_Wp07_646080000>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01> após Rasteira Ampla
-<string>Ataque que dispara todos os morteiros<lf>restantes e o Canhão Serpestaca.<lf><lf>Pressione <ICON WP07 PL_ATTACK_00> ou <ICON WP07 PL_ATTACK_01> depois de Explosão<lf>Total Serpestaca para encadear uma<lf>Multiexplosão Total Serpestaca.
+<string>Ataque que dispara todos os morteiros<lf>restantes e um Tiro de Serpestaca.<lf><lf>Pressione <ICON WP07 PL_ATTACK_00> ou <ICON WP07 PL_ATTACK_01> depois de Explosão<lf>Total Serpestaca para encadear uma<lf>Multiexplosão Total Serpestaca.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,7 +837,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string>Ataque que energiza morteiros antes<lf>de disparar todos eles de uma vez só,<lf>causando dano de fogo que atravessa<lf>o couro do monstro.
+<string>Ataque que energiza morteiros antes<lf>de disparar todos eles de uma vez só,<lf>causando uma explosão imbuída do<lf>atributo elemental da arma. O dano<lf>resultante disso atravessa o couro<lf>do monstro.<lf><lf>O tempo de energização é bastante<lf>reduzido quando realizado após um<lf>Bloqueio Perfeito, após destruir um<lf>ferimento usando o Ataque Focal:<lf>Dracoperfuração, ou após um Corte<lf>Recarregador.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -849,7 +849,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>Recarrega morteiros e o Canhão<lf>Serpestaca. Você bloqueia ataques<lf>automaticamente enquanto recarrega.
+<string>Recarrega morteiros e o Tiro de<lf>Serpestaca. Você bloqueia ataques<lf>automaticamente enquanto recarrega.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01> durante o combo
@@ -861,7 +861,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
 <string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>Ataque de estocada perfurante eficaz<lf>contra ferimentos.<lf><lf>Acerte o ferimento ou ponto fraco de<lf>um monstro para estender a duração<lf>do ataque e poder finalizar disparando<lf>o Canhão Serpestaca.<lf><lf>Também é possível antecipar o disparo<lf>do canhão pressionando <ICON WP07 PL_ATTACK_SP_B> durante<lf>o ataque perfurante.
+<string>Ataque de estocada perfurante eficaz<lf>contra ferimentos.<lf><lf>Acerte o ferimento ou ponto fraco de<lf>um monstro para estender a duração<lf>do ataque e finalizar disparando um<lf>Tiro de Serpestaca.<lf><lf>Também é possível antecipar esse<lf>Tiro de Serpestaca pressionando <ICON WP07 PL_ATTACK_SP_B><lf>durante o ataque perfurante.
 <string>
 <string><REF RefEquipment_SORT_0004>
 <string>Existem três tipos de morteiros:<lf>normal, amplo e longo.<lf><lf>Os normais têm a maior capacidade.<lf>Os amplos têm ataques de Morteiro<lf>e Fogo de Serpe mais fortes.<lf>Os longos têm ataques mais poderosos<lf>com o Canhão Serpestaca.
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE> Transmachado
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string>Combo básico do Modo Machado:<lf><ICON WP08 PL_ATTACK_00> Machado: Corte Descendente →<lf><ICON WP08 PL_ATTACK_00> Machado: Corte de Flanco →<lf><ICON WP08 PL_ATTACK_00> Machado: Corte Explosivo Espiral.<lf><lf>Machado: Corte Explosivo Espiral<lf>reabastece uma grande quantidade<lf>da sua Barra de Transição.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> para executar Machado:<lf>Corte Avante, um ataque de alcance médio<lf>que move você para frente.
+<string>Combo básico do Modo Machado:<lf><ICON WP08 PL_ATTACK_00> Machado: Corte Descendente →<lf><ICON WP08 PL_ATTACK_00> Machado: Corte de Flanco →<lf><ICON WP08 PL_ATTACK_00> Machado: Corte Explosivo Espiral.<lf><lf>Machado: Corte Explosivo Espiral<lf>reabastece uma grande quantidade<lf>da sua Barra de Transição.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT> + <ICON WP08 PL_ATTACK_00> para executar Machado:<lf>Corte Avante, um ataque de alcance<lf>médio que move você para frente.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> realiza Machado: Golpe Selvagem<lf>repetidamente. Após executar Machado:<lf>Golpe Selvagem ao menos duas vezes,<lf>pressione <ICON WP08 PL_ATTACK_00> para realizar Machado:<lf>Pancada Pesada, que alterna para<lf>o Modo Machado Potente.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01> para realizar Machado: Corte<lf>Descendente para Frente, um ataque<lf>de longo alcance que te move para<lf>frente.
+<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> realiza Machado: Golpe Selvagem<lf>repetidamente. Após executar Machado:<lf>Golpe Selvagem ao menos duas vezes,<lf>pressione <ICON WP08 PL_ATTACK_00> para realizar Machado:<lf>Pancada Pesada, que alterna para<lf>o Modo Machado Potente.<lf><lf>Após o terceiro golpe, o poder do<lf>Machado: Golpe Selvagem aumenta,<lf>também aumentando o poder do<lf>Machado: Pancada Pesada e do<lf>Machado: Fenda Alternante usados<lf>em seguida.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
 <string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>Um corte ascendente capaz de inibir<lf>ataques de monstros.<lf><lf>Caso seu ataque empurre um monstro,<lf>pressione <ICON WP08 PL_ATTACK_00> para segui-lo com Machado:<lf>Sequência de Pancada Pesada, que fará<lf>você entrar no Modo Machado Potente<lf>ou pressione <ICON WP08 PL_ATTACK_SP> para seguir com Machado:<lf>Sequência de Corte Alternante, que fará<lf>você entrar no Modo Espada.
+<string>Um corte ascendente capaz de inibir<lf>ataques de monstros. O momento<lf>do ataque pode ser atrasado com<lf><ICON WP08 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP08 merge="PL_ATTACK_01,HOLD_ON">.<lf><lf>Caso seu ataque empurre um monstro,<lf>pressione <ICON WP08 PL_ATTACK_00> para seguir com Machado:<lf>Sequência de Pancada Pesada, que fará<lf>você entrar no Modo Machado Potente,<lf>ou <ICON WP08 PL_ATTACK_SP> para seguir com o Machado:<lf>Sequência de Corte Alternante,<lf>que fará você entrar no Modo Espada.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><ICON WP08 PL_ATTACK_00> ao realizar Inibição Perfeita
@@ -1013,7 +1013,7 @@
 <string><ICON WP08 PL_ATTACK_00>
 <string>Um combo básico para preencher a<lf>Barra de Transição no Modo Machado.<lf><lf>Use <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> para iniciar o combo com<lf>um Machado: Corte Avante ou use<lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01> para iniciá-lo com um Machado:<lf>Corte Descendente para Frente. O<lf>posicionamento é crucial, então<lf>escolha seu ataque com base na<lf>distância até o seu alvo.
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string>Machado: Corte de Flanco Duplo
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1078,10 +1078,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Proteja-se de ataques usando o seu<lf>escudo. Bloquear no momento exato<lf>resultará em um Bloqueio Perfeito.<lf><lf>Se bem-sucedido, pressione <ICON WP09 PL_ATTACK_00> para<lf>desferir uma Machadada Selvagem.
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><ICON WP09 PL_ATTACK_00> após um Bloqueio Perfeito
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
 <string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
@@ -1096,7 +1096,7 @@
 <string>Gaste frascos para conceder Reforço<lf>de Elemento ao seu escudo, que melhora<lf>o seu bloqueio e permite que você use<lf>Machado: Superdescarga Elemental<lf>Amplificada.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> enquanto energiza
+<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> enquanto energiza com Reforço de Elemento
 <string>Reforça a espada da Lâmina Dínamo após<lf>um Reforço de Elemento. Enquanto está<lf>fortalecida, os ataques da espada não<lf>são defletidos pelo couro de<lf>um monstro.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
@@ -1117,8 +1117,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
 <string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>Descarga Elemental Amplificada pode<lf>ser encadeada com <ICON WP09 PL_ATTACK_01> em Machado:<lf>Sequência de Descarga Elemental<lf>Amplificada.<lf><lf>Segure <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> ou <ICON WP09 PL_ATTACK_01> no Modo<lf>Machado Potente para desferir acertos<lf>múltiplos que causam muito dano.<lf><lf>Aperte <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> (com Reforço de Elemento)<lf>para usar Machado: Superdesc. Elem. Amp.<lf>ou <ICON WP09 PL_ATTACK_SP> (preparando o Machado: Desc. Elem.<lf>Amp.) para usar Corte Giratório Elemental,<lf>que também ativa Reforço de Elemento.
-<string>
+<string>Descarga Elemental Amplificada pode<lf>ser encadeada com <ICON WP09 PL_ATTACK_01> em Machado:<lf>Sequência de Descarga Elemental<lf>Amplificada.<lf><lf>Segure <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> ou <ICON WP09 PL_ATTACK_01> no Modo<lf>Machado Potente para desferir acertos<lf>múltiplos que causam muito dano.<lf>Pressione <ICON WP09 PL_ATTACK_01> para executar Machado:<lf>Sequência de Descarga Elemental<lf>Amplificada, que possui um efeito<lf>inibidor. Você também pode atrasar<lf>o momento do ataque com <ICON WP09 merge="PL_ATTACK_01,HOLD_ON">.
+<string>Com Reforço de Elemento, use <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01><lf>para executar Machado: Superdescarga<lf>Elemental Amplificada.<lf><lf>Enquanto você estiver preparando<lf>Machado: Descarga Elemental<lf>Amplificada, use <ICON WP09 PL_ATTACK_SP> para realizar<lf>o Corte Giratório Elemental, que<lf>também ativa Reforço de Elemento.
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
 <string>Ataque que alterna a sua arma do<lf>Modo Machado para o Modo Espada.
@@ -1131,7 +1131,7 @@
 <string>A lâmina dínamo é capaz de alternar<lf>entre dois modos: Modo Espada e Modo<lf>Machado. Se o seu escudo estiver<lf>pronto enquanto alterna, você bloqueia<lf>ataques automaticamente.
 <string>
 <string>Ataques de Bloqueio
-<string>Alguns ataques no Modo Espada também<lf>bloqueiam. Se você acertar o tempo<lf>certo e posicionar o escudo para<lf>enfrentar o ataque inimigo, o bloqueio<lf>será feito automaticamente.<lf><lf>Após bloquear um desses ataques no Modo<lf>Espada, pressione <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01><lf>(com Reforço de Elemento) para seguir<lf>com um Machado: Superdesc. Elem. Amp.
+<string>Alguns ataques no Modo Espada podem<lf>bloquear. Ao posicionar o escudo na<lf>direção do ataque no momento certo,<lf>você o bloqueará automaticamente.<lf><lf>Após bloquear um desses ataques<lf>no Modo Espada, pressione <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01><lf>(com Reforço de Elemento) para seguir<lf>com um Machado: Superdescarga<lf>Elemental Amplificada.
 <string>
 <string>Barra de Energização
 <string>Ataques de espada acumulam Energia<lf>da Espada, que pode então ser usada<lf>para encher frascos quando a barra<lf>estiver amarela ou acima.<lf><lf>Acumular Energia da Espada em excesso<lf>faz com que seus ataques sejam<lf>defletidos.
@@ -1212,7 +1212,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_816598592>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
-<string>Comanda o seu Kinseto a atacar<lf>uma parte de monstro marcada em<lf>sua mira para coletar Extrato.<lf><lf>Segure <ICON WP10 PL_ATTACK_SP> para exibir a mira.<lf>Pressione <ICON WP10 PL_ATTACK_SP> para marcar o alvo.
+<string>Comanda o seu Kinseto a atacar<lf>uma parte do monstro marcada<lf>em sua mira para coletar Extrato.<lf><lf>Segure <ICON WP10 PL_ATTACK_SP> para exibir a mira.<lf>Pressione <ICON WP10 PL_ATTACK_SP> para marcar o alvo.<lf><lf>Enquanto seu o Kinseto estiver em<lf>movimento no ar, ele entra em um<lf>estado energizado. Ao usar Kinseto:<lf>Colher Extrato de novo, ele realizará<lf>um avanço ainda mais poderoso.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
@@ -1225,9 +1225,9 @@
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01> enquanto o Kinseto voa
 <string>Chama o Kinseto de volta.<lf>Os Extratos que ele trouxer de volta<lf>fortalecerão você.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string>Kinseto: Marcar Alvo I
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Marcar um alvo comanda seu Kinseto<lf>a focar os ataques em uma parte<lf>específica do monstro.<lf><lf>Quando um Kinseto ataca a parte<lf>marcada, ele solta Pó de Kinseto.
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
 <string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
@@ -1248,17 +1248,17 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>Ataque de estocada eficaz contra<lf>ferimentos.<lf><lf>Após atingir um ferimento ou ponto<lf>fraco, seu Kinseto atravessará<lf>o monstro, coletando Extratos<lf>Vermelho, Branco ou Laranja pelo<lf>caminho.
+<string>Ataque de estocada eficaz contra<lf>ferimentos. Também pode ser<lf>usado enquanto estiver no ar.<lf><lf>Após atingir um ferimento ou<lf>ponto fraco, o Kinseto atravessará<lf>o monstro, coletando Extratos<lf>Vermelho, Branco ou Laranja<lf>pelo caminho.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON"> com Extrato Vermelho
-<string>Com Extrato Vermelho armazenado, segure<lf><ICON WP10 PL_ATTACK_01> para energizar e solte o botão no chão<lf>para um Corte Descendente ou no ar para<lf>uma Estocada Descendente.<lf>Você pode realizar estes movimentos com<lf><ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>. É possível manter a energização<lf>enquanto realizando outros golpes.<lf><lf>Pressione <ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> (com os três Extratos<lf>armazenados) após um Corte ou Estocada<lf>Descendente para executar um finalizador<lf>poderoso. Ele consome todos os Extratos,<lf>mas o Kinseto reabastecerá com o que<lf>coletar no golpe.
+<string>Com Extrato Vermelho armazenado,<lf>segure <ICON WP10 PL_ATTACK_01> para energizar. Esse estado<lf>energizado continuará intacto mesmo<lf>enquanto você realiza outras ações.<lf>Solte <ICON WP10 PL_ATTACK_01> após um breve período para<lf>usar um Corte Descendente (se soltar<lf>enquanto estiver no chão) ou uma<lf>Estocada Descendente (se solto<lf>enquanto no ar).<lf><lf>Esses golpes podem ser usados a partir<lf>de vários outros ataques, e podem ser<lf>usados sem a necessidade de energizar<lf>com <ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
-<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> com três Extratos
+<string><ICON WP10 PL_AIM> + <ICON WP10 PL_ATTACK_01> com 3 Extratos
 <string>
 <string>Kinsetos
 <string>Insetos que lutam ao seu lado através<lf>de comandos de Glaive Inseto. Kinsetos<lf>podem coletar diferentes Extratos<lf>de monstros, que fortalecerão você.<lf>Existe uma gama variada de Kinsetos<lf>que você pode equipar e fortalecer.
@@ -1267,14 +1267,14 @@
 <string>Se atacar usando o Modo de Foco (<ICON WP10 PL_AIM>),<lf>seu Kinseto atacará junto enquanto<lf>coleta Extrato ao mesmo tempo.<lf><lf>A trajetória do seu Kinseto também<lf>muda de acordo com seus ataques.
 <string>
 <string><REF RefStatus_0008_002_00>
-<string>Kinsetos deixam para trás uma nuvem<lf>chamada Pó de Kinseto quando atacam<lf>uma parte de monstro marcada. Atacar<lf>o pó faz ele explodir, ativando diversos<lf>efeitos.<lf><lf><COLOR preset="TXT_Accent">Explosão</COLOR>: Acumula Explosão<lf><COLOR preset="TXT_Accent">Veneno</COLOR>: Acumula Veneno<lf><COLOR preset="TXT_Accent">Paralisia</COLOR>: Acumula Paralisia<lf><COLOR preset="TXT_Accent">Regeneração</COLOR>: Regenera um pouco<lf>da sua vida
-<string>
+<string>Kinsetos deixam para trás uma nuvem<lf>chamada Pó de Kinseto quando atacam<lf>uma parte do monstro que foi marcada.<lf><lf>Atacar o pó com um Golpe Descendente,<lf>um Corte Tornado ou um Corte Tornado<lf>Invertido faz ele explodir, ativando<lf>diversos efeitos. Usar vários tipos de<lf>Pó de Kinseto de uma vez melhora<lf>seus efeitos.
+<string><COLOR preset="TXT_Accent">Explosão</COLOR>: Acumula Explosão<lf><COLOR preset="TXT_Accent">Veneno</COLOR>: Acumula Veneno<lf><COLOR preset="TXT_Accent">Paralisia</COLOR>: Acumula Paralisia<lf><COLOR preset="TXT_Accent">Regeneração</COLOR>: Regenera um pouco<lf>da sua vida
 <string>Extratos
 <string>Substância extraída de monstros.<lf>Existem quatro tipos: Vermelho,<lf>Branco, Laranja e Verde. A cor que<lf>você pode extrair varia de acordo com<lf>as partes de cada monstro.<lf><lf>Absorva os Extratos coletados chamando<lf>seu Kinseto. Cada cor concede efeitos<lf>diferentes, mas um conjunto de cores<lf>variadas concede ainda mais efeitos.<lf><lf>Os efeitos terminam após certo tempo.
 <string>
 <string>Efeitos dos Extratos
-<string>Extratos de cores diferentes fornecem<lf>efeitos diferentes. Combine cores<lf>diversas para produzir mais efeitos.<lf><COLOR preset="TXT_Accent">Vermelho</COLOR>: Permite energizar com <ICON WP10 PL_ATTACK_01>.<lf><COLOR preset="TXT_Accent">Branco</COLOR>: Aumenta a velocidade.<lf>de movimento e a altura do salto.<lf><COLOR preset="TXT_Accent">Laranja</COLOR>: Anula empurrão com arma<lf>em mãos.<lf><COLOR preset="TXT_Accent">Vermelho + Branco</COLOR>: Aumenta o ataque.<lf><COLOR preset="TXT_Accent">Branco + Laranja</COLOR>: Aumenta a defesa.<lf><COLOR preset="TXT_Accent">Vermelho + Branco + Laranja</COLOR>: Altera<lf>ataques, reduz a pressão de vento,<lf>tremores e rugidos, e aumenta<lf>o ataque.
-<string>
+<string>Extratos de cores diferentes fornecem<lf>efeitos diferentes. Combine cores<lf>diversas para produzir mais efeitos.
+<string><COLOR preset="TXT_Accent">Vermelho</COLOR>: Permite energizar com <ICON WP10 PL_ATTACK_01>.<lf><COLOR preset="TXT_Accent">Branco</COLOR>: Aumenta a velocidade.<lf>de movimento e a altura do salto.<lf><COLOR preset="TXT_Accent">Laranja</COLOR>: Anula empurrão com arma<lf>em mãos.<lf><COLOR preset="TXT_Accent">Vermelho + Branco</COLOR>: Aumenta o ataque.<lf><COLOR preset="TXT_Accent">Branco + Laranja</COLOR>: Aumenta a defesa.<lf><COLOR preset="TXT_Accent">Vermelho + Branco + Laranja</COLOR>: Altera<lf>ataques, reduz a pressão de vento,<lf>tremores e rugidos, e aumenta<lf>o ataque.
 <string>Combo Básico
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
 <string><ICON WP10 PL_ATTACK_00>
@@ -1290,15 +1290,15 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Combo de Pó de Kinseto
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Combo que envolve marcar um alvo para<lf>ataques do seu Kinseto, esquivar para<lf>trás e então avançar para explodir<lf>o pó que seu Kinseto deixou.<lf><lf>Pode ser seguido por outros ataques.
+<string>Combo que envolve marcar um alvo para<lf>seu Kinseto atacar, e então seguir com<lf>uma porrada para explodir o pó que<lf>seu Kinseto deixou.
 <string>
-<string>Impulso (Para trás)
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Combo no Ar
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
@@ -1317,10 +1317,10 @@
 <string>Um combo poderoso que consome<lf>os três extratos.<lf><lf>Você pode combinar um Combo de<lf>Kinseto com um Corte em Pulo até<lf>o momento do Corte Tornado no combo.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
@@ -1340,7 +1340,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><ICON WP13 PL_ATTACK_01> após disparar
-<string>Pressione <ICON WP13 PL_ATTACK_01> após disparar para<lf>realizar um Disparo Perseguidor, que<lf>é mais forte e restaura mais Barra de<lf>Disparo Rápido do que o normal.<lf><lf>Não pode ser encadeado após Explosão<lf>Focal ou usar Munição Especial.
+<string>No Modo de Foco, pressione <ICON WP13 PL_ATTACK_01> após<lf>disparar para realizar um Disparo<lf>Perseguidor, que é mais forte e<lf>restaura mais da Barra de Disparo<lf>Rápido do que o normal.<lf><lf>Não pode ser encadeado após uma<lf>Explosão Focal ou após usar Munição<lf>Especial.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
@@ -1348,11 +1348,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>Alterna seu modo de disparo para o<lf>Modo de Disparo Rápido, permitindo que<lf>você dispare rapidamente alguns tipos<lf>de munição.<lf><lf>Pressionar <ICON WP13 PL_ATTACK_01> novamente faz você voltar<lf>para o Modo Padrão.
+<string>Alterna seu modo de disparo para o<lf>Modo de Disparo Rápido, permitindo<lf>que você dispare rapidamente alguns<lf>tipos de munição.<lf><lf>Pressionar <ICON WP13 PL_ATTACK_01> novamente faz você<lf>voltar para o Modo Padrão.<lf><lf>Enquanto a arma estiver embainhada,<lf>pressione <ICON WP13 PL_ATTACK_SP> + <ICON WP13 PL_ATTACK_01> ou <ICON WP13 PL_ATTACK_00> + <ICON WP13 PL_ATTACK_01> para<lf>empunhá-la e simultaneamente trocar<lf>para o Modo de Disparo Rápido.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string>Usa a Munição Especial equipada.<lf><lf>Você pode colocar Serpexplosão, ou<lf>carregar Munição Adesiva e disparar<lf>com <ICON WP13 PL_ATTACK_SP>.
+<string>Usa a Munição Especial equipada.<lf><lf>Você pode colocar uma Serpexplosão,<lf>ou carregar Munição Adesiva e disparar<lf>com <ICON WP13 PL_ATTACK_SP>.<lf><lf>O Contratiro de Serpe tem um efeito<lf>inibidor.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
@@ -1384,7 +1384,7 @@
 <string>Coloca uma bomba que explode quando<lf>atacada. Essa munição explosiva se<lf>regenera com o passar do tempo.
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>Após carregá-la, use <ICON WP13 PL_ATTACK_SP> para disparar<lf>um tipo especial de munição que se<lf>prende aos monstros. Atacá-la já presa<lf>aumenta o dano que ela causa quando<lf>explode.<lf><lf>A munição se regenera com o passar<lf>do tempo.
+<string>Após carregar seu fuzilarco com ela,<lf>use <ICON WP13 PL_ATTACK_SP> para disparar essa munição<lf>especial, que gruda nos monstros.<lf><lf>Continue atacando o projétil grudado<lf>para aumentar o dano causado ao<lf>explodir. A explosão também enche<lf>a Barra de Disparo Rápido.<lf><lf>A munição se regenera com o passar<lf>do tempo.
 <string>
 <string><ICON WP_HEAVYBOWGUN> Fuzilarco Pesado
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,14 +1400,14 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string>Recarrega a munição selecionada.<lf>Use <ICON WP12 merge="PL_ATTACK_00,HOLD_ON"> para recarregar todas as munições<lf>em ordem.
+<string>Recarrega a munição selecionada.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string>Alterna seu modo de disparo atual para<lf>o Modo de Ignição, permitindo que você<lf>dispare Munição Especial.<lf><lf>Pressionar <ICON WP12 PL_ATTACK_01> novamente faz você<lf>voltar para o Modo Padrão.
+<string>Alterna seu modo de disparo atual para<lf>o Modo de Ignição, permitindo que você<lf>dispare Munição Especial.<lf><lf>Pressionar <ICON WP12 PL_ATTACK_01> novamente faz você<lf>voltar para o Modo Padrão.<lf><lf>Enquanto a arma estiver embainhada,<lf>pressione <ICON WP12 PL_ATTACK_SP> + <ICON WP12 PL_ATTACK_01> ou <ICON WP12 PL_ATTACK_00> + <ICON WP12 PL_ATTACK_01> para<lf>empunhá-la e simultaneamente trocar<lf>para o Modo de Ignição.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00> + <ICON WP12 PL_ATTACK_01>
 <string>Bloqueio usando seu fuzilarco pesado.<lf><lf>Bloqueie no tempo certo para um<lf>Bloqueio Perfeito, que te permite usar<lf>um passo lateral especial.<lf><lf>Há também um Bloqueio Automático que<lf>não exige comandos dependendo da<lf>sua postura.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
@@ -1428,13 +1428,13 @@
 <string>Munição Especial que pode ser usada<lf>durante o Modo de Ignição.<lf><lf>Esta munição perfura os alvos aos poucos,<lf>aumentando em poder quanto mais<lf>ela atinge o seu alvo.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string>Munição Especial que pode ser usada<lf>durante o Modo de Ignição. Dispara<lf>um ataque de curto alcance com<lf>efeito inibidor. Pressione e segure <ICON WP12 PL_ATTACK_00><lf>para aumentar o poder enquanto atira.
+<string>Munição Especial que pode ser usada<lf>durante o Modo de Ignição.<lf><lf>Dispara um ataque de curto alcance<lf>com efeito inibidor. Pressione e segure<lf><ICON WP12 merge="PL_ATTACK_00,HOLD_ON"> para aumentar o seu poder<lf>enquanto atira.<lf><lf>Executar uma inibição com sucesso<lf>restaura a Barra de Ignição.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
 <string>Munição Especial que pode ser usada<lf>durante o Modo de Ignição. Dispara<lf>um ataque de médio alcance que<lf>atinge uma área ampla.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>Atinja o ferimento ou ponto fraco de<lf>um monstro para causar uma explosão<lf>perfurante que causa um dano razoável.<lf><lf>A munição é recuperada automaticamente<lf>com o tempo.
+<string>Atinja o ferimento ou ponto fraco de<lf>um monstro para causar uma explosão<lf>perfurante de dano razoável. Restaura<lf>a Barra de Ignição.<lf><lf>A munição é restaurada com o tempo<lf>automaticamente.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
@@ -1465,10 +1465,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>Um passo especial que pode ser usado<lf>enquanto mira.<lf><lf>Use-o logo antes do ataque de um<lf>monstro para realizar uma Esquiva<lf>Atenta. Isso aumentará seu Nível de<lf>Energização, restaurará seu vigor e<lf>encherá a Barra de Flecha Especial.<lf><lf>Uma Esquiva Atenta executada com<lf>perfeição restaura ainda mais vigor<lf>e enche a Barra de Flecha Especial<lf>ainda mais.
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
 <string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
@@ -1488,7 +1489,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>Carrega o revestimento atual.<lf><lf>Depois de carregado, abra o menu<lf>de revestimentos e pressione <ICON WP11 PL_ATTACK_00> para<lf>remover o revestimento selecionado.
+<string>Carrega o revestimento atual.<lf><lf>Selecione Desequipar no menu de<lf>revestimentos e pressione <ICON WP11 PL_ATTACK_SP> para<lf>remover o revestimento atual.<lf><lf>Enquanto a arma estiver embainhada,<lf>pressione <ICON WP11 PL_ATTACK_SP> + <ICON WP11 PL_ATTACK_00> para empunhá-la e<lf>aplicar o revestimento selecionado<lf>simultaneamente.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
@@ -1496,16 +1497,16 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>Um ataque efetivo contra ferimentos.<lf>Mire em um ferimento ou uma Rastreadora<lf>para lançar uma flecha perseguidora<lf>que acertará vários pontos do monstro.<lf><lf>Energize até o nível três para aumentar<lf>o número de flechas e disparar um ataque<lf>em sequência quando atingir um ferimento.
+<string>Um ataque efetivo contra ferimentos.<lf>Mire em um ferimento ou na sua<lf>Rastreadora para lançar uma flecha<lf>perseguidora que acertará vários<lf>pontos do monstro.<lf><lf>Energize até o nível três para<lf>aumentar o número de flechas e<lf>disparar um ataque em sequência<lf>quando atingir um ferimento.<lf><lf>Após o ataque sequencial atingir,<lf>você estará no Nível de Energização<lf>três.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string>Uma barra exigida para carregar<lf>Rastreadoras e revestimentos.<lf><lf>Acertar ataques ou realizar uma<lf>Esquiva Atenta com sucesso preenche<lf>a barra. Carregar uma Rastreadora ou<lf>revestimento consome a barra.
 <string>
 <string>Rastreadoras e Flechas Perseguidoras
-<string>Após disparar uma Rastreadora,<lf>as flechas subsequentes seguirão<lf>a Rastreadora até que ela exploda.
+<string>Após disparar a Rastreadora em um<lf>monstro, as flechas subsequentes<lf>seguirão a Rastreadora até que ela<lf>exploda, encerrando o rastreio.<lf><lf>Enquanto a Rastreadora estiver ativa,<lf>as flechas podem ser disparadas com<lf>energização máxima sem precisar<lf>energizar. No entanto, ainda é possível<lf>realizar a ação de energização.
 <string>
 <string>Tipos de Revestimento
-<string>Revestimentos concedem efeitos<lf>às flechas.<lf><lf>- Poder: Aumenta o dano das flechas<lf>- Imediação: Reduz o alcance das<lf>flechas, mas aumenta o dano.<lf>- Perfurante: Flechas perfuram.<lf>- Venenoso: Infligem veneno.<lf>- Paralisante: Infligem paralisia.<lf>- Sonífero: Infligem sono.<lf>- Explosivo: Infligem explosão.<lf>- Exaustão: Infligem atordoamento<lf>e exaustão.
+<string>Revestimentos concedem efeitos<lf>às flechas.<lf><lf>- <COLOR preset="TXT_Accent">Poder</COLOR>: Aumenta o dano das flechas<lf>- <COLOR preset="TXT_Accent">Imediação</COLOR>: Reduz o alcance das<lf>flechas, mas aumenta o dano.<lf>- <COLOR preset="TXT_Accent">Perfurante</COLOR>: Flechas perfuram.<lf>- <COLOR preset="TXT_Accent">Venenoso</COLOR>: Infligem veneno.<lf>- <COLOR preset="TXT_Accent">Paralisante</COLOR>: Infligem paralisia.<lf>- <COLOR preset="TXT_Accent">Sonífero</COLOR>: Infligem sono.<lf>- <COLOR preset="TXT_Accent">Explosivo</COLOR>: Infligem explosão.<lf>- <COLOR preset="TXT_Accent">Exaustão</COLOR>: Infligem atordoamento<lf>e exaustão.
 <string>
 <string>Combo de Perfurador de Dragão
 <string><REF ActionGuideDataNameText_Wp11_m445205632>

@@ -82,12 +82,6 @@
 <string><REF Item_IT_155>
 <string><REF Item_IT_EXP_155>
 <string>
-<string><REF Item_IT_813>
-<string>Munición de eslinga, apta para uso<lf>subacuático, que causa daño perforante<lf>al impactar.
-<string>
-<string><REF Item_IT_814>
-<string>Munición de eslinga que se fija en el<lf>objetivo para infligir daño continuo.<lf>Se puede atacar para daño adicional.
-<string>
 <string><REF Item_IT_189>
 <string><REF Item_IT_EXP_189>
 <string>
@@ -132,9 +126,6 @@
 <string>
 <string><REF Item_IT_469>
 <string><REF Item_IT_EXP_469>
-<string>
-<string><REF Item_IT_820>
-<string>Un arma antigua que se puede cargar<lf>en tu eslinga. Se obtiene al derribarla<lf>del cuerpo de Gogmazios.<lf><lf>Carga energía con <ICON merge="PL_SLINGER_SHOOT,HOLD_ON"> para disparar<lf>un potente rayo de energía.<lf><lf>Ten en cuenta que puedes cargar mientras montas<lf>tu Seikret y cancelar la carga si activas la mira<lf>de la eslinga. No puedes cargar si estás usando<lf>una espada desenvainada y un escudo.
 <string>
 <string>Cuchillos arrojadizos
 <string><REF Item_IT_EXP_182>
@@ -312,9 +303,6 @@
 <string><ICON ST_MEAL_UP> Efectos del menú
 <string>Indica los efectos obtenidos al comer.<lf><lf>Método de obtención habitual:<lf>- Comida
 <string>
-<string><ICON ST_POISON> Veneno
-<string>Un estado que reduce tu salud con el tiempo.<lf>Ocurre al acumularse suficientes estados.<lf><lf>Método habitual de curación:<lf>- Uso de antídotos o medicinas herbales<lf>- Esperando a que se pasen los efectos
-<string>
 <string><ICON ST_PARALYSIS> Parálisis
 <string><INPUTMSG MsgGUI600200_00_020>
 <string><INPUTMSG MsgGUI600200_00_020_01>
@@ -333,7 +321,7 @@
 <string><ICON ST_STUN> Aturdimiento con bomba de luz
 <string><INPUTMSG MsgGUI600200_00_022>
 <string><INPUTMSG MsgGUI600200_00_022_01>
-<string><ICON ST_STRING> Enmarañado
+<string><ICON ST_STRING_SMALL> Enmarañado (P) / <ICON ST_STRING> Enmarañado (G)
 <string><INPUTMSG MsgGUI600200_00_023>
 <string><INPUTMSG MsgGUI600200_00_023_01>
 <string><ICON ST_ICE_RESTRAINT> Plaga de escarcha
@@ -381,9 +369,6 @@
 <string>Calor
 <string>Un estado que te hace perder salud<lf>lentamente al estar en ciertas zonas.<lf><lf>Método de curación habitual:<lf>- Uso de bebidas frías<lf>- Recolección de bichos escarchados
 <string>
-<string><ICON ST_COLABO01_00> Pena de PS
-<string>Reduce tu salud máxima durante un<lf>tiempo determinado. Tu salud máxima<lf>se reducirá aún más si acumulas<lf>más veces el mismo efecto.<lf><lf>Método de curación habitual:<lf>- Esperar a que el efecto desaparezca<lf>mientras hayas la enemistad del monstruo<lf>(se indica con una línea roja dirigida<lf>hacia ti).
-<string>
 <string>Con arma envainada
 <string><INPUTMSG MsgGUI600200_00_025>
 <string><INPUTMSG MsgGUI600200_00_025_01>
@@ -407,12 +392,6 @@
 <string>
 <string><REF Item_IT_21>
 <string>La piedra de afilar es un objeto que<lf>restablece el filo perdido de tus armas.<lf>Siempre estará disponible como objeto<lf>esencial en tu barra de objetos.<lf><lf>Se puede usar incluso al desenvainar el<lf>arma mediante un atajo o el menú radial<lf>personalizado.
-<string>
-<string>Habilidad de armadura - Artesanía
-<string>Una habilidad que amplía la barra de<lf>afilado. El color de la barra tras<lf>aplicarse dependerá del arma.<lf><lf>Los cambios de la barra se pueden ver<lf>en la sección Afilado del menú Estado.
-<string>
-<string>Habilidad de armadura - Acabado protector
-<string>Acabado protector es una habilidad que<lf>se activa al usar piedras de afilar.<lf>Reduce el ritmo de desgaste del arma.
 <string>
 <string>Modo enfoque
 <string>Modo enfoque
@@ -450,18 +429,6 @@
 <string><REF RefMenu_110_14>
 <string><REF Item_IT_161>
 <string>El manto de camuflaje sirve para<lf>ocultarse temporalmente de los monstruos.<lf>Atacar o sufrir daño cancela el efecto,<lf>independientemente del tiempo restante.<lf><lf>A diferencia de otras herramientas<lf>especializadas, este es un objeto esencial<lf>que siempre llevarás contigo.
-<string>
-<string><REF Item_IT_626>
-<string>El manto de firmeza te mantiene firme<lf>ante ciertos ataques, y protege de ráfagas<lf>de viento, rugidos y temblores. Además,<lf>reduce el daño recibido.<lf><lf>Al recibir daño, se reducirá la duración<lf>del uso.
-<string>
-<string><REF Item_IT_627>
-<string>El manto remendado recupera salud<lf>gradualmente. Si no recibes daño durante<lf>cierto tiempo después de recibir un ataque,<lf>aumentará tu velocidad de recuperación.<lf><lf>Además, recuperarás salud<lf>al atacar a monstruos.
-<string>
-<string><REF Item_IT_628>
-<string>El manto de evasión activa una evasión<lf>especial que evita que recibas daño<lf>si evades el ataque de un monstruo<lf>en el momento oportuno.<lf><lf>Evadir con éxito el ataque de un<lf>monstruo también aumentará tu poder<lf>de ataque.
-<string>
-<string><REF Item_IT_629>
-<string>Al equiparse, el manto corrupto disminuye<lf>la salud, pero aumenta la afinidad y el<lf>rendimiento de las armas. Los ataques<lf>reiterados a los monstruos aumentarán<lf>aún más tu afinidad y potencia de ataque.
 <string>
 <string>Consejos de caza
 <string>Montar
@@ -537,114 +504,4 @@
 <string>Atrapar a un monstruo
 <string>
 <string>Bombas tranquilizantes
-<string>
-<string>Cólera
-<string>Cuando los monstruos se infectan con la<lf>cólera, entran en un estado colérico.<lf><lf>Los monstruos coléricos alteran sus<lf>patrones habituales de sueño y<lf>alimentación y se muestran más agresivos<lf>y violentos que los especímenes normales.<lf><lf>Los efectos de la cólera también reducen<lf>la expectativa de vida y la salud de un<lf>monstruo.
-<string>
-<string>Guardianes
-<string>Los Guardianes son monstruos<lf>artificiales creados por una antigua<lf>civilización. No pueden reproducirse<lf>y no necesitan cazar, ya que pueden<lf>subsistir con leche de wyvern.<lf><lf>Son mucho más resistente, ya que al<lf>absorber energía de la leche de wyvern,<lf>pueden curar sus heridas. Los instintos<lf>de autopreservación los impulsan a<lf>permanecer cerca de fuentes de energía,<lf>en donde se muestran muy territoriales.
-<string>
-<string>Monstruos curtidos
-<string>Los monstruos curtidos son aquellos<lf>que sobrevivieron a un sinfín de<lf>batallas. Tienen un nivel de salud y<lf>ataque mucho más alto que el de los<lf>especímenes comunes y corrientes,<lf>por lo que son adversarios muy fuertes.<lf><lf>Quizás como resultado de encuentros<lf>previos muy violentos, estos monstruos<lf>tienen <COLOR preset="TXT_Danger">heridas curtidas</COLOR> por todo<lf>el cuerpo.
-<string>
-<string>Heridas curtidas
-<string>Las heridas curtidas se hallan por todo<lf>el cuerpo de los monstruos curtidos,<lf>como símbolo de todas las batallas<lf>que tuvieron.<lf><lf>A diferencia de los monstruos normales,<lf>los curtidos ya están cubiertos de estas<lf>heridas cuando los encuentras. Puedes<lf>reabrirlas gradualmente si las<lf>conviertes en tu objetivo para crear<lf>puntos débiles.
-<string>
-<string>Cadáveres en descomposición
-<string>Con el tiempo, los cadáveres de los<lf>monstruos comenzarán a pudrirse. Los<lf>materiales extraíbles variarán según<lf>si está fresco o en descomposición.<lf><lf>Los cadáveres de monstruos pequeños<lf>ya podridos a veces forman pilas de<lf>huesos o brotes wyverianos de los<lf>que puedes obtener materiales. Los<lf>cadáveres de Guardianes adoptan un<lf>estado de cristalización que forma<lf>materiales únicos.
-<string>
-<string>Cacería subacuática
-<string>Cacería subacuática
-<string>La cacería subacuática del Lagiacrus te<lf>permite realizar acciones y movimientos<lf>diferentes a los terrestres. Además del<lf>movimiento tridimensional hacia arriba<lf>y abajo, también puedes aferrarte al<lf>cuerpo del monstruo.
-<string>
-<string>Moverse
-<string><INPUTMSG MsgGUI600200_00_048>
-<string><INPUTMSG MsgGUI600200_00_046>
-<string>
-<string><REF ActionGuideDataNameTextCommon_24512>
-<string><INPUTMSG MsgGUI600200_00_047>
-<string><INPUTMSG MsgGUI600200_00_049>
-<string>
-<string><REF ActionGuideDataNameTextCommon_12267>
-<string><ICON PL_BT_RIDE_ATTACK_WP> Mientras te aferras
-<string>Los ataques con arma equipada mientras<lf>te aferras a un monstruo infligirán un<lf>daño considerable, pero también harán<lf>que te sueltes.
-<string>
-<string><REF ActionGuideDataNameTextCommon_11718>
-<string><ICON PL_BT_RIDE_ATTACK_S><REF RefGeneral_0001_006> <ICON PL_BT_RIDE_ATTACK_L> Mientras te aferras
-<string>Se pueden dar cuchilladas mientras te<lf>aferras a un monstruo. No infligirán<lf>tanto daño como un ataque con arma,<lf>pero son más eficaces al infligir<lf>heridas y hacer que el monstruo suelte<lf>materiales. No harán que te sueltes,<lf>lo que permite seguir con los ataques.
-<string>
-<string><REF ActionGuideDataNameTextCommon_18139>
-<string><ICON PL_DODGE><REF RefGeneral_0001_006> <ICON PL_BT_RIDE_CANCEL> Mientras te aferras
-<string>Soltarse del Lagiacrus.
-<string>
-<string><REF TutorialCategory_CATEGORY_30105>
-<string>Sobre Akuma
-<string>Un demonio de lucha que recibió<lf>el Satsui no Hado en su ser como<lf>parte de su búsqueda por convertirse<lf>en el maestro definitivo del puño.
-<string>
-<string>Habilidades
-<string>El arma principal que tienes equipada<lf>afecta al poder de ataque de las<lf>acciones de ataque de Akuma.<lf><lf>Además, si usas el set de armadura<lf>completo de Akuma:<lf>-Aumentas más el poder de ataque<lf>que con la armadura superpuesta.<lf>-Añades propiedades de ataque<lf>compensado al Drive Impact.<lf>-Añade aturdimiento a los ataques<lf>de Autocombo.
-<string>
-<string><REF ActionGuideDataNameTextCommon_24360>
-<string><ICON PL_ITEM> Con arma envainada
-<string>Selecciona y usa el objeto de Autocombo:<lf>Akuma para ejecutar el Autocombo 1.<lf>Presiona <ICON PL_ITEM> para empezar<lf>y luego <ICON PL_ITEM> de nuevo para seguir<lf>al combo. Puedes ejecutar hasta tres<lf>ataques.<lf><lf>También hay otros combos disponibles:<lf>- En mitad del combo, presiona <ICON PL_BT_RIDE_ATTACK_L><lf>para encadenar con Autocombo 2.<lf>- En mitad del combo, presiona <ICON PL_BT_RIDE_ATTACK_S><lf>para encadenar con Autocombo 3.
-<string>
-<string><REF ActionGuideDataNameTextCommon_26652>
-<string><ICON PL_BT_RIDE_ATTACK_L> durante Autocombo 1
-<string>Un combo que se puede encadenar desde<lf>Autocombo 1.<lf><lf>Tras iniciar Autocombo 1, presiona <ICON PL_BT_RIDE_ATTACK_L>,<lf>luego presiona otra vez para seguir<lf>el combo.<lf>Puedes ejecutar hasta tres ataques.<lf><lf>En mitad del combo, presiona <ICON PL_BT_RIDE_ATTACK_S><lf>para encadenar con Autocombo 3.<lf><lf>Aviso: En teclados, se comparten las<lf>teclas con los ataques de cuchillo.
-<string>
-<string><REF ActionGuideDataNameTextCommon_14220>
-<string><ICON PL_BT_RIDE_ATTACK_S> durante Autocombo 1 o 2
-<string>Un combo que se puede encadenar desde<lf>Autocombo 1 o 2.<lf><lf>Tras iniciar un Autocombo, presiona <ICON PL_BT_RIDE_ATTACK_S>,<lf>luego presiona <ICON PL_BT_RIDE_ATTACK_S> otra vez para<lf>ejecutar el Autocombo 3.<lf>Puedes combinar hasta tres ataques.<lf><lf>Aviso: En teclados, se comparten las<lf>teclas con los ataques de cuchillo.
-<string>
-<string>Drive Impact
-<string><ICON PL_ITEM> con arma desenvainada
-<string>Un ataque que ejecutas al usarlo desde<lf>la barra de objetos o al presionar <ICON PL_AIM> <ICON PLUS> <ICON PL_ATTACK_SP_B><lf>durante un combo. Solo puedes ejecutar<lf>este ataque cuando el indicador Drive<lf>está lleno.<lf><lf>Realizarás un Shun Goku Satsu si<lf>golpeas la herida o punto débil de un<lf>monstruo. Con el set de armadura<lf>completo de Akuma equipado, el ataque<lf>adquiere propiedades de compensación.<lf>Activar el Shun Goku Satsu o un ataque<lf>compensado consumirá el indicador Drive.
-<string>
-<string><REF ActionGuideDataNameTextCommon_2219>
-<string>Una técnica secreta que abruma<lf>al enemigo con una miríada<lf>de ataques ejecutados en un segundo.<lf>Es efectivo contra las heridas<lf>y puntos débiles de los monstruos.<lf><lf>Puede haber otra forma de realizar<lf>este movimiento...
-<string>
-<string><REF ActionGuideDataNameTextCommon_4962>
-<string>Una barra que se llena con el tiempo.<lf>Cuando está llena, puedes usar<lf>el Drive Impact.<lf><lf>Activar el Shun Goku Satsu o un ataque<lf>compensado consumirá el indicador Drive.<lf><lf>Nota: Con el set de armadura completo,<lf>el Drive Impact adquiere habilidades<lf>de compensación.
-<string>
-<string><REF Gesture_NAME_31>
-<string>Un gesto que realiza un ataque de gancho.<lf><lf>Si lo usas después del último movimiento<lf>de un Autocombo, se convierte en el<lf>más poderoso Gou Shoryuken.<lf>Regístralo en el menú radial personalizado<lf>para acceso rápido durante una misión.<lf><lf>Puede haber otra forma de realizar<lf>este movimiento...
-<string>
-<string><REF ActionGuideDataNameTextCommon_5188>
-<string><INPUTMSG MsgGUI600200_00_031> con arma desenvainada
-<string><INPUTMSG MsgGUI600200_00_045>
-<string>
-<string>Colaboración especial de FFXIV
-<string>Pictomantes
-<string>La pictomancia es una escuela de magia<lf>fundada por una artista y maga itinerante<lf>que dejó atrás su báculo tradicional<lf>para empuñar un pincel encantado, con<lf>el cual daba vida a imágenes abstractas.<lf>Los maestros de esta disciplina arcana<lf>son capaces de canalizar intensos matices<lf>de éter para invocar toda clase de bestias<lf>ficticias, armas y paisajes. La fuente del<lf>poder de un pictomante no reside en su<lf>destreza artística, sino en la riqueza de su<lf>imaginación para pintar un futuro brillante.
-<string>
-<string><REF ActionGuideDataNameTextCommon_24467>
-<string><ICON PL_ITEM> Con el arma envainada
-<string>Magia que se puede usar si la seleccionas<lf>en la barra de objetos.<lf><lf>La primera vez que la uses, pintarás<lf>el pompón de un moguri.<lf><lf>La segunda vez que la uses, pintarás<lf>las alas de un moguri.<lf><lf>La tercera vez que la uses, combinarás<lf>el pompón y las alas para darle vida a un<lf>moguri, que causará un gran daño mágico.
-<string>
-<string><REF ActionGuideDataNameTextCommon_29752>
-<string>
-<string><REF ActionGuideDataNameTextCommon_6613>
-<string>
-<string><REF ActionGuideDataNameTextCommon_3529>
-<string>
-<string>Caballeros oscuros
-<string>Unos pocos valientes empuñan sus armas<lf>para defender a los oprimidos y se<lf>atreven a impartir justicia incluso<lf>contra la élite sacrosanta, intocable<lf>por la ley. Ni los sacerdotes ni los<lf>caballeros sagrados escapan a su juicio.<lf>Marginados en su propia tierra, muchos<lf>los conocen como "caballeros oscuros".<lf>Estos centinelas no portan escudos que<lf>proclamen su lealtad. En su lugar, sus<lf>mandobles se alzan como faros que guían<lf>a los débiles en medio de la oscuridad.
-<string>
-<string><REF ActionGuideDataNameTextCommon_3530>
-<string><ICON PL_ITEM> Con el arma envainada
-<string>Acción que solo está disponible cuando<lf>está activa La noche más oscura<lf>(una habilidad extra otorgada por una<lf>armadura específica). Al usarse desde<lf>la barra de objetos, consume una parte<lf>de salud para crear una barrera que<lf>protege contra una variedad de ataques.<lf>Mientras la barrera esté activa, presiona<lf><ICON PL_BT_RIDE_ATTACK_L> para desatar Filo de sombra.<lf>También se desatará automáticamente<lf>cuando la barrera desaparezca. Si la barrera se<lf>destruye, tu barra de salud entera  se convertirá<lf>en salud recuperable y se activará Crepúsculo.
-<string>Si se realiza mediante un atajo,<lf>la acción puede lanzarse también<lf>con el arma envainada.
-<string><REF ActionGuideDataNameTextCommon_162>
-<string><ICON PL_BT_RIDE_ATTACK_L> Durante La noche más oscura
-<string>
-<string><REF ActionGuideDataNameTextCommon_31664>
-<string>
-<string><ICON ST_COLABO01_01> Redención de no muertos
-<string>Mejora otorgada al desatar Crepúsculo.<lf><lf>Mientras está activa, la parte roja<lf>de tu barra de salud no se reducirá<lf>aunque recibas un ataque, y tu defensa<lf>aumentará considerablemente.<lf><lf>Además, al atacar en forma continua<lf>a los monstruos, recuperarás salud<lf>ligeramente (la cantidad depende<lf>del tipo de arma).
-<string>
-<string><ICON ST_COLABO01_03> Resonancia local
-<string>Esta mejora aumenta la afinidad<lf>de tu cazador cuando Resonancia Omega<lf>(una habilidad extra otorgada por una<lf>armadura específica) está activa y tu<lf>cazador y otros cazadores se mueven<lf>dentro de cierta distancia entre sí.
-<string>
-<string><ICON ST_COLABO01_04> Resonancia remota
-<string>Esta mejora aumenta el ataque<lf>de tu cazador cuando Resonancia Omega<lf>(una habilidad extra otorgada por una<lf>armadura específica) está activa y tu<lf>cazador y otros cazadores están a<lf>cierta distancia.
 <string>

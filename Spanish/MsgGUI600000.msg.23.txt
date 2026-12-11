@@ -27,9 +27,9 @@
 <string>Usa <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT> durante el movimiento<lf>automático para dirigir a tu Seikret usando<lf>el movimiento manual.<lf><lf>Volverás al movimiento automático tras<lf>cierto tiempo si no pulsas nada más.<lf>Puedes también reactivarlo con <INPUTMSG MsgGUI600000_PanelTutorial_L_EXP_69_00>.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_69_00_000">
 <string><ICON PL_PT_CALL>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_CALL>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_CALL>
 <string><ICON PL_PT_CALL>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SLIDER_UP>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SLIDER_UP>
 <string><ICON PL_PT_CALL>
 <string><INPUTMSG MsgGUI600000_PanelTutorial_L_EXP_187>
 <string>Sacude el cebo con <ICON PL_DUMMY_MOVE> para hacer<lf>que el pez pique. A cada pez le llama un<lf>tipo diferente de movimiento.
@@ -86,63 +86,63 @@
 <string>Elegir objeto: Pulsa <ICON UI_ITEM_LEFT> o <ICON UI_ITEM_RIGHT><lf>Usar objeto: Pulsa <ICON PL_ITEM>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_Tips_EXP_175">
 <string>Cambia entre tus armas principal<lf>y secundaria con <ICON PL_WEAPON_CHANGE>.
-<string>Cambia entre tus armas principal<lf>y secundaria con <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WEAPON_CHANGE>.
+<string>Cambia entre tus armas principal<lf>y secundaria con <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_WEAPON_CHANGE>.
 <string>Cambia entre tus armas principal<lf>y secundaria con <ICON PL_WEAPON_CHANGE>.
-<string>Cambia entre tus armas principal<lf>y secundaria con <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WEAPON_CHANGE>.
+<string>Cambia entre tus armas principal<lf>y secundaria con <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_WEAPON_CHANGE>.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_Tips_EXP_40">
 <string>Al desmayarte, obtendrás nuevos objetos<lf>de apoyo. Usa <ICON PL_ACCESS_ITEM_BAG> para abrir tu bolsa.
-<string>Al desmayarte, obtendrás nuevos objetos<lf>de apoyo. Usa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_ACCESS_ITEM_BAG> para abrir tu bolsa.
+<string>Al desmayarte, obtendrás nuevos objetos<lf>de apoyo. Usa <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_ACCESS_ITEM_BAG> para abrir tu bolsa.
 <string>Al desmayarte, obtendrás nuevos objetos<lf>de apoyo. Usa <ICON PL_ACCESS_ITEM_BAG> para abrir tu bolsa.
-<string>Al desmayarte, obtendrás nuevos objetos<lf>de apoyo. Usa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_ACCESS_ITEM_BAG> para abrir tu bolsa.
+<string>Al desmayarte, obtendrás nuevos objetos<lf>de apoyo. Usa <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_ACCESS_ITEM_BAG> para abrir tu bolsa.
 <string><OPTION id= "DASH_OPERATION" msg= "MsgGUI600000_Tips_EXP_39_000">
 <string>Al perseguir a un monstruo, envaina el arma<lf>primero con <ICON PL_WEAPON_OFF> y luego esprinta con <ICON PL_DASH_TOGGLE>.
 <string>Al perseguir a un monstruo, envaina el arma<lf>primero con <ICON PL_WEAPON_OFF> y luego esprinta con <ICON PL_DASH>.
 <string>Al perseguir a un monstruo, primero envaina<lf>el arma con <ICON PL_WEAPON_OFF> y luego corre con <ICON PL_DASH> o <ICON PL_DASH_TOGGLE>.
 <string>Al perseguir a un monstruo, envaina el arma<lf>primero con <ICON PL_WEAPON_OFF> y luego esprinta con <ICON PL_DASH>.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_89">
-<string>Pulsa <ICON PL_WEAPON_CHANGE> para cambiar al <COLOR preset="TXT_Accent">arma secundaria</COLOR><lf>en la saca de armas del Seikret.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WEAPON_CHANGE> para cambiar al <COLOR preset="TXT_Accent">arma secundaria</COLOR><lf>en la saca de armas del Seikret.
-<string>Pulsa <ICON PL_WEAPON_CHANGE> para cambiar al <COLOR preset="TXT_Accent">arma secundaria</COLOR><lf>en la saca de armas del Seikret.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_WEAPON_CHANGE> para cambiar al <COLOR preset="TXT_Accent">arma secundaria</COLOR><lf>en la saca de armas del Seikret.
+<string>Pulsa <ICON PL_WEAPON_CHANGE> para cambiar al <COLOR preset="TXT_Accent">arma secundaria</COLOR><lf>en la saca de armas del Seikret.<lf>(Los controles se pueden modificar el menú de opciones).
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN> + <ICON PL_WEAPON_CHANGE> para cambiar al <COLOR preset="TXT_Accent">arma secundaria</COLOR><lf>en la saca de armas del Seikret.<lf>(Los controles se pueden modificar el menú de opciones).
+<string>Pulsa <ICON PL_WEAPON_CHANGE> para cambiar al <COLOR preset="TXT_Accent">arma secundaria</COLOR><lf>en la saca de armas del Seikret.<lf>(Los controles se pueden modificar el menú de opciones).
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN> + <ICON PL_WEAPON_CHANGE> para cambiar al <COLOR preset="TXT_Accent">arma secundaria</COLOR><lf>en la saca de armas del Seikret.<lf>(Los controles se pueden modificar el menú de opciones).
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_68">
 <string>Usa <ICON PL_PT_CALL> para subirte al Seikret y avanzar<lf>automáticamente hacia el objetivo.
-<string>Usa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_CALL> para subirte al Seikret y avanzar<lf>automáticamente hacia el objetivo.
+<string>Usa <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_CALL> para subirte al Seikret y avanzar<lf>automáticamente hacia el objetivo.
 <string>Usa <ICON PL_PT_CALL> para subirte al Seikret y avanzar<lf>automáticamente hacia el objetivo.
-<string>Usa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_CALL> para subirte al Seikret y avanzar<lf>automáticamente hacia el objetivo.
+<string>Usa <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_CALL> para subirte al Seikret y avanzar<lf>automáticamente hacia el objetivo.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_64">
 <string>Al inicio de cada misión, recibirás <COLOR preset="TXT_Accent">objetos<lf>de apoyo</COLOR>. Recógelos en cualquier<lf>momento con <ICON PL_ACCESS_ITEM_BAG>. También se otorgarán<lf>suministros adicionales en función del<lf>progreso de la cacería.
-<string>Al inicio de cada misión, recibirás <COLOR preset="TXT_Accent">objetos<lf>de apoyo</COLOR>. Recógelos en cualquier<lf>momento con <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_ACCESS_ITEM_BAG>. También se otorgarán<lf>suministros adicionales en función del<lf>progreso de la cacería.
+<string>Al inicio de cada misión, recibirás <COLOR preset="TXT_Accent">objetos<lf>de apoyo</COLOR>. Recógelos en cualquier<lf>momento con <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_ACCESS_ITEM_BAG>. También se otorgarán<lf>suministros adicionales en función del<lf>progreso de la cacería.
 <string>Al inicio de cada misión, recibirás <COLOR preset="TXT_Accent">objetos<lf>de apoyo</COLOR>. Recógelos en cualquier<lf>momento con <ICON PL_ACCESS_ITEM_BAG>. También se otorgarán<lf>suministros adicionales en función del<lf>progreso de la cacería.
-<string>Al inicio de cada misión, recibirás <COLOR preset="TXT_Accent">objetos<lf>de apoyo</COLOR>. Recógelos en cualquier<lf>momento con <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_ACCESS_ITEM_BAG>. También se otorgarán<lf>suministros adicionales en función del<lf>progreso de la cacería.
+<string>Al inicio de cada misión, recibirás <COLOR preset="TXT_Accent">objetos<lf>de apoyo</COLOR>. Recógelos en cualquier<lf>momento con <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_ACCESS_ITEM_BAG>. También se otorgarán<lf>suministros adicionales en función del<lf>progreso de la cacería.
 <string><INPUTMSG MsgGUI600000_PanelTutorial_L_EXP_323>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_323_000">
-<string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP13 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP13 UI_BULLET_ITEM_UP> o <ICON WP13 UI_BULLET_ITEM_DOWN>.
+<string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP13 PL_ITEM_SLIDER_OPEN>+<ICON WP13 UI_BULLET_ITEM_UP> o <ICON WP13 UI_BULLET_ITEM_DOWN>.
 <string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP13 UI_BULLET_ITEM_UP> o <ICON WP13 UI_BULLET_ITEM_DOWN>.
-<string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP13 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP13 UI_BULLET_ITEM_UP> o <ICON WP13 UI_BULLET_ITEM_DOWN>.
+<string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP13 PL_ITEM_SLIDER_OPEN>+<ICON WP13 UI_BULLET_ITEM_UP> o <ICON WP13 UI_BULLET_ITEM_DOWN>.
 <string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP13 UI_BULLET_ITEM_UP> o <ICON WP13 UI_BULLET_ITEM_DOWN>.
 <string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP13 UI_BULLET_ITEM_UP> o <ICON WP13 UI_BULLET_ITEM_DOWN>.
 <string><INPUTMSG MsgGUI600000_PanelTutorial_L_EXP_325>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_325_000">
-<string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP12 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP12 UI_BULLET_ITEM_UP> o <ICON WP12 UI_BULLET_ITEM_DOWN>.
+<string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP12 PL_ITEM_SLIDER_OPEN>+<ICON WP12 UI_BULLET_ITEM_UP> o <ICON WP12 UI_BULLET_ITEM_DOWN>.
 <string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP12 UI_BULLET_ITEM_UP> o <ICON WP12 UI_BULLET_ITEM_DOWN>.
-<string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP12 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP12 UI_BULLET_ITEM_UP> o <ICON WP12 UI_BULLET_ITEM_DOWN>.
+<string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP12 PL_ITEM_SLIDER_OPEN>+<ICON WP12 UI_BULLET_ITEM_UP> o <ICON WP12 UI_BULLET_ITEM_DOWN>.
 <string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP12 UI_BULLET_ITEM_UP> o <ICON WP12 UI_BULLET_ITEM_DOWN>.
 <string>El rango óptimo dependerá de la munición.<lf>Cambia la munición equipada<lf>con <ICON WP12 UI_BULLET_ITEM_UP> o <ICON WP12 UI_BULLET_ITEM_DOWN>.
 <string><INPUTMSG MsgGUI600000_PanelTutorial_L_EXP_328>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600000_PanelTutorial_L_EXP_328_000">
-<string>Selecciona un vial con <ICON WP11 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP11 UI_BULLET_ITEM_UP> o <ICON WP11 UI_BULLET_ITEM_DOWN>.<lf>(Los viales compatibles variarán según<lf>el arma).
+<string>Selecciona un vial con <ICON WP11 PL_ITEM_SLIDER_OPEN>+<ICON WP11 UI_BULLET_ITEM_UP> o <ICON WP11 UI_BULLET_ITEM_DOWN>.<lf>(Los viales compatibles variarán según<lf>el arma).
 <string>Selecciona un vial con <ICON WP11 UI_BULLET_ITEM_UP> o <ICON WP11 UI_BULLET_ITEM_DOWN>.<lf>(Los viales compatibles variarán según<lf>el arma).
-<string>Selecciona un vial con <ICON WP11 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP11 UI_BULLET_ITEM_UP> o <ICON WP11 UI_BULLET_ITEM_DOWN>.<lf>(Los viales compatibles variarán según<lf>el arma).
+<string>Selecciona un vial con <ICON WP11 PL_ITEM_SLIDER_OPEN>+<ICON WP11 UI_BULLET_ITEM_UP> o <ICON WP11 UI_BULLET_ITEM_DOWN>.<lf>(Los viales compatibles variarán según<lf>el arma).
 <string>Selecciona un vial con <ICON WP11 UI_BULLET_ITEM_UP> o <ICON WP11 UI_BULLET_ITEM_DOWN>.<lf>(Los viales compatibles variarán según<lf>el arma).
 <string>Selecciona un vial con <ICON WP11 UI_BULLET_ITEM_UP> o <ICON WP11 UI_BULLET_ITEM_DOWN>.<lf>(Los viales compatibles variarán según<lf>el arma).
-<string>Los objetivos de la eslinga aparecen en<lf>la parte izquierda de la pantalla. Elige<lf>uno con <ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_UP><ICON UI_ANNOUNCE_DOWN> y recoléctalo con <ICON PL_CATCH_SLINGER_SHOOT>.
+<string>Los objetivos de la eslinga aparecen en<lf>la parte izquierda de la pantalla. Elige<lf>uno con <ICON PL_AIM> + <ICON UI_ANNOUNCE_UP><ICON UI_ANNOUNCE_DOWN> y recoléctalo con <ICON PL_CATCH_SLINGER_SHOOT>.
 <string>Los objetivos de la eslinga aparecen en<lf>la parte izquierda de la pantalla. Elige<lf>uno con <ICON PL_AIM_SHOOTING><ICON PLUS><ICON UI_ANNOUNCE_DOWN> y recoléctalo con <ICON PL_CATCH_SLINGER_SHOOT>.
 <string>Recolecta objetos con el <COLOR preset="TXT_Accent">gancho de eslinga</COLOR>.<lf><ICON PL_AIM><ICON PLUS><ICON PL_DUMMY_CAMERA>: Apuntar<lf><ICON PL_CATCH_SLINGER_SHOOT>: Recolectar
 <string>Recolecta objetos con el <COLOR preset="TXT_Accent">gancho de eslinga</COLOR>.<lf><ICON PL_AIM_SHOOTING><ICON PLUS><ICON PL_DUMMY_CAMERA>: Apuntar<lf><ICON PL_CATCH_SLINGER_SHOOT>: Recolectar
-<string>Si te está costando encontrar un objeto en<lf>particular, usa <ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_UP><ICON UI_ANNOUNCE_DOWN> para elegirlo<lf>como objetivo de las notificaciones<lf>de lafarillos, y luego recógelo con la<lf>eslinga pulsando <ICON PL_CATCH_SLINGER_SHOOT>.
-<string>Si te está costando encontrar un objeto en<lf>particular, usa <ICON PL_AIM_SHOOTING><ICON PLUS><ICON UI_ANNOUNCE_DOWN> para elegirlo<lf>como objetivo de las notificaciones<lf>de lafarillos, y luego recógelo con la<lf>eslinga pulsando <ICON PL_CATCH_SLINGER_SHOOT>.
-<string>Si quieres saber más sobre un objeto o<lf>característica del entorno que aparezca<lf>en las notificaciones de lafarillos,<lf>usa <ICON PL_AIM><ICON PLUS><ICON UI_ANNOUNCE_CAMERA_L><ICON UI_ANNOUNCE_CAMERA_R> para fijarlo.
-<string>Si quieres saber más sobre un objeto o<lf>característica del entorno que aparezca<lf>en las notificaciones de lafarillos,<lf>usa <ICON PL_AIM_SHOOTING><ICON PLUS><ICON UI_ANNOUNCE_CAMERA_L><ICON UI_ANNOUNCE_CAMERA_R> para fijarlo.
+<string>Si te está costando encontrar un objeto en<lf>particular, usa <ICON PL_AIM> + <ICON UI_ANNOUNCE_UP><ICON UI_ANNOUNCE_DOWN> para elegirlo<lf>como objetivo de las notificaciones<lf>de lafarillos, y luego recógelo con la<lf>eslinga pulsando <ICON PL_CATCH_SLINGER_SHOOT>.
+<string>Si te está costando encontrar un objeto en<lf>particular, usa <ICON PL_AIM_SHOOTING>+<ICON UI_ANNOUNCE_DOWN> para elegirlo<lf>como objetivo de las notificaciones<lf>de lafarillos, y luego recógelo con la<lf>eslinga pulsando <ICON PL_CATCH_SLINGER_SHOOT>.
+<string>Si quieres saber más sobre un objeto o<lf>característica del entorno que aparezca<lf>en las notificaciones de lafarillos,<lf>usa <ICON PL_AIM>+<ICON UI_ANNOUNCE_CAMERA_L><ICON UI_ANNOUNCE_CAMERA_R> para fijarlo.
+<string>Si quieres saber más sobre un objeto o<lf>característica del entorno que aparezca<lf>en las notificaciones de lafarillos,<lf>usa <ICON PL_AIM_SHOOTING>+<ICON UI_ANNOUNCE_CAMERA_L><ICON UI_ANNOUNCE_CAMERA_R> para fijarlo.
 <string>Pulsa <ICON UI_LIST_TRIGGER_L_LEFT> para abrir el menú del mapa,<lf>lo que te permitirá acceder a<lf>un gran número de opciones.
 <string>Pulsa <ICON UI_LIST_TRIGGER_L_LEFT><ICON UI_LIST_TRIGGER_L_RIGHT> para abrir el menú del mapa,<lf>lo que te permitirá acceder a<lf>un gran número de opciones.
 <string>Recoger sedal rápido (rotar rápido)

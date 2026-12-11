@@ -41,6 +41,9 @@
 <string>最小尺寸
 <string>相关道具及技能
 <string>相关称号
+<string><PLATMSG RefQuest_0000_00>
+<string>一定时间内无法行动。反复进行移动<lf>操作、连续按键或受攻击就会解除。
+<string>一定时间内无法行动。反复进行移动<lf>操作、连续按键或受攻击就会解除。
 <string>狩猎
 <string>讨伐
 <string>捕获
@@ -78,6 +81,7 @@
 <string><COLOR preset="TXT_Danger">当前任务设置下无法使用。</COLOR>
 <string><COLOR preset="TXT_Danger">此任务尚未开放，无法承接。</COLOR>
 <string><COLOR preset="TXT_Danger">当前无法使用在线专用的活动任务。</COLOR>
+<string><COLOR preset="TXT_Danger">当前无法使用在线专用的挑战任务。</COLOR>
 <string>返回标题画面
 <string>重新挑战
 <string>讨伐{0}
@@ -145,6 +149,7 @@
 <string>活动任务 <COLOR preset="TXT_Danger">（离线）</COLOR>
 <string>斗技大会任务
 <string>挑战任务
+<string>挑战任务<COLOR preset="TXT_Danger">（离线）</COLOR>
 <string>设置
 <string>首页
 <string>显示全部
@@ -240,7 +245,7 @@
 <string>设置四位数字密码。<COLOR preset="TXT_Accent">（收到任务邀请通知的连结成员无需输入密码）</COLOR>
 <string>平台许可
 <string>设置哪些平台的玩家可以参加任务。<COLOR preset="TXT_Accent">（收到任务邀请通知的连结成员会自动获得许可。）</COLOR>
-<string>搜索募集设置为“所有平台”的任务。
+<string>搜索招募设置为“所有平台”的任务。
 <string>即使是同一平台的玩家，如果对方在标题菜单中将跨平台游玩设置为“停用”，也无法被搜索到。
 <string>由于标题菜单中的跨平台游玩已设为“停用”，将仅搜索使用同样设置玩家的任务。
 <string>所有平台
@@ -264,8 +269,8 @@
 <string>重新搜索
 <string>任务类别
 <string>不限
-<string>任务难度
-<string>按指定的任务难度搜索。
+<string>难度
+<string>按指定的难度搜索。
 <string>任务类别
 <string>按指定的任务类别搜索。
 <string>下位
@@ -310,6 +315,7 @@
 <string>救难信号任务（{0}件）
 <string>斗技大会任务
 <string>挑战任务
+<string>挑战任务<COLOR preset="TXT_Danger">（离线）</COLOR>
 <string>自由挑战任务
 <string>钓鱼大会任务
 <string>钓鱼大会任务（限时发布）

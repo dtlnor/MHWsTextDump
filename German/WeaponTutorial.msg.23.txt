@@ -23,7 +23,7 @@
 <string>
 <string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON">, dann <ICON RELEASE> nach dem Aufladen.
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string>Ein Aufwärtshieb, der Monsterangriffe<lf>abwehren kann.<lf><lf>Wenn du einen Aufwärtshieb auflädst<lf>und ihn entfesselst, wenn ein Monster<lf>angreift, und du es zurückstößt, kannst<lf>du mit <ICON WP00 PL_ATTACK_00> einen Kreuzhieb ausführen.
+<string>Ein Aufwärtshieb, der Monsterangriffe<lf>abwehren kann.<lf><lf>Wenn du einen Aufwärtshieb auflädst<lf>und ihn entfesselst, wenn ein Monster<lf>angreift, und du es zurückstößt, kannst<lf>du mit <ICON WP00 PL_ATTACK_00> einen Kreuzhieb ausführen.<lf><lf>Kann auch mit eingesteckter Waffe<lf>ausgeführt werden. Das ermöglicht dir,<lf>deine Waffe zu ziehen und direkt in<lf>einen Ansturm überzugehen.
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
@@ -33,7 +33,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
 <string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>Ein ausladender Angriff, der effektiv<lf>gegen Wunden ist. Triffst du eine<lf>Wunde oder einen Schwachpunkt eines<lf>Monsters, richtest du mehrfach großen<lf>Schaden an.<lf><lf>Drücke während des Angriffs <ICON WP00 PL_ATTACK_SP_B>, um<lf>den Angriff vorzeitig zu beenden.
+<string>Ein ausladender Angriff, der effektiv<lf>gegen Wunden ist. Triffst du eine<lf>Wunde oder einen Schwachpunkt eines<lf>Monsters, richtest du mehrfach großen<lf>Schaden an. In der Luft ausgeführt, greifst<lf>du im Fall nach unten an.<lf><lf>Drücke während des Angriffs <ICON WP00 PL_ATTACK_SP_B>, um<lf>den Angriff vorzeitig zu beenden.<lf><lf>Nutze bei nicht-gezogener Waffe<lf><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B><ICON PLUS><ICON WP00 PL_ATTACK_SP><ICON PLUS><ICON WP00 PL_ATTACK_00><ICON PLUS><ICON WP00 PL_ATTACK_01>, um<lf>Fokus: Durchbohren auszuführen.
 <string>
 <string>Wahrer-Aufgeladener-Hieb-Combo
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -75,7 +75,7 @@
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>Mit diesem Standardangriff kannst du<lf>eine einfache Combo ausführen:<lf><lf>Drücke <ICON WP03 PL_ATTACK_00>, um einen Überkopfhieb<lf>auszuführen. Drücke die Taste erneut<lf>für einen weiteren Überkopfhieb –<lf>und schließlich ein drittes Mal <ICON WP03 PL_ATTACK_00><lf>für einen Halbmondhieb.<lf><lf>Alle Angriffe sind verstärkt, wenn der<lf>Elanbalken rot ist.
+<string>Mit diesem Standardangriff kannst du<lf>eine einfache Combo ausführen:<lf><lf>Drücke <ICON WP03 PL_ATTACK_00>, um einen Überkopfhieb I<lf>auszuführen. Drücke die Taste erneut<lf>für einen Überkopfhieb II – und<lf>schließlich ein drittes Mal <ICON WP03 PL_ATTACK_00> für<lf>einen Halbmondhieb.<lf><lf>Alle Angriffe sind verstärkt, wenn der<lf>Elanbalken rot ist.
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string>Drücke <ICON WP03 PL_ATTACK_01> nach einem Stoß, um den<lf>Aufwärtshieb auszuführen.
@@ -103,8 +103,8 @@
 <string>
 <string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE> nach dem Angriff
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>Eine spezielle Aktion, mit der die<lf>Waffe weggesteckt wird.<lf><lf>Nach Spezialscheide kannst du <ICON WP03 PL_ATTACK_00> für<lf>den Iai-Hieb oder <ICON WP03 PL_ATTACK_SP> für den Iai-<lf>Elanhieb drücken.<lf><lf>Durch den Iai-Hieb füllt sich dein<lf>Elanbalken vorübergehend automa-<lf>tisch.<lf>Führst du den Iai-Elanhieb im Einklang<lf>mit einem Monsterangriff aus, steigt<lf>dein Elanbalken um eine Stufe.
-<string>
+<string><INPUTMSG MsgGUI600200_MR_010>
+<string>Ein Treffer mit einem Iai-Hieb lädt<lf>deinen Elanbalken automatisch für<lf>kurze Zeit auf. Ist ein Iai-Elanhieb<lf>genau auf den Angriff eines Monsters<lf>abgestimmt, steigt dein Elanbalken<lf>um eine Stufe. Führst du ihn aus,<lf>wenn deine Scheide aufblitzt, wird<lf>der Angriff noch stärker.
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
 <string>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>Eine einfache Combo zur schnellen<lf>Aufladung des Elanbalkens.
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>Combo: Elanbalken aufladen
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string>Eine einfache Combo, die die Stufe<lf>des Elanbalkens steigert.
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> beim Zurückweichen
-<string>Wenn du nach dem Zurückweichen<lf>einen Aufgeladenen Hieb landest,<lf>kannst du in die Höhe springen.<lf><lf>In der Luft kannst du verschiedene<lf>Luftangriffe ausführen, beispiels-<lf>weise den Gesprungenen Hieb oder<lf>den Fallenden Schlag.
+<string>Wenn du nach dem Zurückweichen<lf>einen Aufgeladenen Hieb landest,<lf>kannst du in die Höhe springen.<lf>In der Luft kannst du verschiedene<lf>Luftangriffe ausführen, beispiels-<lf>weise den Lufthieb oder den<lf>Fallenden Schlag.<lf><lf>Drücke nach einem <REF ActionGuideDataNameText_Wp01_MR_24479> <ICON WP01 PL_ATTACK_00><lf>für einen Gesprungenen Hieb<lf>oder <ICON WP01 PL_ATTACK_01> für einen Fallenden Schlag.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string><ICON WP01 PL_ATTACK_00> beim Springen
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string><ICON WP01 PL_ATTACK_01> beim Springen
@@ -219,10 +219,10 @@
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
 <string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string>Du kannst im gezogenen Zustand<lf>einige Objekte einsetzen.
+<string>Du kannst im gezogenen Zustand<lf>einige Objekte einsetzen.<lf><lf>Drücke <ICON WP01 PL_ATTACK_00>, während du ein Objekt<lf>benutzt, um einen Beschichteten<lf>Schlag auszuführen. Dadurch kannst<lf>du angreifen, während du das Objekt<lf>benutzt.<lf><lf>Einige Objekte beschichten deine<lf>Klinge, die je nach verwendetem<lf>Objekt verschiedene Effekte haben.
 <string>
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>Ein Stoßangriff, der effektiv gegen<lf>Wunden ist. Nach einem Treffer an<lf>Wunden oder Schwachpunkten von<lf>Monstern, drücke <ICON WP01 PL_ATTACK_00>, um einen<lf>Fallhieb nachzusetzen, oder <ICON WP01 PL_ATTACK_01> für<lf>einen Aufwärtsschlag.
+<string>Ein Stoßangriff, der effektiv gegen<lf>Wunden ist. Kann auch in der Luft<lf>ausgeführt werden.<lf><lf>Nach einem Treffer an Wunden oder<lf>Schwachpunkten von Monstern,<lf>drücke <ICON WP01 PL_ATTACK_00>, um einen Fallhieb nachzu-<lf>setzen, oder <ICON WP01 PL_ATTACK_01> für einen Aufwärts-<lf>schlag.
 <string>
 <string>Einfache Combo
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -273,13 +273,13 @@
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>Aufgeladener-Hieb-Combo
-<string>Ein Aufgeladener Hieb kann in die<lf>folgenden Angriffe übergehen:<lf><lf>– Gesprungener Hieb: Erleichtert das<lf>   Aufsteigen auf Monster.<lf>– Fallender Schlag: Verursacht<lf>   Betäubungsschaden.<lf>– Fallender Stoß: Richtet großen<lf>   Schaden an.
+<string>Ein Aufgeladener Hieb kann in die<lf>folgenden Angriffe übergehen:<lf><lf>– Lufthieb: Erleichtert das Aufsteigen<lf>   auf Monster.<lf>– Fallender Schlag: Verursacht<lf>   Betäubungsschaden.<lf>– Fallender Stoß: Richtet großen<lf>   Schaden an.
 <string>
 <string>
 <string>Nach erfolgreichem Treffer
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
@@ -402,11 +402,11 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>Ein unbarmherzig zertrümmernder<lf>Angriff, der bei Treffern wiederholt<lf>eingesetzt werden kann.<lf><lf>Der mächtige Urknall-Todesstoß kann<lf>entfesselt werden, nachdem der<lf>vierte Urknall (Urknall IV) getroffen<lf>hat.<lf><lf>Wenn du auch nur einmal verfehlst,<lf>wird die Combo unterbrochen.
+<string>Ein unbarmherzig zertrümmernder<lf>Angriff, der wiederholt eingesetzt<lf>werden kann.<lf><lf>Der mächtige Urknall-Todesstoß kann<lf>entfesselt werden, nachdem vier Schläge<lf>getroffen haben.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Halte <ICON WP04 PL_ATTACK_SP> gedrückt, um Ausdauer zu<lf>verbrauchen und Kraft zu speichern.<lf>Es gibt drei Ladestufen, jede mit einer<lf>eigenen Angriffsvariante.<lf><lf>Drücke <ICON WP04 PL_ATTACK_01> beim Aufladen, um einen<lf>Aufgeladenen Schritt auszuführen,<lf>wodurch du Angriffen ausweichen<lf>kannst, ohne die Aufladung zu<lf>verlieren.
+<string>Halte <ICON WP04 merge="PL_ATTACK_SP,HOLD_ON"> gedrückt, um Ausdauer zu<lf>verbrauchen und Kraft zu speichern.<lf>Es gibt drei Ladestufen, jede mit einer<lf>eigenen Angriffsvariante.<lf><lf>Drücke <ICON WP04 PL_ATTACK_01> beim Aufladen, um einen<lf>Aufgeladenen Schritt auszuführen,<lf>wodurch du Angriffen ausweichen<lf>kannst, ohne die Aufladung zu<lf>verlieren.
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
@@ -417,7 +417,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01> auf Ladestufe 3
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>Wenn dein Hammer voll aufgeladen ist<lf>(Stufe 3), kannst du einen Mächtigen<lf>Vorstoß ausführen. Lässt du frühzeitig<lf>los, führst du einen Mächtigen Aufge-<lf>ladenen Aufwärtshaken aus, aber bei<lf>voller Aufladung eines Mächtigen<lf>Vorstoßes kannst du den Mächtigen<lf>Vorstoßaufprall entfesseln.
+<string>Wenn dein Hammer voll aufgeladen ist<lf>(Stufe 3), kannst du einen Mächtigen<lf>Vorstoß ausführen. Lässt du frühzeitig<lf>los, führst du einen Mächtigen Aufge-<lf>ladenen Aufwärtshaken aus, aber bei<lf>voller Aufladung kannst du den<lf>Mächtigen Vorstoßaufprall entfesseln.<lf><lf>Du kannst auch einen Mächtigen Vorstoß<lf>auf einen Aufgeladenen Urknall oder<lf>einen Urknall-Todesstoß folgen lassen.
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
@@ -463,7 +463,7 @@
 <string>Drehender-Knüppel-Combo
 <string><REF ActionGuideDataNameText_Wp04_86757720>
 <string><ICON WP04 PL_ATTACK_00>
-<string>Eine Combo, die Drehender Knüppel<lf>einsetzt.
+<string>Eine Combo, die mit Drehender Knüppel<lf>verkettet ist.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01>
@@ -504,8 +504,8 @@
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string>Ein Angriff, der Melodie-Effekte akti-<lf>viert.<lf><lf>Hast du mehrere Melodien vorbereitet,<lf>werden diese von oben der Reihe nach<lf>gespielt; mit <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00>/<ICON WP05 PL_ATTACK_01> kannst du<lf>eine bestimmte Melodie auswählen.
 <string>Drücke beim Darbieten mehrerer<lf>Melodien <ICON WP05 PL_ATTACK_SP> für einen mächtigen<lf>Darbietungstakt.<lf>Nach dem Darbieten kannst du mit<lf><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> eine Zugabe spielen, die<lf>die Melodie-Effekte verstärkt und<lf>verlängert.<lf><lf>Stimme den Darbietungstakt und die<lf>Zugabe mit den Melodie-Effekten ab,<lf>um den Schaden zu erhöhen.
+<string>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
 <string>
@@ -513,9 +513,9 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string>Ein Spezialangriff, der eine Echoblase<lf>generiert. Der Typ der Echoblase hängt<lf>von deinem ausgerüsteten Jagdhorn ab.<lf><lf>Beim Erzeugen einer Echoblase kannst<lf>du mit <ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01> oder <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> bis zu drei<lf>Noten generieren.
+<string>Ein Spezialangriff, der eine Echoblase<lf>generiert. Der Typ der Echoblase hängt<lf>von deinem ausgerüsteten Jagdhorn ab.<lf><lf>Beim Erzeugen einer Echoblase kannst<lf>du mit <ICON WP05 PL_ATTACK_00>, <ICON WP05 PL_ATTACK_01> oder <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> bis zu drei<lf>Noten generieren.<lf><lf>Selbst, wenn du deine Waffe nicht gezogen<lf>hast, kannst du <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE> drücken, um eine<lf>Echoblase zu generieren.
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> mit vorbereiteter Melodie
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>Im Gegensatz zu normalen Darbie-<lf>tungen spielen Sonderdarbietungen<lf>den speziellen Melodie-Effekt deines<lf>ausgerüsteten Jagdhorns.<lf><lf>Diese Melodie kann, wenn vorbereitet,<lf>nicht mit neuen Melodien überschrie-<lf>ben werden.
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string>Nachdem du eine Echoblase erschaffen<lf>hast, erhältst du in deren Wirkbereich<lf>einen besonderen Melodie-Effekt.<lf><lf>Gespielte Noten beim Darbieten werden<lf>wiedergegeben und verursachen Schaden<lf>an Monstern in der Nähe.
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>Ein spezielles Darbieten, das Angriffe<lf>von Monstern abwehren kann. Eignet<lf>sich durch den hohen Schaden auch als<lf>normaler Angriff.
+<string>Ein spezielles Darbieten, das Angriffe<lf>von Monstern abwehren kann. Eignet<lf>sich durch den hohen Schaden auch als<lf>normaler Angriff.<lf><lf>Du kannst außerdem auch mehrere<lf>Melodien vorrätig halten.
 <string>
 <string>Ein einzigartiger, mächtiger<lf>Darbietung-Angriff, der mehrfach<lf>trifft.<lf><lf>Ein Treffer löst außerdem eine<lf>Schallwelle mit durchschlagenden<lf>Eigenschaften aus, die zusätzlich<lf>großen Schaden verursacht.
 <string>
@@ -733,8 +733,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string>Ein Blocken, das automatisch einen<lf>Gegenangriff auslöst.<lf><lf>Durch Halten von <ICON WP06 PL_ATTACK_SP>/<ICON WP06 PL_ATTACK_01> kann die<lf>Aktion aufgeladen werden, um beim<lf>Loslassen im richtigen Moment eines<lf>Monsterangriffs einen mächtigen<lf>Doppel-Konterstoß zu entfesseln.
-<string>Während du einen Aufladungskonter<lf>auflädst, kannst du mit <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE> in<lf>ein Kraft-Blocken übergehen.<lf>Kraft-Blocken verbraucht zwar Aus-<lf>dauer, reduziert den Haltungsverlust<lf>beim Blocken jedoch deutlich.<lf><lf>Der Gegenangriff nach einem Kraft-<lf>Blocken wird stärker, je mehr und je<lf>stärkere Angriffe du zuvor blockst.
+<string>Ein Blocken, das automatisch einen<lf>Gegenangriff auslöst.<lf><lf>Durch Halten von <ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> oder <ICON WP06 merge="PL_ATTACK_01,HOLD_ON"><lf>kann die Aktion aufgeladen werden,<lf>um beim Loslassen im richtigen Moment<lf>eines Monsterangriffs einen mächtigen<lf>Doppel-Konterstoß zu entfesseln.
+<string>Während du einen Aufladungskonter<lf>vorbereitest, kannst du mit <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE><lf>in ein Kraft-Blocken übergehen.<lf>Kraft-Blocken verbraucht zwar Aus-<lf>dauer, reduziert den Haltungsverlust<lf>beim Blocken jedoch deutlich.<lf><lf>Der Gegenangriff nach einem Kraft-<lf>Blocken wird stärker, je mehr und je<lf>stärkere aufeinanderfolgende Angriffe<lf>du zuvor blockst.
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
 <string>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><ICON WP07 PL_ATTACK_00> nach Weiter Wischer
-<string>Ein Angriff, der die Wyrmstake-Kanone<lf>abfeuert. Verursacht wiederholten<lf>Schaden an der getroffenen Stelle,<lf>explodiert dann und verursacht Feuer-<lf>schaden, der sich durch die Haut von<lf>Monstern brennt.
-<string>
+<string>Drücke <ICON WP07 PL_ATTACK_00>, um einen Wyrmstake-Schuss<lf>aus deiner Wyrmstake-Kanone abzufeuern.<lf>Verursacht wiederholten Schaden an der<lf>getroffenen Stelle, explodiert dann und<lf>verursacht Feuerschaden, der sich durch<lf>die Haut von Monstern brennt.<lf><lf>Drücke wiederholt <ICON WP07 merge="PL_ATTACK_01,REPEAT_ON">, um eine<lf>Wyrmstake-Schnellsalve folgen zu lassen,<lf>die Patronen abfeuert. Gehen dir die<lf>Patronen aus, feuert die Wyrmstake-<lf>Kanone eine letzte Explosion ab.
+<string>Drücke nach Feuern deiner Wyrmstake-<lf>Kanone oder einer Wyrmstake-Schnell-<lf>salve <ICON WP07 PL_ATTACK_00>, um mit einem Ladehieb nach-<lf>zusetzen, der sowohl Patronen als auch<lf>die Wyrmstake-Kanone nachlädt.
 <string><REF ActionGuideDataNameText_Wp07_646080000>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01> nach Weiter Wischer
-<string>Ein Angriff, der alle verbleibenden<lf>Patronen und die Wyrmstake-Kanone<lf>feuert.<lf><lf>Drücke <ICON WP07 PL_ATTACK_00> oder <ICON WP07 PL_ATTACK_01> nach Volle<lf>Wyrmstake-Explosion, um danach<lf>Volle Wyrmstake-Mehrfachexplosion<lf>auszuführen.
+<string>Ein Angriff, der alle verbleibenden<lf>Patronen und einen Wyrmstake-<lf>Schuss feuert.<lf><lf>Drücke <ICON WP07 PL_ATTACK_00> oder <ICON WP07 PL_ATTACK_01> nach Volle<lf>Wyrmstake-Explosion, um danach<lf>Volle Wyrmstake-Mehrfachexplosion<lf>auszuführen.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,7 +837,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string>Ein Angriff, der die Patronen vor der<lf>vollen Entladung auflädt. Verursacht<lf>Feuerschaden, der sich durch die Haut<lf>von Monstern brennt.
+<string>Ein Angriff, der die Patronen vor der<lf>vollen Entladung auflädt und eine<lf>Explosion auslöst, die mit den Element-<lf>attributen deiner Waffe erfüllt ist.<lf>Der verursachte Schaden durchdringt<lf>die Haut von Monstern.<lf><lf>Die Ladezeit wird nach einem Perfektem<lf>Blocken, nach der Zerstörung einer<lf>Wunde mit Fokus: Drachenbohrer oder<lf>Ladehieb enorm gekürzt.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -849,7 +849,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>Lädt Patronen sowie die Wyrmstake-<lf>Kanone nach. Blockt automatisch<lf>Angriffe, sobald das Nachladen<lf>beginnt.
+<string>Lädt Patronen sowie den Wyrmstake-<lf>Schuss nach. Blockt automatisch<lf>Angriffe, sobald das Nachladen<lf>beginnt.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01> bei Combos
@@ -861,7 +861,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
 <string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>Ein Stoß, der sich in das Monster bohrt<lf>und effektiv gegen Wunden ist.<lf><lf>Triffst du eine Wunde oder einen<lf>Schwachpunkt, verlängert sich die Dauer<lf>des Bohrangriffs und er endet mit dem<lf>Abfeuern der Wyrmstake-Kanone.<lf><lf>Mit <ICON WP07 PL_ATTACK_SP_B> kannst du die Wyrmstake-<lf>Kanone bereits während des Bohr-<lf>angriffs einsetzen.
+<string>Ein Stoß, der sich in das Monster bohrt<lf>und effektiv gegen Wunden ist.<lf><lf>Triffst du eine Wunde oder einen<lf>Schwachpunkt, verlängert sich die Dauer<lf>des Bohrangriffs und er endet mit dem<lf>Abfeuern eines Wyrmstake-Schusses.<lf><lf>Mit <ICON WP07 PL_ATTACK_SP_B> kannst du den Wyrmstake-<lf>Schuss bereits während des Bohr-<lf>angriffs abfeuern.
 <string>
 <string><REF RefEquipment_SORT_0004>
 <string>Es gibt drei Arten von Patronen:<lf><lf>– Normal: Besitzen größte Kapazität<lf>– Weit: Spezialisiert auf Beschuss und<lf>   Wyvernfeuer<lf>– Lang: Ermöglichen verheerende<lf>   Angriffe mit der Wyrmstake-Kanone
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE> Morph-Axt
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string>Standard-Combo im Axtmodus:<lf><ICON WP08 PL_ATTACK_00> Axt: Überkopfhieb →<lf><ICON WP08 PL_ATTACK_00> Axt: Seitwärtshieb →<lf><ICON WP08 PL_ATTACK_00> Axt: Spiralsalvenhieb<lf><lf>Der Axt: Spiralsalvenhieb stellt eine<lf>große Menge deines Wechselbalkens<lf>wieder her.<lf><lf>Drücke <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>, um Axt: Vorwärtshieb<lf>auszuführen, einen vorwärtsschrei-<lf>tenden Angriff auf mittlere Entfernung.
+<string>Standard-Combo im Axtmodus:<lf><ICON WP08 PL_ATTACK_00> Axt: Überkopfhieb →<lf><ICON WP08 PL_ATTACK_00> Axt: Doppel-Seitwärtshieb →<lf><ICON WP08 PL_ATTACK_00> Axt: Spiralsalvenhieb<lf><lf>Der Axt: Spiralsalvenhieb stellt eine<lf>große Menge deines Wechselbalkens<lf>wieder her.<lf><lf>Drücke <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>, um Axt: Vorwärtshieb<lf>auszuführen, einen vorwärtsschrei-<lf>tenden Angriff auf mittlere Entfernung.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string>Mit <ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> kannst du wiederholt Axt:<lf>Wilder Schwinger ausführen.<lf><lf>Drücke nach mindestens zwei Axt:<lf>Wilder Schwinger <ICON WP08 PL_ATTACK_00> für einen<lf>Axt: Schwerer Niederschlag, der dich<lf>in den Kraftaxt-Modus wechseln lässt.<lf><lf>Benutze <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>, um den weitreichen-<lf>den Axt: Vorwärts-Überkopfhieb<lf>auszuführen, der die Distanz zum Ziel<lf>überbrückt.
+<string>Mit <ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> kannst du wiederholt Axt:<lf>Wilder Schwinger ausführen.<lf><lf>Drücke nach mindestens zwei Axt:<lf>Wilder Schwinger <ICON WP08 PL_ATTACK_00> für einen<lf>Axt: Schwerer Niederschlag, der dich<lf>in den Kraftaxt-Modus wechseln lässt.<lf><lf>Nach dem dritten Treffer wird Axt:<lf>Wilder Schwinger stärker, wodurch<lf>auch die Kraft vom nachfolgenden <lf>Axt: Schwerer Niederschlag und Axt:<lf>Morph-Wischer erhöht wird.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
 <string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>Ein Aufwärtshieb, der Angriffe von<lf>Monstern abwehren kann.<lf><lf>Stößt du das Monster zurück, kannst<lf>du mit <ICON WP08 PL_ATTACK_00> einen Axt: Schwerer Zusatz-<lf>angriff-Niederschlag ausführen, der<lf>dich in den Kraftaxtmodus wechseln<lf>lässt, oder mit <ICON WP08 PL_ATTACK_SP> einen Axt: Zusatz-<lf>angriff-Morph-Hieb, der dich in den<lf>Schwertmodus wechseln lässt.
+<string>Ein Aufwärtshieb, der Angriffe von<lf>Monstern abwehren kann. Das Timing<lf>des Angriffs kann mit <ICON WP08 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP08 merge="PL_ATTACK_01,HOLD_ON"><lf>verzögert werden.<lf><lf>Stößt du das Monster zurück, kannst<lf>du mit <ICON WP08 PL_ATTACK_00> einen Axt: Schwerer Zusatz-<lf>angriff-Niederschlag ausführen, der<lf>dich in den Kraftaxtmodus wechseln<lf>lässt, oder mit <ICON WP08 PL_ATTACK_SP> einen Axt: Zusatz-<lf>angriff-Morph-Hieb, der dich in den<lf>Schwertmodus wechseln lässt.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><ICON WP08 PL_ATTACK_00> bei Perfektem Gegenstoß
@@ -1013,7 +1013,7 @@
 <string><ICON WP08 PL_ATTACK_00>
 <string>Eine einfache Axtmodus-Combo,<lf>die den Wechselbalken füllt.<lf><lf>Nutze <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>, um die Combo mit<lf>einem Axt: Vorwärtshieb zu starten,<lf>oder <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>, um mit einem Axt:<lf>Vorwärts-Überkopfhieb zu beginnen.<lf><lf>Die richtige Position ist der Schlüssel<lf>zum Erfolg, also wähle deinen Angriff<lf>je nach deiner Distanz zum Ziel.
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string>Axt: Doppel-Seitwärtshieb
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1078,10 +1078,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Blocke Angriffe mit deinem Schild.<lf>Bei richtigem Timing führst du ein<lf>Perfektes Blocken aus.<lf><lf>Nach einem Perfekten Blocken kannst<lf>du mit <ICON WP09 PL_ATTACK_00> einen Wilden Axthieb folgen<lf>lassen.
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><ICON WP09 PL_ATTACK_00> nach Perfektes Blocken
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
 <string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
@@ -1096,7 +1096,7 @@
 <string>Verbrauche Phiolen, um deinen Schild<lf>mit einem Elementbonus auszustatten,<lf>dein Blocken zu verbessern und um eine<lf>Axt: Superverstärkte Elemententladung<lf>ausführen zu können.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> beim Aufladen
+<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> beim Aufladen mit Elementbonus
 <string>Verstärkt die Schwertversion der<lf>Energieklinge nach einem Element-<lf>bonus.<lf>Im verstärkten Zustand prallen deine<lf>Schwertangriffe nicht von Monster-<lf>Haut ab.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
@@ -1117,8 +1117,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
 <string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>Ein mächtiger Angriff, der mit anderen<lf>verkettet werden kann.<lf>Mit <ICON WP09 PL_ATTACK_01> lässt du einen Axt: Verstärkte<lf>Elemententladung Zusatzangriff folgen.<lf><lf>Halte im Kraftaxtmodus <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> oder<lf><ICON WP09 PL_ATTACK_01>, um mehrfach massig Schaden zu<lf>verursachen.
-<string>Drücke <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> mit Elementbonus, um<lf>eine Superverstärkte-Elemententladung-<lf>Combo (Axt) zu entfesseln, oder drücke<lf><ICON WP09 PL_ATTACK_SP> beim Vorbereiten von Axt: Verstärkte<lf>Elemententladung, um in einen Element-<lf>Rundhieb überzugehen und Element-<lf>bonus zu aktivieren.
+<string>Ein mächtiger Angriff, der mit anderen<lf>verkettet werden kann.<lf>Mit <ICON WP09 PL_ATTACK_01> lässt du einen Axt: Verstärkte<lf>Elemententladung Zusatzangriff folgen.<lf><lf>Halte im Kraftaxtmodus <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> oder<lf><ICON WP09 PL_ATTACK_01>, um mehrfach massig Schaden zu<lf>verursachen. Drücke <ICON WP09 PL_ATTACK_01> für Axt: Verst.<lf>Elemententladung Zusatz, welche einen<lf>Gegenstoß-Effekt hat. Du kannst<lf>mit <ICON WP09 merge="PL_ATTACK_01,HOLD_ON"> auch das Timing des Angriffs<lf>verzögern.
+<string>Drücke <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> mit Elementbonus, um<lf>Axt: Superverstärkte Elemententladung<lf>zu entfesseln, oder drücke <ICON WP09 PL_ATTACK_SP> beim<lf>Vorbereiten von Axt: Verstärkte<lf>Elemententladung, um in einen Element-<lf>Rundhieb überzugehen und Element-<lf>bonus zu aktivieren.
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
 <string>Ein Angriff, bei dem deine Waffe vom<lf>Axt- in den Schwertmodus wechselt.
@@ -1213,7 +1213,7 @@
 <string><REF ActionGuideDataNameText_Wp10_816598592>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
 <string>Befiehlt dem Kinsekt, den Körperteil<lf>eines Monsters anzugreifen, den du<lf>mit dem Fadenkreuz markiert hast,<lf>und Extrakt zu sammeln.<lf><lf><ICON WP10 PL_ATTACK_SP> halten: Fadenkreuz aufrufen<lf><ICON WP10 PL_ATTACK_SP> drücken: Ziel markieren
-<string>
+<string>Während das Kinsekt in der Luft<lf>unbeweglich ist, geht es in einen<lf>aufgeladenen Zustand über.<lf><lf>Nutzt du Kinsekt: Extraktsammlung<lf>erneut, entfesselt das einen noch<lf>stärkeren Ansturm.
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
 <string><ICON WP10 merge="PL_ATTACK_00,HOLD_ON"> lädt den Angriff des Kinsekts auf,<lf>wodurch es Extrakte von jedem<lf>getroffenen Monsterteil sammeln<lf>kann.
@@ -1225,9 +1225,9 @@
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01> während das Kinsekt fliegt
 <string>Befiehlt dem Kinsekt, dass es zu dir<lf>zurückkehrt. Mitgebrachte Extrakte<lf>verstärken dich.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string>Kinsekt: Ziel markieren I
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Markierst du ein Ziel, konzentriert<lf>sich dein Kinsekt mit seinen Angriffen<lf>auf ein bestimmtes Monsterteil.<lf><lf>Wenn dein Kinsekt das markierte<lf>Körperteil tatsächlich angreift,<lf>hinterlässt es Kinsektenpulver.
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
 <string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
@@ -1248,17 +1248,17 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>Ein Stoßangriff, der effektiv gegen<lf>Wunden ist.<lf><lf>Wenn du eine Wunde oder einen<lf>Schwachpunkt triffst, durchdringt<lf>dein Kinsekt das Monster und sammelt<lf>Rote, Weiße und Orange Extrakte.
+<string>Ein Stoßangriff, der effektiv gegen<lf>Wunden ist. Kann auch in der Luft<lf>ausgeführt werden.<lf><lf>Wenn du eine Wunde oder einen<lf>Schwachpunkt triffst, durchdringt<lf>dein Kinsekt das Monster und sammelt<lf>Rote, Weiße und Orange Extrakte.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON"> mit Rotem Extrakt
 <string>Mit einem Roten Extrakt kannst du<lf>durch Halten von <ICON WP10 PL_ATTACK_01> aufladen, und<lf>die Ladung bleibt erhalten, auch<lf>wenn du andere Aktionen ausführst.<lf>Lasse <ICON WP10 PL_ATTACK_01> dann am Boden los, um<lf>einen Sinkenden Hieb auszuführen,<lf>oder in der Luft, um einen Sinkenden<lf>Stoß zu entfesseln.<lf><lf>Diese Aktionen können im Anschluss<lf>an andere ausgeführt werden und die<lf>Ausführung ist auch ohne Aufladen<lf>möglich, indem du <ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01> drückst.
-<string>Drücke mit allen drei Extrakten nach<lf>einem Sinkenden Hieb oder Stoß<lf><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>, um einen mächtigen Todes-<lf>stoß auszuführen.<lf>Dabei werden alle Extrakte verbraucht,<lf>dein Kinsekt sammelt währenddessen<lf>jedoch neue ein.
+<string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
-<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> mit drei Extrakten
+<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> mit 3 Extrakten
 <string>
 <string>Kinsekten
 <string>Insekten, die dir in die Schlacht fol-<lf>gen und die du mit deiner Insekten-<lf>glefe befehligst. Kinsekten können<lf>verschiedene Extrakte von Monstern<lf>sammeln, die dir Stärkungen verleihen.<lf>Du kannst eine Vielzahl von Kinsekten<lf>ausrüsten und verstärken.
@@ -1267,14 +1267,14 @@
 <string>Wenn du im Fokusmodus (<ICON WP10 PL_AIM>)<lf>angreifst, greift dein Kinsekt mit an<lf>und sammelt Extrakt.<lf><lf>Die Flugbahn deines Kinsekts verändert<lf>sich gemäß deinen Angriffen.
 <string>
 <string><REF RefStatus_0008_002_00>
-<string>Kinsekten lassen eine Staubwolke<lf>zurück, die Kinsektenpulver genannt<lf>wird, wenn sie ein markiertes Monster-<lf>teil angreifen.<lf>Das Pulver explodiert bei Treffern und<lf>sorgt für verschiedene Effekte.<lf><lf><COLOR preset="TXT_Accent">Explosion:</COLOR> Baut Explosion auf.<lf><COLOR preset="TXT_Accent">Gift:</COLOR> Baut Gift auf.<lf><COLOR preset="TXT_Accent">Lähmung:</COLOR> Baut Lähmung auf.<lf><COLOR preset="TXT_Accent">Erholung:</COLOR> Stellt bei dir etwas<lf>Gesundheit wieder her.
-<string>
+<string>Kinsekten lassen eine Staubwolke<lf>zurück, die Kinsektenpulver genannt<lf>wird, wenn sie ein markiertes Monster-<lf>teil angreifen.<lf><lf>Das Pulver explodiert bei Treffern mit<lf>Überkopfschlag, Tornadohieb oder<lf>Invertierter Tornadohieb, wodurch eine<lf>Reihe Effekte angewendet werden.<lf>Nutzt du mehrere Arten von Kinsekten-<lf>pulver gleichzeitig, verbessert das deren<lf>Effekte.
+<string><COLOR preset="TXT_Accent">Explosion</COLOR>: Baut Explosionen auf<lf><COLOR preset="TXT_Accent">Gift</COLOR>: Baut Gift auf<lf><COLOR preset="TXT_Accent">Lähmung</COLOR>: Baut Lähmung auf<lf><COLOR preset="TXT_Accent">Erholung</COLOR>: Stellt etwas Gesundheit<lf>wieder her
 <string>Extrakte
 <string>Eine Substanz, die von Monstern extra-<lf>hiert wurde. Es gibt vier Arten: Rot,<lf>Weiß, Orange und Grün. Die Farbe des<lf>Extrakts basiert auf dem Monsterteil.<lf><lf>Absorbiere gesammelte Extrakte, indem<lf>du dein Kinsekt zurückrufst. Jede Farbe<lf>gewährt einen anderen Effekt, aber<lf>mehrere Farben gleichzeitig bringen<lf>zusätzliche Effekte. Die Effekte lassen<lf>nach einer gewissen Zeit nach.
 <string>
 <string>Effekte von Extrakten
 <string>Verschiedenfarbige Extrakte bieten<lf>unterschiedliche Effekte. Kombiniere<lf>mehrere Farben für weitere Effekte.
-<string><COLOR preset="TXT_Accent">Rot:</COLOR> Ermöglicht das Aufladen mit <ICON WP10 PL_ATTACK_01>.<lf><COLOR preset="TXT_Accent">Weiß:</COLOR> Erhöht Bewegungsgeschwindig-<lf>keit und Sprunghöhe.<lf><COLOR preset="TXT_Accent">Orange:</COLOR> Negiert bei gezogener Waffe<lf>Rückwurf.<lf><COLOR preset="TXT_Accent">Rot+Weiß:</COLOR> Erhöht Angriff.<lf><COLOR preset="TXT_Accent">Weiß+Orange:</COLOR> Erhöht Verteidigung.<lf><COLOR preset="TXT_Accent">Rot+Weiß+Orange:</COLOR> Verändert einige<lf>Angriffe, reduziert Winddruck,<lf>Beben und Gebrüll und erhöht den<lf>Angriff noch weiter.
+<string><COLOR preset="TXT_Accent">Rot</COLOR>: Ermöglicht das Aufladen mit <ICON WP10 PL_ATTACK_01>.<lf><COLOR preset="TXT_Accent">Weiß</COLOR>: Erhöht Bewegungsgeschwindig-<lf>keit und Sprunghöhe.<lf><COLOR preset="TXT_Accent">Orange</COLOR>: Negiert bei gezogener Waffe<lf>Rückwurf.<lf><COLOR preset="TXT_Accent">Rot+Weiß</COLOR>: Erhöht Angriff.<lf><COLOR preset="TXT_Accent">Weiß+Orange</COLOR>: Erhöht Verteidigung.<lf><COLOR preset="TXT_Accent">Rot+Weiß+Orange</COLOR>: Verändert einige<lf>Angriffe, reduziert Winddruck,<lf>Beben und Gebrüll und erhöht den<lf>Angriff noch weiter.
 <string>Einfache Combo
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
 <string><ICON WP10 PL_ATTACK_00>
@@ -1290,15 +1290,15 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Kinsektenpulver-Combo
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Eine Combo, die eine Markierung plat-<lf>ziert, an der dein Kinsekt angreift und<lf>Staub hinterlässt. Du weichst dabei<lf>nach hinten aus, um dann nach vorne<lf>zu stürmen und den Staub explodieren<lf>zu lassen.<lf><lf>Kann mit anderen Angriffen kombiniert<lf>werden.
+<string>Eine Combo, bei der zunächst eine<lf>Markierung für dein Kinsekt platziert<lf>wird, an der es angreift, und du dann<lf>nach vorne stürmst, um den Staub,<lf>den dein Kinsekt hinterlassen hat,<lf>mit einem Schlag explodieren zu lassen.
 <string>
-<string>Katapultieren (rückwärts)
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>In-der-Luft-Combo
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
@@ -1317,10 +1317,10 @@
 <string>Eine mächtige Combo, die alle drei<lf>Extrakte verbraucht.<lf><lf>Bis zum Tornadohieb-Teil der Combo<lf>kannst du eine Kinsekten-Combo mit<lf>einem Sprunghieb paaren.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
@@ -1340,7 +1340,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><ICON WP13 PL_ATTACK_01> nach dem Feuern
-<string>Drücke nach dem Feuern im Fokus-<lf>modus <ICON WP13 PL_ATTACK_01> für einen Verfolgerschuss,<lf>der stärker als ein Normaler Schuss<lf>ist und mehr Schnellfeuerbalken<lf>wiederherstellt.<lf><lf>Kann nicht nach Abfeuern von Fokus-<lf>explosion oder Spezialmunition ver-<lf>wendet werden.
+<string>Drücke nach dem Feuern im Fokus-<lf>modus <ICON WP13 PL_ATTACK_01> für einen Verfolgerschuss,<lf>der stärker als ein Normaler Schuss<lf>ist und mehr Schnellfeuerbalken<lf>wiederherstellt.<lf><lf>Kann nicht nach Abfeuern von<lf>Spezialmunition oder einer Fokus-<lf>explosion verwendet werden.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
@@ -1348,11 +1348,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>Wechsle von deinem aktuellen Schuss-<lf>modus in den Schnellfeuer-Modus,<lf>um schnell bestimmte Munitionsarten<lf>zu verschießen.<lf><lf>Drücke erneut <ICON WP13 PL_ATTACK_01>, um in den<lf>Standardmodus zurückzuwechseln.
+<string>Wechsle von deinem aktuellen Schuss-<lf>modus in den Schnellfeuer-Modus,<lf>um schnell bestimmte Munitionsarten<lf>zu verschießen.<lf><lf>Drücke erneut <ICON WP13 PL_ATTACK_01>, um in den<lf>Standardmodus zurückzuwechseln.<lf><lf>Wenn deine Waffe nicht gezogen ist,<lf>drücke <ICON WP13 PL_ATTACK_SP><ICON PLUS><ICON WP13 PL_ATTACK_01> oder <ICON WP13 PL_ATTACK_00><ICON PLUS><ICON WP13 PL_ATTACK_01>, um<lf>deine Waffe zu ziehen, während du<lf>in den Schnellfeuermodus wechselst.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string>Nutze die ausgerüstete Spezial-<lf>munition.<lf><lf>Du kannst eine Wyvernexplosion<lf>platzieren oder Klebemunition<lf>laden und mit <ICON WP13 PL_ATTACK_SP> abfeuern.
+<string>Nutze die ausgerüstete Spezial-<lf>munition.<lf><lf>Du kannst eine Wyvernexplosion<lf>platzieren oder Klebemunition<lf>laden und mit <ICON WP13 PL_ATTACK_SP> abfeuern.<lf><lf>Ein Wyvern-Konterschuss hat<lf>einen Gegenstoß-Effekt.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
@@ -1384,7 +1384,7 @@
 <string>Platziert eine Bombe, die bei einem<lf>Treffer explodiert. Diese explosive<lf>Munition wird mit der Zeit automa-<lf>tisch wiederhergestellt.
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>Spezielle Munition, die an Monstern<lf>kleben bleibt.<lf>Lade sie und feuere mit <ICON WP13 PL_ATTACK_SP>.<lf><lf>Wird die Munition getroffen, während<lf>sie an einem Monster klebt, erhöht<lf>sich ihr Schaden bei der Explosion.<lf><lf>Die Munition wird mit der Zeit auto-<lf>matisch wiederhergestellt.
+<string>Spezielle Munition, die an<lf>Monstern kleben bleibt.<lf>Lade sie und feuere mit <ICON WP13 PL_ATTACK_SP>.<lf><lf>Wird die Munition getroffen, während<lf>sie an einem Monster klebt, erhöht<lf>sich ihr Schaden bei der Explosion,<lf>welche den Schnellfeuerbalken füllt.<lf><lf>Die Munition wird mit der Zeit auto-<lf>matisch wiederhergestellt.
 <string>
 <string><ICON WP_HEAVYBOWGUN> Schweres Bogengewehr
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,14 +1400,14 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string>Lade die gewählte Munition nach.<lf>Verwende <ICON WP12 merge="PL_ATTACK_00,HOLD_ON">, um die gesamte Muni-<lf>tion der Reihe nach nachzuladen.
+<string>Lade die gewählte Munition nach.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string>Wechsle von deinem aktuellen Schuss-<lf>modus in den Zündungsmodus,<lf>um Spezialmunition zu verschießen.<lf><lf>Drücke erneut <ICON WP12 PL_ATTACK_01>, um in den<lf>Standardmodus zu wechseln.
+<string>Wechsle von deinem aktuellen Schuss-<lf>modus in den Zündungsmodus,<lf>um Spezialmunition zu verschießen.<lf><lf>Drücke erneut <ICON WP12 PL_ATTACK_01>, um in den<lf>Standardmodus zu wechseln.<lf><lf>Wenn deine Waffe nicht gezogen ist,<lf>nutze <ICON WP12 PL_ATTACK_SP><ICON PLUS><ICON WP12 PL_ATTACK_01> oder <ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01>, um<lf>deine Waffe zu ziehen, während du<lf>in den Zündungsmodus wechselst.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01>
 <string>Mit dem Schweren Bogengewehr aus-<lf>geführtes Blocken.<lf><lf>Mit dem richtigen Timing führst du<lf>ein Perfektes Blocken aus, wodurch<lf>du einen besonderen Seitwärtsschritt<lf>nutzen kannst.<lf><lf>Je nach Haltung kannst du auch ohne<lf>Eingabe Auto-Blocken.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
@@ -1428,13 +1428,13 @@
 <string>Spezialmunition, die im Zündungs-<lf>modus verwendet werden kann.<lf><lf>Diese Munition durchstößt Ziele<lf>langsam und wird mit jedem Treffer<lf>stärker.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string>Spezialmunition, die im Zündungs-<lf>modus verwendet werden kann.<lf><lf>Entfesselt einen Gegenstoß-Angriff auf<lf>kurze Distanz. Drücke und halte <ICON WP12 PL_ATTACK_00>,<lf>um die Kraft beim Feuern zu erhöhen.
+<string>Spezialmunition, die im Zündungs-<lf>modus verwendet werden kann.<lf><lf>Entfesselt einen Gegenstoß-Angriff auf<lf>kurze Distanz. Drücke und halte <ICON WP12 merge="PL_ATTACK_00,HOLD_ON">,<lf>um die Kraft beim Feuern zu erhöhen.<lf><lf>Die erfolgreiche Ausführung eines<lf>Gegenstoßes füllt den Zündungsbalken.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
 <string>Spezialmunition, die im Zündungs-<lf>modus verwendet werden kann.<lf><lf>Sie entfesselt einen breit gestreuten<lf>Angriff auf mittlere Distanz.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>Verursacht eine durchstoßende Explo-<lf>sion an Wunden oder Schwachpunkten,<lf>die erheblichen Schaden verursacht.<lf><lf>Verbrauchte Munition wird mit der Zeit<lf>automatisch wiederhergestellt.
+<string>Verursacht eine durchstoßende Explo-<lf>sion an Wunden oder Schwachpunkten,<lf>die erheblichen Schaden verursacht<lf>und den Zündungsbalken wieder auflädt.<lf><lf>Verbrauchte Munition wird mit der Zeit<lf>automatisch wiederhergestellt.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
@@ -1465,10 +1465,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>Ein spezieller Schritt beim Zielen.<lf><lf>Führst du ihn im richtigen Moment<lf>eines Monsterangriffs aus, wird daraus<lf>Geschicktes Ausweichen, was deine<lf>Ladestufe erhöht sowie deine Ausdauer<lf>und deinen Trickpfeilbalken wieder-<lf>herstellt.<lf><lf>Perfekt getimtes Geschicktes Ausweichen<lf>füllt deine Ausdauer- und Trickpfeilbalken<lf>noch mehr.
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
 <string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
@@ -1488,7 +1489,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>Lade die gewählte Beschichtung.<lf><lf>Öffne das Beschichtungsmenü und<lf>drücke <ICON WP11 PL_ATTACK_00>, wenn sie geladen ist,<lf>um die gewählte Beschichtung zu<lf>entfernen.
+<string>Lade die gewählte Beschichtung.<lf><lf>Wähle im Beschichtungsmenü "Entfernen"<lf>und drücke <ICON WP11 PL_ATTACK_00>, um die aktuelle Beschich-<lf>tung zu entfernen.<lf><lf>Wenn deine Waffe nicht gezogen ist,<lf>drücke <ICON WP11 PL_ATTACK_SP><ICON PLUS><ICON WP11 PL_ATTACK_00>, um deine Waffe zu<lf>ziehen und gleichzeitig die gewählte<lf>Beschichtung aufzutragen.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
@@ -1496,13 +1497,13 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>Ein Angriff, der effektiv gegen Wunden<lf>ist. Ziele mit dem Fadenkreuz auf<lf>eine Wunde oder Zielmarkierung,<lf>um einen Zielpfeil zu verschießen, der<lf>das Monster an mehreren Stellen trifft.<lf><lf>Lade diesen Angriff auf Stufe 3 auf,<lf>um die Menge an Pfeilen zu erhöhen<lf>und einen Zusatzangriff bei Treffern<lf>an Wunden auszulösen.
+<string>Ein Angriff, der effektiv gegen Wunden<lf>ist. Ziele mit dem Fadenkreuz auf<lf>eine Wunde oder Zielmarkierung,<lf>um einen Zielpfeil zu verschießen, der<lf>das Monster an mehreren Stellen trifft.<lf><lf>Lade diesen Angriff auf Stufe 3 auf,<lf>um die Menge an Pfeilen zu erhöhen<lf>und einen Zusatzangriff bei Treffern<lf>an Wunden auszulösen.<lf>Nachdem der Zusatzangriff trifft,<lf>bist du auf Ladestufe 3.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string>Ein Balken für Zielmarkierungen und<lf>Beschichtungen.<lf><lf>Erfolgreiche Treffer oder Geschicktes<lf>Ausweichen füllen den Balken, das<lf>Laden von Zielmarkierungen und<lf>Beschichtungen hingegen beansprucht<lf>den Balken.
 <string>
 <string>Zielmarkierung und Zielpfeile
-<string>Nachdem du eine Zielmarkierung<lf>abgefeuert hast, finden deine Pfeile<lf>sie als Ziel, bis die Zielmarkierung<lf>explodiert.
+<string>Nachdem du eine Zielmarkierung<lf>auf ein Monster abgefeuert hast,<lf>finden deine Pfeile sie als Ziel, bis<lf>die Zielmarkierung nach einer<lf>bestimmten Zeit explodiert.<lf><lf>Ist die Zielmarkierung aktiv, können<lf>Pfeile ohne Laden bei maximaler Lade-<lf>kapazität gefeuert werden. Es kann<lf>jedoch trotzdem geladen werden.
 <string>
 <string>Beschichtungstypen
 <string>Nutze Beschichtungen für Pfeileffekte.<lf><lf>– Kraftbeschichtung: Erhöht Schaden.<lf>– Nahkampfb.: Verringert Reichweite,<lf>   erhöht Schaden.<lf>– Perforierb.: Ermöglicht Perforierung.<lf>– Giftb.: Verursacht Gift.<lf>– Lähmungsb.: Verursacht Lähmung.<lf>– Schlafb.: Verursacht Schlaf.<lf>– Explosionsb.: Verursacht Explosion.<lf>– Ermüdungsb.: Verursacht Betäubung/<lf>   Ermüdung.

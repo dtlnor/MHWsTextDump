@@ -1,0 +1,380 @@
+﻿<string>アイテム受け取りのカーソル位置
+<string>クエストリザルトや、バウンティのクリア報酬などの<lf>アイテムを受け取る画面の初期カーソル位置を設定します。
+<string>タイプ１
+<string>初期カーソル位置をアイテムに合わせます。
+<string>タイプ２
+<string><PLATMSG MsgGUI030100_MR_001_01_Help>
+<string>初期カーソル位置を受け取るボタンに合わせます。
+<string>定型的なイベントの自動スキップ
+<string>加工屋の生産や、食事などの<lf>定型的に再生されるイベントシーンを<lf>自動でスキップする機能を設定します。
+<string>OFF
+<string>定型的に再生されるイベントシーンを<lf>自動でスキップしません。
+<string>ON
+<string>定型的に再生されるイベントシーンを<lf>自動でスキップします。
+<string>ターゲット再選択のモンスター
+<string><ICON PL_CAMERA_LOCK_CHANGE>長押しや<ICON PL_DUMMY_CAMERA>などの操作でターゲットを手動で<lf>解除した際、<ICON PL_CAMERA_LOCK_CHANGE>を押して、次に再選択される<lf>モンスターを設定します。
+<string>タイプ１
+<string>複数のクエストターゲットが存在している時に<lf>ターゲットを手動で解除した時のモンスターを<lf>再選択の候補に設定します。
+<string>タイプ２
+<string>複数のクエストターゲットが存在している時に<lf>プレイヤーから１番近いモンスターを<lf>再選択の候補に設定します。
+<string>ブーストゲージ
+<string>気流によるセクレトの自動滑空設定
+<string>セクレトが気流に触れた際、<lf>自動的に滑空するかどうか設定します。
+<string>ON
+<string>気流に触れると、セクレトが<lf>自動で滑空を開始します。
+<string>OFF
+<string>セクレトのマニュアル操作時に<lf>気流へ触れても自動で滑空を開始しません。<lf><lf>オート操作時は、気流に触れると<lf>自動で滑空を開始します。
+<string>セクレトの支給品受け取り設定
+<string>支給品を受け取る操作方法を設定します。
+<string>タイプ１
+<string><PLATMSG MsgGUI030100_MR_006_00_Help>
+<string>支給品を受け取るボタンを<lf><COLOR preset="TXT_Accent">短く</COLOR>押すと、支給品受け取り画面を開きます。<lf><COLOR preset="TXT_Accent">長く</COLOR>押すと、支給品受け取り画面を開かずに<lf>受け取り可能なアイテムを直接受け取ります。
+<string>タイプ２
+<string><PLATMSG MsgGUI030100_MR_006_01_Help>
+<string>支給品を受け取るボタンを<lf><COLOR preset="TXT_Accent">長く</COLOR>押すと、支給品受け取り画面を開きます。<lf><COLOR preset="TXT_Accent">短く</COLOR>押すと、支給品受け取り画面を開かずに<lf>受け取り可能なアイテムを直接受け取ります。
+<string>地形によるセクレトの自動滑空設定
+<string>セクレトが特定の地形から飛び降りた際、<lf>自動的に滑空するかどうか設定します。
+<string>ON
+<string>高所等から飛び降りた際、<lf>地形に応じて自動で滑空を開始します。
+<string>OFF
+<string>地形にかかわらず、セクレトは<lf>自動で滑空を開始しません。
+<string>他プレイヤーのチャーム
+<string>他プレイヤーのチャームについて<lf>フィールド上での表示の有無を設定します。<lf><COLOR preset="TXT_Accent">（自プレイヤーの表示には影響しません）</COLOR>
+<string>表示する
+<string>フィールド上で他プレイヤーのチャームを<lf>表示します。
+<string>表示しない
+<string>フィールド上で他プレイヤーのチャームを<lf>表示しません。
+<string>ガンナーのゲージ表示設定
+<string>ライトボウガンの速射ゲージ、ヘビィボウガンの<lf>竜熱ゲージ、弓の仕込み矢ゲージについて、<lf>照準下への表示の設定を行います。
+<string>常時表示する
+<string>いずれのゲージも常時、照準下に表示します。
+<string>表示しない
+<string>弓：<lf>仕込み矢ゲージを照準下に表示せず、<lf>弾／ビンスライダーにのみ表示します。<lf><lf>ボウガン：<lf>照準下に各ゲージを表示せず、<lf>弾／ビンスライダーにのみ表示します。<lf><COLOR preset="TXT_Accent">（竜熱／速射モード中は照準下へ各ゲージを表示します）</COLOR>
+<string>抜刀時のリロード設定
+<string>ボウガンにおいて、<ICON RA PL_WEAPON_ON>ボタンで抜刀した際に<lf>リロードを行うかどうか設定します。
+<string>リロードを行う
+<string><ICON RA PL_WEAPON_ON>ボタンで抜刀した際に<lf>リロードを行います。
+<string>リロードを行わない
+<string><ICON RA PL_WEAPON_ON>ボタンで抜刀した際に<lf>リロードを行いません。
+<string>拡散弾の操作設定
+<string>ボウガンで使用する拡散弾の操作方法を設定します。
+<string><INPUTMSG MsgGUI030100_MR_011_00>
+<string><ICON RA PL_AIM>
+<string><ICON RA PL_AIM_SHOOTING>
+<string><INPUTMSG MsgGUI030100_MR_011_00_Help>
+<string><ICON RA PL_AIM>で発射準備を行います。
+<string><ICON RA PL_AIM_SHOOTING>で発射準備を行います。
+<string><ICON RA merge="PL_ATTACK_SP,HOLD_ON">
+<string><ICON RA merge="PL_ATTACK_SP,HOLD_ON">で発射準備を行います。
+<string>セクレトの武器交換設定
+<string>武器交換を行う操作方法を設定します。
+<string>タイプ１
+<string><PLATMSG MsgGUI030100_MR_012_00_Help>
+<string>武器交換を行うボタンを<lf><COLOR preset="TXT_Accent">短く</COLOR>押すと、騎乗して武器交換を行います。<lf><COLOR preset="TXT_Accent">長く</COLOR>押すと、騎乗せず武器交換を行います。
+<string>タイプ２
+<string><PLATMSG MsgGUI030100_MR_012_01_Help>
+<string>武器交換を行うボタンを<lf><COLOR preset="TXT_Accent">短く</COLOR>押すと、騎乗せず武器交換を行います。<lf><COLOR preset="TXT_Accent">長く</COLOR>押すと、騎乗して武器交換を行います。
+<string>タイプ３
+<string><PLATMSG MsgGUI030100_MR_012_02_Help>
+<string>武器交換を行うボタンを<lf><COLOR preset="TXT_Accent">短く</COLOR>押すと、騎乗して武器交換を行います。<lf><COLOR preset="TXT_Accent">（長く押す操作は無くなります）</COLOR>
+<string>タイプ４
+<string><PLATMSG MsgGUI030100_MR_012_03_Help>
+<string>武器交換を行うボタンを<lf><COLOR preset="TXT_Accent">短く</COLOR>押すと、騎乗せず武器交換を行います。<lf><COLOR preset="TXT_Accent">（長く押す操作は無くなります）</COLOR>
+<string>高速滑空時のセクレト操作設定
+<string><PLATMSG MsgGUI030100_MR_013_Help>
+<string>高速滑空の開始操作を設定します。<lf><COLOR preset="TXT_Accent">（コントローラー操作専用）</COLOR>
+<string>タイプ１
+<string>・<ICON PAD PL_PT_MAX_SPEED>を入力している間<lf>・<ICON PAD PL_PT_TOGGLE_DASH>入力<lf><lf>滑空中、上記いずれかの入力で<lf>高速滑空を開始します。
+<string>タイプ２
+<string>・<ICON PAD PL_PT_MAX_SPEED>を入力している間<lf>・<ICON PAD PL_PT_TOGGLE_DASH>入力<lf>・セクレトの正面方向（進行方向）に<ICON PAD PL_DUMMY_MOVE>入力<lf><lf>滑空中、上記いずれかの入力で<lf>高速滑空を開始します。
+<string>タイプ３
+<string>・セクレトの正面方向（進行方向）に<ICON PAD PL_DUMMY_MOVE>入力<lf><lf>滑空中、上記の入力で高速滑空を開始します。
+<string>高速滑空時のセクレト操作設定
+<string>高速滑空の開始操作を設定します。<lf><COLOR preset="TXT_Accent">（キーボード操作専用）</COLOR>
+<string>タイプ１
+<string>・<ICON MKB PL_PT_MAX_SPEED>を入力している間<lf>・キーボードキーコンフィグの<lf>　セクレト騎乗時の操作→全速力（1回押し）で<lf>　設定しているキー入力<lf><lf>滑空中、上記いずれかの入力で<lf>高速滑空を開始します。
+<string>タイプ２
+<string>・<ICON MKB PL_PT_MAX_SPEED>を入力している間<lf>・キーボードキーコンフィグの<lf>　セクレト騎乗時の操作→全速力（1回押し）で<lf>　設定しているキー入力<lf>・セクレトの正面方向（進行方向）に<lf>　<ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT>入力<lf><lf>滑空中、上記いずれかの入力で<lf>高速滑空を開始します。
+<string>タイプ３
+<string>・セクレトの正面方向（進行方向）に<lf>　<ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT>入力<lf><lf>滑空中、上記の入力で高速滑空を開始します。
+<string>オーバーチャージの操作設定
+<string>ヘビィボウガンにおけるオーバーチャージと<lf>オートリロードの操作方法を設定します。
+<string>タイプ１
+<string><INPUTMSG MsgGUI030100_MR_015_00_Help>
+<string><ICON WP12 PL_ATTACK_00>長押し：オートリロード<lf><ICON WP12 PL_AIM>＋<ICON WP12 PL_ATTACK_00>長押し：オーバーチャージ
+<string><ICON WP12 PL_ATTACK_00>長押し：オートリロード<lf><ICON WP12 PL_AIM_SHOOTING>＋<ICON WP12 PL_ATTACK_00>長押し：オーバーチャージ
+<string>タイプ２
+<string><INPUTMSG MsgGUI030100_MR_015_01_Help>
+<string><ICON WP12 PL_ATTACK_00>長押し：オーバーチャージ<lf><ICON WP12 PL_AIM>＋<ICON WP12 PL_ATTACK_00>長押し：オートリロード
+<string><ICON WP12 PL_ATTACK_00>長押し：オーバーチャージ<lf><ICON WP12 PL_AIM_SHOOTING>＋<ICON WP12 PL_ATTACK_00>長押し：オートリロード
+<string>タイプ３
+<string><INPUTMSG MsgGUI030100_MR_015_02_Help>
+<string><ICON WP12 PL_ATTACK_00>長押し：オーバーチャージ<lf><ICON WP12 PL_AIM>＋<ICON WP12 PL_ATTACK_00>長押し：オーバーチャージ
+<string><ICON WP12 PL_ATTACK_00>長押し：オーバーチャージ<lf><ICON WP12 PL_AIM_SHOOTING>＋<ICON WP12 PL_ATTACK_00>長押し：オーバーチャージ
+<string>ハンターフレンド申請の通知
+<string>申請が届いた際の通知の有無を設定します。<lf><COLOR preset="TXT_Accent">（設定内容に関わらず、ハンターフレンド申請は<lf>　通知リストに届きます）</COLOR>
+<string>常に表示
+<string>ハンターフレンド申請が届いた際に<lf>その通知を表示します。
+<string>クエスト中のみ非表示
+<string>ハンターフレンド申請が届いた際に<lf>その通知を表示しますが、<lf>クエスト中の場合は表示しません。
+<string>非表示
+<string>ハンターフレンド申請が届いた場合でも<lf>その通知を表示しません。
+<string>フォロー通知
+<string>フォローされた際の通知の有無を設定します。<lf><COLOR preset="TXT_Accent">（設定内容に関わらず、フォローは行われます）</COLOR>
+<string>常に表示
+<string>フォローされた際に、その通知を表示します。
+<string>クエスト中のみ非表示
+<string>フォローされた際にその通知を表示しますが、<lf>クエスト中の場合は表示しません。
+<string>非表示
+<string>フォローされた場合でも<lf>その通知を表示しません。
+<string>サークル勧誘通知
+<string>サークル勧誘が届いた際の通知の有無を設定します。<lf><COLOR preset="TXT_Accent">（設定内容に関わらず、サークル勧誘は<lf>　通知リストに届きます）</COLOR>
+<string>常に表示
+<string>サークル勧誘が届いた際に<lf>その通知を表示します。
+<string>クエスト中のみ非表示
+<string>サークル勧誘が届いた際にその通知を<lf>表示しますが、クエスト中の場合は表示しません。
+<string>非表示
+<string>サークル勧誘が届いた場合でも<lf>その通知を表示しません。
+<string>サークル加入申請の通知
+<string>サークル加入申請が届いた際の通知の有無を設定します。<lf><COLOR preset="TXT_Accent">（設定内容に関わらず、サークル加入申請は<lf>　サークル管理の加入申請者リストに届きます）</COLOR>
+<string>常に表示
+<string>サークル加入申請が届いた際に<lf>その通知を表示します。
+<string>クエスト中のみ非表示
+<string>サークル加入申請が届いた際に<lf>その通知を表示しますが、<lf>クエスト中の場合は表示しません。
+<string>非表示
+<string>サークル加入申請が届いた場合でも<lf>その通知を表示しません。
+<string>リンクパーティ招待の通知
+<string>リンクパーティ招待が届いた際の通知の有無を設定します。<lf><COLOR preset="TXT_Accent">（設定内容に関わらず、リンクパーティ招待は<lf>　通知リストに届きます）</COLOR>
+<string>常に表示
+<string>リンクパーティ招待が届いた際に<lf>その通知を表示します。
+<string>クエスト中のみ非表示
+<string>リンクパーティ招待が届いた際に<lf>その通知を表示しますが、<lf>クエスト中の場合は表示しません。
+<string>非表示
+<string>リンクパーティ招待が届いた場合でも<lf>その通知を表示しません。
+<string>マイセット共有の通知
+<string>共有が届いた際の通知の表示有無を設定します。<lf><COLOR preset="TXT_Accent">（設定内容に関わらず、各種マイセット共有は<lf>　通知リストに届きます）</COLOR>
+<string>常に表示
+<string>各種マイセット共有が届いた際に<lf>その通知を表示します。
+<string>クエスト中のみ非表示
+<string>各種マイセット共有が届いた際に<lf>その通知を表示しますが、<lf>クエスト中の場合は表示しません。
+<string>非表示
+<string>各種マイセット共有が届いた場合でも<lf>その通知を表示しません。
+<string>ハンターフレンド申請
+<string>ハンターフレンド申請を受け付けるかどうか設定します。
+<string>許可
+<string>ハンターフレンド申請を受け付けます。
+<string>拒否
+<string>ハンターフレンド申請が届かなくなります。
+<string>フォロー
+<string>フォローを受け付けるかどうか設定します。
+<string>許可
+<string>フォローを受け付けます。
+<string>拒否
+<string>フォローされなくなります。
+<string>通知の表示設定
+<string>通知の表示有無を個別に設定します。
+<string>体力ゲージやミニマップなどのHUDを画面中央へ寄せる<lf>表示位置補正を設定します。<lf><COLOR preset="TXT_Accent">（アスペクト比がウルトラワイド時のみ設定可能）</COLOR>
+<string>タイプ３
+<string>８つのパレットを上下左右に各２ずつ配置し、<lf>同じ方向に合わせて<INPUTMSG MsgGUI030100_INPUT_01>を操作することで<lf>２つずつのパレットを交互に選択できます。
+<string>カメラリセットの操作タイプ
+<string><ICON PL_CAMERA_RESET>を入力しても、カメラはプレイヤーと同じ方向や<lf>ターゲットのモンスターを向きません。<lf>その代わり、カスタムショートカットの操作を<lf>瞬時に行えます。
+<string>カスタムショートカットの表示速度
+<string><ICON PL_CAMERA_RESET>を押して、カスタムショートカットが表示されるまで<lf>の速度を設定します。ただし、速度を上げすぎると<lf>カメラリセットの受付が非常に狭くなります。
+<string>装備中の装衣着脱ショートカット設定
+<string><INPUTMSG MsgGUI030100_MR_029_Help>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_WP_ON_ACTIVE_SKILL>で起動できる装備中の装衣の着脱ショートカットを<lf>設定できます。<lf><COLOR preset="TXT_Accent">（「隠れ身の装衣」は対象外です）</COLOR>
+<string><ICON PL_WP_ON_ACTIVE_SKILL>で起動できる装備中の装衣の着脱ショートカットを<lf>設定できます。<lf><COLOR preset="TXT_Accent">（「隠れ身の装衣」は対象外です）</COLOR>
+<string>タイプ１
+<string>着る・脱ぐの両方の操作を受け付けます。
+<string>タイプ２
+<string>着るだけの操作を受け付けます。
+<string>タイプ３
+<string>脱ぐだけの操作を受け付けます。
+<string>タイプ４
+<string>着る・脱ぐの両方の操作を受け付けません。
+<string>照準中のモード切り替え操作設定
+<string>照準/集中モード中において<lf>速射モード、竜熱モードへのモード切り替えを<lf>行うかどうか設定します。
+<string>タイプ１
+<string>照準／集中モード中に<lf><ICON RA PL_ATTACK_01>入力でモード切り替えを行います。
+<string>タイプ２
+<string>照準／集中モード中に<lf><ICON RA PL_ATTACK_01>入力をしてもモード切り替えを行いません。
+<string>ショートカット登録のモード
+<string>ショートカット登録を行う際、それを<lf>どのデバイスモードで開くか設定します。
+<string>プレイ中のデバイス基準で登録
+<string>プレイ時に利用中のデバイスに合わせた<lf>モードでショートカットを開くように<lf>登録します。
+<string><PLATMSG MsgGUI030100_MR_032_01>
+<string>コントローラーモードで登録
+<string><PLATMSG MsgGUI030100_MR_032_01_Help>
+<string>プレイ時に使用中のデバイスに関わらず、<lf>コントローラーモードで<lf>ショートカットを開くように登録します。
+<string>キーボードモードで登録
+<string>プレイ時に使用中のデバイスに関わらず、<lf>キーボードモードで<lf>ショートカットを開くように登録します。
+<string>スキル効果の通知表示タイプ
+<string>スキルや旋律、響玉などの効果発動/終了の<lf>通知表示タイプを設定します。
+<string>ポップアップ表示
+<string>HUD上にてポップアップ表示します。
+<string>チャット表示
+<string>チャットにて表示します。
+<string>表示なし
+<string>表示しません。
+<string>HUD設定
+<string>HUDに関する設定を行います。
+<string>ミニマップ設定
+<string>ミニマップに関する設定を行います。
+<string>フィールドマップ設定
+<string>フィールドマップに関する設定を行います。
+<string>字幕設定
+<string>字幕に関する設定を行います。
+<string>キャラクターの表示設定
+<string>ハンター、編纂者、他プレイヤーなどの<lf>表示に関する設定を行います。
+<string>サポートハンター設定
+<string>サポートハンターに関する設定を行います。
+<string>チュートリアル設定
+<string>チュートリアルに関する設定を行います。
+<string>チャット設定
+<string>チャットに関する設定を行います。
+<string>マルチプレイ設定
+<string>マルチプレイに関する設定を行います。
+<string>その他設定
+<string>その他の設定を行います。
+<string>メニュー操作設定
+<string>メニューに関する操作方法の設定を行います。
+<string>ハンター操作設定
+<string>ハンターに関する操作方法の設定を行います。
+<string>ボウガン操作設定
+<string>ボウガン装備時の操作方法に関する<lf>設定を行います。
+<string>セクレト操作設定
+<string>セクレトに関する操作方法の設定を行います。
+<string>アイテムスライダー設定
+<string>アイテムスライダーに関する<lf>操作方法の設定を行います。
+<string>カスタムショートカット設定
+<string>カスタムショートカットに関する<lf>操作方法の設定を行います。
+<string><PLATMSG MsgGUI030100_MR_16_CATEGORY>
+<string>コントローラー設定
+<string><PLATMSG MsgGUI030100_MR_16_01_CATEGORY>
+<string>コントローラー操作に関する設定を行います。
+<string>キーボード・マウス設定
+<string>キーボード・マウスに関する<lf>操作方法の設定を行います。
+<string>カメラ感度設定
+<string>カメラ感度に関する設定を行います。
+<string>カメラ操作反転設定
+<string>カメラ操作における反転の設定を行います。
+<string>カメラ補正設定
+<string>カメラ補正に関する設定を行います。
+<string>ターゲットカメラ設定
+<string>ターゲットカメラに関する設定を行います。
+<string>その他カメラ設定
+<string>その他カメラに関する設定を行います。
+<string>カメラ速度設定
+<string>カメラ速度に関する設定を行います。
+<string>オトモアイルーのボイス設定
+<string>オトモアイルーのボイスに関する設定を行います。
+<string>非アクティブ時の再生設定
+<string>非アクティブ時の再生に関する設定を行います。
+<string><PLATMSG MsgGUI030100_MR_29_CATEGORY>
+<string>ジャイロ設定
+<string><PLATMSG MsgGUI030100_MR_29_01_CATEGORY>
+<string>ジャイロによるカメラ操作の設定を行います。
+<string>ポップアップ表示
+<string>展開中の項目を閉じる
+<string>展開項目を閉じる
+<string>展開項目をすべて閉じる
+<string>展開項目を開く
+<string>展開項目をすべて開く
+<string>下へ大きく移動
+<string>上へ大きく移動
+<string>選択中のカテゴリ内を初期設定に戻す
+<string>「{0}」を初期設定に戻す
+<string>現在選択中のカテゴリ内にある<lf>すべての項目の設定を初期状態に戻します。<lf>よろしいですか？
+<string>現在表示中の「{0}」内にある<lf>すべての項目の設定を初期状態に戻します。<lf>よろしいですか？
+<string>クエストタイマーの表示位置
+<string>クエストタイマーの表示位置を変更します。
+<string>目標ガイドへ表示
+<string>画面の右側に表示される<lf>目標ガイドと共に表示します。
+<string>体力ゲージの横へ表示
+<string>体力ゲージの左横に表示します。<lf><COLOR preset="TXT_Accent">（シリーズ過去作と同様）</COLOR>
+<string>体力・スタミナゲージの表示タイプ
+<string>体力・スタミナゲージの表示タイプを設定します。
+<string>タイプ１
+<string>動的な演出のある<lf>体力・スタミナゲージを表示します。
+<string>タイプ２
+<string>動的な演出のない<lf>体力・スタミナゲージを表示します。
+<string>ブーストゲージ表示設定
+<string>プレイヤーのブーストゲージについて<lf>表示の設定を行います。
+<string>常時表示する
+<string>プレイヤーのブーストゲージを最小化せず、<lf>常時表示します。
+<string>常時表示しない（最小化表示）
+<string>プレイヤーのブーストゲージを最小化表示します。<lf>状況に応じて、自動でゲージが展開されます。
+<string>体力ゲージ・時計
+<string>目標ガイド・時計
+<string>武器交換の通知表示タイプ
+<string>武器を交換したときの通知表示タイプを<lf>設定します。
+<string>ポップアップ表示
+<string>HUD上にてポップアップ表示します。
+<string>チャット表示
+<string>チャットにて表示します。
+<string>表示なし
+<string>表示しません。
+<string>XeSS FG
+<string>設定を有効にしてフレームレートを向上させます。<lf>この機能を使用した場合、DISPLAYの<lf>「フレームレート」で設定した上限値を<lf>超える可能性があります。
+<string>NVIDIA DLSS Dynamic
+<string>この機能を有効にすることで、<lf>ご使用のディスプレイのリフレッシュレートに合わせ、<lf>必要なフレーム数を動的に調整して生成します。<lf><COLOR preset="TXT_Accent">NVIDIA GeForce RTX50シリーズ以上の<lf>グラフィックスカードを使用時に設定が可能です。</COLOR>
+<string>NVIDIA DLSS 5x
+<string>NVIDIA DLSS 6x
+<string>AMD Radeon Anti-Lag 2
+<string>システムの遅延を減少させ、ゲームの反応性を<lf>向上させる機能を使用するかどうか設定します。<lf><COLOR preset="TXT_Accent">（対応グラフィックスカード使用時のみ設定可能）</COLOR>
+<string>有効
+<string>AMD Radeon Anti-Lag 2を使用します。<lf><COLOR preset="TXT_Accent">（対応グラフィックスカード使用時に、<lf>　GRAPHICSの「フレーム生成」がAMD FSRの場合、<lf>　自動的にこの設定となります）</COLOR>
+<string>無効
+<string>AMD Radeon Anti-Lag 2を使用しません。<lf><COLOR preset="TXT_Accent">（非対応環境では自動的にこの設定となります）</COLOR>
+<string>Intel Xe Low Latency
+<string>システムの遅延を減少させ、ゲームの反応性を<lf>向上させる機能を使用するかどうか設定します。
+<string>有効
+<string>Intel Xe Low Latencyを使用します。<lf><COLOR preset="TXT_Accent">（GRAPHICSの「フレーム生成」がIntel XeSSの場合<lf>　自動的にこの設定となります）</COLOR>
+<string>無効
+<string>Intel Xe Low Latencyを使用しません。
+<string>DLSS Super Resolution プリセット
+<string>DLSSを動作させる内部プリセット設定を変更します。
+<string>デフォルト
+<string>DLSS4 第一世代Transformer Modelを使用します。
+<string>DLSS4.5 プリセットM
+<string>DLSS4.5 第二世代Transformer Modelを使用します。<lf>RTX20シリーズ、RTX30シリーズを使用している場合<lf>動作パフォーマンスが低下する場合があります。
+<string>DLSS4.5 プリセットL
+<string>DLSS4.5 第二世代Transformer Modelを使用します。<lf>超低解像度からの出力に特化しているため、<lf>以下の設定を推奨します。<lf>・解像度：4K以上<lf>・アップスケーリングモード<lf>　ウルトラパフォーマンス<lf>RTX20シリーズ、RTX30シリーズを使用している場合<lf>動作パフォーマンスが低下する場合があります。
+<string>フィールド上でのみ表示
+<string>ハンター、オトモアイルー、サポートハンターが<lf>スキルやアイテムの効果を発動している間、<lf>身体が発光するエフェクトなどを表示します。<lf><COLOR preset="TXT_Accent">（拠点内では表示しません）</COLOR>
+<string>常に表示
+<string>フィールド上、拠点内に関わらず、<lf>ハンター、オトモアイルー、サポートハンターが<lf>スキルやアイテムの効果を発動している間、<lf>身体が発光するエフェクトなどを表示します。<lf><COLOR preset="TXT_Accent">（一部の拠点内では表示しません）</COLOR>
+<string>タイプ１
+<string>モンスターをターゲット中、その対象を<lf>ロックオンしてカメラでとらえ続けます。<lf><lf><ICON PL_CAMERA_LOCK_CHANGE>でロックオンを解除します。
+<string>タイプ２
+<string>タイプ３
+<string>モンスターをターゲット中、その対象を<lf>ロックオンしてカメラでとらえ続けます。<lf><lf><ICON PL_CAMERA_LOCK_CHANGE>長押しでロックオンを解除します。
+<string>ターゲットカメラの注視点
+<string>ターゲットカメラをリセットしてモンスターの方を向いた時<lf>モンスターのどの位置にカメラを合わせるかを設定します。
+<string>タイプ１
+<string>モンスターの部位の中で、<lf>自身から最も近い箇所を注視します。
+<string>タイプ２
+<string>個々の部位は対象とせずに、<lf>常にモンスターの中心を注視します。
+<string>特定武器種での回避ボタン受付判定
+<string>太刀、狩猟笛、操虫棍での<ICON PL_DODGE>入力時、関連する<lf>同時押し操作の受付判定を行うかどうか設定します。
+<string>タイプ１
+<string><ICON PL_DODGE>入力後から実際に回避行動が出るまでの間、<lf>太刀、狩猟笛、操虫棍における<lf>同時押し操作の受付判定を行います。<lf><COLOR preset="TXT_Accent">（<ICON PL_DODGE>入力で即座に回避行動を取りたい場合は<lf>　タイプ２をお勧めします）</COLOR>
+<string>タイプ２
+<string><ICON PL_DODGE>入力後、即座に回避行動を行います。<lf>太刀、狩猟笛、操虫棍における<lf>同時押し操作の受付判定を行いません。
+<string>遠
+<string>遠距離まで草木の揺れ表現を行います。
+<string>近
+<string>近距離の草木のみ揺れ表現を行います。
+<string><COLOR preset="TXT_Danger">オープンベータテストではこの項目は選択できません。</COLOR>
+<string><INPUTMSG MsgGUI030100_MR_078_01>
+<string><REF MsgGUI030100_01_22_00_HELP>
+<string><ICON UI_SHORTCUT_RING_MOUSE_RELEASE>を離すことで使用アイテムを決定します。
+<string><INPUTMSG MsgGUI030100_MR_078_02>
+<string><REF MsgGUI030100_01_22_01_HELP>
+<string><ICON UI_SHORTCUT_RING_MOUSE_CLICK>クリックで使用アイテムを決定します。
+<string><INPUTMSG MsgGUI030100_MR_079_INPUT_00>
+<string><ICON UI_CHAT_LOG_OPEN>
+<string><ICON UI_START_MENU_OPEN>
+<string><INPUTMSG MsgGUI030100_MR_080_INPUT_00>
+<string><ICON PAD PL_DUMMY_MOVE>
+<string><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>

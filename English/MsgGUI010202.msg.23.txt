@@ -9,11 +9,7 @@
 <string>Return all keybindings for <COLOR preset="TXT_Accent">{0}</COLOR><lf>to their default assignments?
 <string>Return selected keybindings to their default assignments?
 <string>Reset All to Default
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0035
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0036
 <string>Reset Selected to Default
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0038
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0039
 <string>Hunter Controls
 <string>Weapon Controls
 <string>Slinger Controls
@@ -43,11 +39,11 @@
 <string>Draw Weapon/Normal Attack (<ICON PAD PL_ATTACK_00>)
 <string>Special Attack (Weapon Drawn) (<ICON PAD PL_ATTACK_01>)
 <string>Guard/Special Weapon Action (<ICON PAD PL_ATTACK_SP>)
-<string>Simultaneous Action (<ICON PAD PL_ATTACK_00><ICON PLUS><ICON PAD PL_ATTACK_01>)
-<string>Simultaneous Action (<ICON PAD PL_ATTACK_SP><ICON PLUS><ICON PAD PL_ATTACK_00>)
-<string>Simultaneous Action (<ICON PAD PL_ATTACK_SP><ICON PLUS><ICON PAD PL_ATTACK_01>)
-<string>Simultaneous Action (<ICON PAD PL_ATTACK_SP><ICON PLUS><ICON PAD PL_DODGE>)
-<string>Simultaneous Action (<ICON PAD PL_ATTACK_SP><ICON PLUS><ICON PAD PL_ATTACK_00><ICON PLUS><ICON PAD PL_ATTACK_01>)
+<string>Simultaneous Action (<ICON PAD PL_ATTACK_00> + <ICON PAD PL_ATTACK_01>)
+<string>Simultaneous Action (<ICON PAD PL_ATTACK_SP> + <ICON PAD PL_ATTACK_00>)
+<string>Simultaneous Action (<ICON PAD PL_ATTACK_SP> + <ICON PAD PL_ATTACK_01>)
+<string>Simultaneous Action (<ICON PAD PL_ATTACK_SP> + <ICON PAD PL_DODGE>)
+<string>Simultaneous Action (<ICON PAD PL_ATTACK_SP> + <ICON PAD PL_ATTACK_00> + <ICON PAD PL_ATTACK_01>)
 <string>Focus Mode/Aim Slinger with Weapon Sheathed (Hold)
 <string>Focus Mode/Aim Slinger with Weapon Sheathed (Press Once)
 <string>Focus Strike (Focus Mode) (<ICON PAD PL_ATTACK_SP_B>)
@@ -65,7 +61,6 @@
 <string>Call Seikret (Manual)/Switch to Manual While Mounted
 <string>Switch Weapons
 <string>Sprint (Press Once)
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0233
 <string>Speed Up (Press Once)/Sprint (Hold)
 <string>Slow Down (Press Once)/Full Stop (Hold)
 <string>Dismount Seikret
@@ -127,7 +122,7 @@
 <string>Pose Sets
 <string>Member List
 <string>Voice Chat List
-<string>Invitation List
+<string>Notification List
 <string>Away Notice
 <string>Chat: Interaction History
 <string>Chat: Lobby Members
@@ -138,7 +133,7 @@
 <string>Open Map
 <string>Open World Map
 <string>Open Departure Window/Open Chat Notifications/Skip Quest Results
-<string>Prepare from List
+<string>Crafting List
 <string>Check Item Pouch
 <string>Check Ammo Pouch
 <string>Check Coating Pouch
@@ -165,7 +160,7 @@
 <string>(Additional) Aim Weapon/Slinger (Press Once <ICON PAD PL_AIM>)
 <string>(Additional) Aim Weapon/Slinger (Hold <ICON PAD PL_AIM>)
 <string>Focus Strike (Aiming/Focus Mode) (<ICON PAD PL_ATTACK_SP_B>)
-<string>Guard/Special Weapon Action (<ICON PAD PL_ATTACK_00><ICON PLUS><ICON PAD PL_ATTACK_01>)
+<string>Guard/Special Weapon Action (<ICON PAD PL_ATTACK_00> + <ICON PAD PL_ATTACK_01>)
 <string>Switch Modes
 <string>Sheathe Weapon
 <string>Fire Slinger Ammo (While Aiming Slinger/Weapon)
@@ -185,7 +180,7 @@
 <string>Enlarge Model
 <string>Shrink Model
 <string>Sub-menu
-<string>Manage Loadouts
+<string>Loadouts
 <string>Switch Column
 <string>Display Filtering
 <string>Rearrange Options/List
@@ -231,10 +226,6 @@
 <string>All Ranged Weapons
 <string>Duplicate Profile
 <string>Delete Profile
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0807
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0808
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0810
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0811
 <string>Which weapon type do you want to create a profile for?<lf><COLOR preset="TXT_Accent">(You can create one profile for each weapon type.)</COLOR>
 <string>Which weapon type profile would you like to change to?<lf><COLOR preset="TXT_Accent">(You can create one profile for each weapon type.)</COLOR>
 <string>Duplicate <COLOR preset="TXT_Accent">{0}</COLOR> profile for which weapon type?<lf><COLOR preset="TXT_Accent">(If the profile has already been created, it will be overwritten;<lf>otherwise, a new profile will be created.)</COLOR>

@@ -19,7 +19,7 @@
 <string>Abandonner la quête
 <string>Camp provisoire
 <string>Préparer un repas
-<string>Menu du gril
+<string>Menu gril/Se reposer/Voyage rapide
 <string>Groupe relié
 <string>Inviter au groupe relié
 <string>Quitter le groupe relié
@@ -39,7 +39,7 @@
 <string>En attente
 <string>Changer la musique
 <string>Poster/Rejoindre une quête
-<string>Afficher l'écran de départ
+<string>Afficher l'écran de départ de quête
 <string>Acheter
 <string>Vendre
 <string>Communication
@@ -47,7 +47,7 @@
 <string>Guide de survie
 <string>Tutoriels
 <string>Astuces
-<string>Inventaire
+<string>Voir les sacoches
 <string>Profil de Chasseur
 <string>Historique du chat
 <string>Carte
@@ -66,7 +66,7 @@
 <string>Demandes de participation
 <string>Agrandir le groupe
 <string>Appeler le Seikret
-<string>Liste d'invitations
+<string>Liste de notifications
 <string>Infos Chasseurs de soutien
 <string>Mode photo
 <string>Bestiaire
@@ -84,24 +84,24 @@
 <string>Acheter du matériel
 <string>Importer
 <string>Forger/Améliorer des talismans
-<string>Lobby recommandé
+<string>Rejoindre le lobby recommandé
 <string>Rejoindre immédiatement un lobby, quels que soient les paramètres.
 <string>Lobby temporaire
-<string>Recherche de lobby
-<string>Lobby privé
+<string>Rejoindre/Rechercher un lobby
+<string>Créer un lobby privé
 <string>Accessible via les Amis de chasse
 <string>Accessible via l'ID du lobby
 <string>Créer un lobby privé, accessible uniquement avec une recherche par ID du lobby. (Moins de membres autorisés qu'un lobby général.)
 <string>Créer un lobby privé, accessible par les amis de chasse ou recherche par ID du lobby. (Moins de membres autorisés qu'un lobby général.)
-<string>Pour tous les joueurs participants, créer un lobby privé accessible via les lobbys d'amis de chasse. (Moins de membres autorisés qu'un lobby général.)
+<string>Créer un lobby privé auquel tous les participants peuvent accéder via la recherche des lobbys d'amis de chasse. (Moins de membres autorisés qu'un lobby général.)
 <string>Solo en ligne
 <string>Démarrer le jeu en mode en ligne sans rejoindre de lobby.
 <string>Recommandé
 <string>Par critères
 <string>Rechercher des lobbys remplissant des conditions spécifiques.
-<string>Lobbys d'amis de chasse
+<string>Rejoindre un lobby d'ami de chasse
 <string>Rechercher des lobbys rejoints par vos amis de chasse.
-<string>Lobbys des Clans
+<string>Rejoindre un lobby de Clan
 <string>Rechercher les lobbys des Clans dont vous faites partie.
 <string>Par ID du lobby
 <string>Rechercher un lobby par son ID.
@@ -117,10 +117,10 @@
 <string>Vendre des matériaux Artian
 <string>Forger des armes Artian
 <string>Gérer les armes Artian
-<string>Renforcer
+<string>Renforcer des armes Artian
 <string>Démonter
-<string>Apparence de l'équipement
-<string>Apparence de l'équipement du Palico
+<string>Équipement spécial
+<string>Équipement spécial du Palico
 <string>Démonter camp provisoire
 <string>Retirer/réparer camp provis.
 <string>Personnaliser les camps provisoires
@@ -131,8 +131,6 @@
 <string>Commandes
 <string>Commandes (hache)
 <string>Commandes (épée)
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_00_3
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_00_4
 <string>Propriétés des armes
 <string>Combos recommandés
 <string>Utiliser des objets
@@ -155,8 +153,7 @@
 <string>Akuma
 <string>Chasse sous-marine
 <string><REF TutorialCategory_CATEGORY_9881>
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_23
-<string>Inviter dans l'environnement relié
+<string>Inviter à l'environnement relié
 <string>Dissoudre l'environnement relié
 <string>Infos attaques oui/non
 <string>Liste de souhaits
@@ -172,7 +169,7 @@
 <string>Renommer
 <string>Saisissez le nom du Poogie.<lf><lf><COLOR preset="TXT_Accent">*Le nombre de caractères est limité à 15 environ.</COLOR>
 <string>{0}<lf>Confirmer ce nom ?
-<string>Gérer les kinsectes
+<string>Élever/Gérer des kinsectes
 <string>Élever des kinsectes
 <string>Acheter des kinsectes
 <string>Missions
@@ -187,7 +184,7 @@
 <string>Retourner au camp de base
 <string>Retourner au camp de base ?
 <string>Menu des quêtes
-<string>Menu des objets
+<string>Menu du coffre
 <string>Menu d'équipement
 <string>Menu du Palico
 <string>Menu de la Forge
@@ -214,7 +211,7 @@
 <string>Changer armure
 <string>Jouer
 <string>Quitter
-<string>Voir les Requêtes Spéciales
+<string>Requêtes Spéciales
 <string>Voir la faune locale
 <string>Tenue d'Erik
 <string>Tenue de Gemma
@@ -223,7 +220,7 @@
 <string>Historique de conversation
 <string>Copier l'ID du lobby
 <string>{0}<lf><lf>Copier l'ID du lobby dans le presse-papier ?
-<string>Copier dans le presse-papier
+<string>Copier l'ID
 <string>Copier l'ID de Chasseur
 <string>{0}<lf><lf>Copier l'ID de Chasseur dans le presse-papier ?
 <string>Départ rapide
@@ -232,7 +229,7 @@
 <string>Fusion de talismans
 <string>Utiliser des talismans révélés
 <string>Utiliser des objets
-<string>Paramètres de groupe relié
+<string>Paramètres d'accès des amis de chasse
 <string>Statut de connexion
 <string>Modifier l'affichage de votre statut de connexion<lf>pour les autres joueurs.<lf><COLOR preset="TXT_Danger">Même si "Apparaître hors ligne" est sélectionné,<lf>vous apparaîtrez "En ligne" pour les membres du<lf>lobby, les membres reliés et les membres de la quête.</COLOR>
 <string>En ligne

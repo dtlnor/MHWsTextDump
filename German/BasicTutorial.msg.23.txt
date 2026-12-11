@@ -82,12 +82,6 @@
 <string><REF Item_IT_155>
 <string><REF Item_IT_EXP_155>
 <string>
-<string><REF Item_IT_813>
-<string><REF Item_IT_EXP_813>
-<string>
-<string><REF Item_IT_814>
-<string><REF Item_IT_EXP_814>
-<string>
 <string><REF Item_IT_189>
 <string><REF Item_IT_EXP_189>
 <string>
@@ -132,9 +126,6 @@
 <string>
 <string><REF Item_IT_469>
 <string><REF Item_IT_EXP_469>
-<string>
-<string><REF Item_IT_820>
-<string>Eine uralte Waffe, die du in deine<lf>Schleuder laden kannst. Du erhältst<lf>sie, indem du sie vom Rücken des<lf>Gogmazios herunterholst.<lf><lf>Lade mit <ICON merge="PL_SLINGER_SHOOT,HOLD_ON"> Energie auf, um einen<lf>mächtigen Energiestrahl abzufeuern.<lf><lf>Du kannst aufladen, während du auf<lf>deinem Saikrii reitest, und das Laden<lf>abbrechen, indem du mit der Schleuder<lf>zielst. Du kannst nicht mit gezogenem<lf>Schwert & Schild aufladen.
 <string>
 <string>Wurfmesser
 <string><REF Item_IT_EXP_182>
@@ -312,9 +303,6 @@
 <string><ICON ST_MEAL_UP> Mahleffekte
 <string>Zeigt an, dass bei dir Essens-Effekte<lf>wirken.<lf><lf>Hauptsächlich erhalten durch:<lf>– Essen
 <string>
-<string><ICON ST_POISON> Gift
-<string>Ein Status, bei dem du mit der Zeit<lf>Gesundheit verlierst. Baut sich<lf>nach und nach auf, bis er schließlich<lf>ausgelöst wird.<lf><lf>Er wird normalerweise geheilt durch:<lf>– Gegengift oder Kräutermedizin<lf>– Warten, bis der Effekt ausläuft
-<string>
 <string><ICON ST_PARALYSIS> Lähmung
 <string><INPUTMSG MsgGUI600200_00_020>
 <string><INPUTMSG MsgGUI600200_00_020_01>
@@ -333,7 +321,7 @@
 <string><ICON ST_STUN> Betäuben mit Blitz
 <string><INPUTMSG MsgGUI600200_00_022>
 <string><INPUTMSG MsgGUI600200_00_022_01>
-<string><ICON ST_STRING> Eingenetzt
+<string><ICON ST_STRING_SMALL> Eingenetzt (S) / <ICON ST_STRING> Eingenetzt (L)
 <string><INPUTMSG MsgGUI600200_00_023>
 <string><INPUTMSG MsgGUI600200_00_023_01>
 <string><ICON ST_ICE_RESTRAINT> Frostpest
@@ -381,9 +369,6 @@
 <string>Hitze
 <string>Ein Status, durch den du in bestimmten<lf>Gebieten Gesundheit verlierst.<lf><lf>Er wird normalerweise geheilt durch:<lf>– Verwenden von Kaltgetränken<lf>– Verwenden von Frostmäntelchen
 <string>
-<string><ICON ST_COLABO01_00> LP-Malus
-<string>Verringert für eine bestimmte Zeit<lf>deine Gesundheit. Deine maximale<lf>Gesundheit sinkt weiter, wenn du<lf>zusätzliche Stapel des Statuseffekts<lf>erhältst.<lf><lf>Wird normalerweise geheilt durch:<lf>– Warten, bis der Effekt abläuft,<lf>während du nicht die Feindseligkeit<lf>des Gegners auf dir hast (bei Feind-<lf>seligkeit zeigt eine rote Linie auf<lf>dich).
-<string>
 <string>Weggesteckte Waffe
 <string><INPUTMSG MsgGUI600200_00_025>
 <string><INPUTMSG MsgGUI600200_00_025_01>
@@ -407,12 +392,6 @@
 <string>
 <string><REF Item_IT_21>
 <string>Der Wetzstein ist ein Objekt, das die<lf>verlorene Waffenschärfe wiederher-<lf>stellen kann. Er ist als Fixobjekte<lf>immer in deiner Objektleiste verfügbar.<lf><lf>Du kannst den Wetzstein auch dann<lf>nutzen, wenn deine Waffe gezogen ist.<lf>Dazu musst du ihn einem Angepassten<lf>Tortenmenü oder einem Kurzbefehl<lf>zuweisen.
-<string>
-<string>Ausrüstungsfähigkeit – Handwerk
-<string>Handwerk ist eine Fähigkeit, die den<lf>Schärfebalken verlängert. Die Farbe<lf>des Balkens nach der Nutzung hängt<lf>von der Waffe ab.<lf><lf>Die Details zur Verlängerung des<lf>Schärfebalkens sind im Spielmenü<lf>unter „Ausrüstung“ einsehbar.
-<string>
-<string>Ausrüstungsfähigkeit – Schutzpolitur
-<string>Schutzpolitur ist eine Fähigkeit,<lf>die bei der Nutzung von Wetzsteinen<lf>aktiviert wird. Sie verringert die<lf>Geschwindigkeit, mit der die<lf>Schärfe sinkt.
 <string>
 <string>Fokusmodus
 <string>Fokusmodus
@@ -450,18 +429,6 @@
 <string><REF RefMenu_110_14>
 <string><REF Item_IT_161>
 <string>Mit dem Ghillie-Mantel kannst du<lf>dich vorübergehend vor Monstern<lf>verstecken. Angreifen oder Schaden<lf>erleiden beendet den Effekt sofort.<lf><lf>Anders als andere Spezialwerkzeuge<lf>ist der Ghillie-Mantel ein Fixobjekt,<lf>das du immer bei dir trägst.
-<string>
-<string><REF Item_IT_626>
-<string>Der Trutzmantel gibt Standsicherheit<lf>gegen bestimmte Angriffe und schützt<lf>gegen Winddruck, Gebrüll und Beben.<lf>Er verringert zudem erlittenen<lf>Schaden.<lf><lf>Erlittener Schaden verkürzt die Dauer<lf>der Nutzung.
-<string>
-<string><REF Item_IT_627>
-<string>Der Erholungsmantel stellt deine<lf>Gesundheit allmählich wieder her.<lf>Wenn du eine Zeit lang keinen<lf>Schaden erleidest, erhöht sich<lf>die Erholungsgeschwindigkeit.<lf><lf>Außerdem wird beim Angreifen von<lf>Monstern Gesundheit wiederhergestellt.
-<string>
-<string><REF Item_IT_628>
-<string>Der Ausweich-Mantel aktiviert ein spe-<lf>zielles Manöver mit einem verlängerten<lf>Unverwundbarkeitsfenster, wenn du<lf>einem Monsterangriff genau zum<lf>richtigen Zeitpunkt ausweichst.<lf>Dadurch erhöht sich zudem kurzzeitig<lf>deine Angriffskraft.
-<string>
-<string><REF Item_IT_629>
-<string>Der Verdorbene Mantel verringert<lf>deine Gesundheit, erhöht jedoch<lf>Affinität und Waffenleistung.<lf>Wiederholte Angriffe auf Monster<lf>erhöhen deine Angriffskraft und<lf>Affinität noch weiter.
 <string>
 <string>Jagdtipps
 <string>Aufsteigen
@@ -537,114 +504,4 @@
 <string>Ein Monster fesseln
 <string>
 <string>Beruhigungsbomben
-<string>
-<string>Raserei
-<string>Wenn Monster mit der Raserei<lf>infiziert sind, werden sie rasend.<lf><lf>Rasende Monster folgen nicht dem<lf>üblichen Schlaf- und Fressverhalten,<lf>sondern sind aggressiver und gewalt-<lf>tätiger als normale Vertreter ihrer Art.<lf><lf>Die Effekte der Raserei verringern<lf>auch die Lebensspanne und die<lf>Gesundheit eines Monsters.
-<string>
-<string>Wächter
-<string>Wächter sind künstliche Monster, die<lf>von einer uralten Zivilisation<lf>erschaffen wurden, sich nicht fort-<lf>pflanzen können und nicht jagen<lf>müssen, da sie von Wyvernmilch leben.<lf><lf>Die Energie aus der Wyvernmilch lässt<lf>ihre Wunden heilen und macht sie sehr<lf>viel robuster als normale Monster.<lf>Selbsterhaltungsinstinkte lassen sie<lf>in der Nähe von Energiequellen<lf>bleiben, die sie aggressiv verteidigen.
-<string>
-<string>Gehärtete Monster
-<string>Gehärtete Monster sind Monster, die<lf>zahllose Kämpfe überlebt haben. Sie<lf>haben eine viel höhere Gesundheit<lf>und Angriffskraft als andere ihrer Art,<lf>was sie zu starken Gegnern macht.<lf><lf>Diese Monster tragen, vermutlich als<lf>Folge vorheriger brutaler Kämpfe,<lf><COLOR preset="TXT_Accent">Gehärtete Wunden</COLOR> auf dem Körper.
-<string>
-<string>Gehärtete Wunden
-<string>Gehärtete Wunden bedecken nach<lf>vielen erbitterten Kämpfen die<lf>Körper Gehärteter Monster.<lf><lf>Anders als normale Monster tragen<lf>Gehärtete Monster diese Wunden<lf>bereits vor Begegnungen mit Jägern.<lf>Diese Wunden können mit der Zeit<lf>wieder geöffnet werden,<lf>um Schwachpunkte zu erschaffen.
-<string>
-<string>Verwesende Kadaver
-<string>Monsterkadaver beginnen mit der Zeit<lf>zu verrotten. Die Materialien, die man<lf>von frischen und verrottenden Kada-<lf>vern erhält, unterscheiden sich.<lf><lf>Kleine verrottete Monster werden<lf>manchmal zu Knochenhaufen oder<lf>Wyvernsprossen, die Materialien<lf>liefern. Wächter-Kadaver hingegen<lf>kristallisieren aus und liefern einzig-<lf>artige Materialien.
-<string>
-<string>Unterwasserjagden
-<string>Unterwasserjagden
-<string>Die Unterwasserjagd auf einen<lf>Lagiacrus ermöglicht Aktionen und<lf>Bewegungen, die sich von denen an<lf>Land unterscheiden.<lf>Zusätzlich zur Bewegung nach oben<lf>und unten kannst du dich außerdem<lf>am Körper des Monsters festhalten.
-<string>
-<string>Bewegen
-<string><INPUTMSG MsgGUI600200_00_048>
-<string><INPUTMSG MsgGUI600200_00_046>
-<string>
-<string><REF ActionGuideDataNameTextCommon_24512>
-<string><INPUTMSG MsgGUI600200_00_047>
-<string><INPUTMSG MsgGUI600200_00_049>
-<string>
-<string><REF ActionGuideDataNameTextCommon_12267>
-<string><ICON PL_BT_RIDE_ATTACK_WP> beim Festhalten
-<string>Greife beim Festhalten mit deiner<lf>ausgerüsteten Waffe an.<lf><lf>Angriffe beim Festhalten verursachen<lf>enormen Schaden, aber du lässt dabei<lf>das Monster los.
-<string>
-<string><REF ActionGuideDataNameTextCommon_11718>
-<string><ICON PL_BT_RIDE_ATTACK_S><REF RefGeneral_0001_006><ICON PL_BT_RIDE_ATTACK_L> beim Festhalten
-<string>Du kannst beim Festhalten an einem<lf>Monster auch Messerangriffe aus-<lf>führen.<lf>Diese verursachen zwar nicht so viel<lf>Schaden wie ein Waffenangriff, aber<lf>sie können effektiver Wunden verur-<lf>sachen und das Monster dazu bringen,<lf>Materialien fallen zu lassen.<lf>Außerdem lässt du bei Messerangriffen<lf>nicht los und kannst weiter angreifen.
-<string>
-<string><REF ActionGuideDataNameTextCommon_18139>
-<string><ICON PL_DODGE><REF RefGeneral_0001_006><ICON PL_BT_RIDE_CANCEL> beim Festhalten
-<string>Lasse den Lagiacrus los.
-<string>
-<string><REF TutorialCategory_CATEGORY_30105>
-<string>Über den Charakter
-<string>Ein Kampfdämon, der das Satsui no<lf>Hado in sein Wesen aufgenommen hat,<lf>im Bestreben, der ultimative Meister<lf>der Faust zu werden.
-<string>
-<string>Fähigkeiten
-<string>Deine ausgerüstete Erstwaffe beein-<lf>flusst die Angriffskraft von Akumas<lf>Angriffen.<lf><lf>Das Tragen des kompletten Akuma-<lf>Rüstungssets<lf>– erhöht deine Angriffskraft mehr als<lf>   die Dekorrüstung,<lf>– fügt dem Drive Impact Gegenstoß-<lf>   Eigenschaften hinzu und<lf>– verleiht Automatische-Combo-<lf>   Angriffen Betäuben-Werte.
-<string>
-<string><REF ActionGuideDataNameTextCommon_24360>
-<string><ICON PL_ITEM> mit weggesteckter Waffe
-<string>Wähle das Automatische-Combo-<lf>Objekt, um Automatische Combo 1<lf>ausführen zu können.<lf>Drücke zum Beginnen <ICON PL_ITEM>, dann erneut<lf><ICON PL_ITEM>, um die Combo fortzusetzen.<lf>Du kannst bis zu drei Angriffe aus-<lf>führen.<lf><lf>Es sind noch weitere Combos möglich:<lf>– Drücke während der Combo <ICON PL_BT_RIDE_ATTACK_L>, um<lf>   in Autom. Combo 2 überzugehen.<lf>– Drücke während der Combo <ICON PL_BT_RIDE_ATTACK_S>, um<lf>   in Autom. Combo 3 überzugehen.
-<string>
-<string><REF ActionGuideDataNameTextCommon_26652>
-<string><ICON PL_BT_RIDE_ATTACK_L> während Automatische Combo 1
-<string>Ein Angriff, der auf Automatische<lf>Combo 1 folgen kann.<lf><lf>Starte Automatische Combo 1 und<lf>drücke <ICON PL_BT_RIDE_ATTACK_L>, dann erneut zum Fortsetzen<lf>der Combo.<lf>Bis zu drei Angriffe sind möglich.<lf><lf>Drücke während der Combo <ICON PL_BT_RIDE_ATTACK_S>, um<lf>in Automatische Combo 3 überzugehen.<lf><lf>(Auf der Tastatur ist dies derselben<lf>Taste zugewiesen wie Messerangriffe.)
-<string>
-<string><REF ActionGuideDataNameTextCommon_14220>
-<string><ICON PL_BT_RIDE_ATTACK_S> während Automatische Combo 1 oder 2
-<string>Ein Angriff, der auf Automatische<lf>Combo 1 oder 2 folgen kann.<lf><lf>Starte eine der beiden Combos und<lf>drücke <ICON PL_BT_RIDE_ATTACK_S>, dann erneut, um Auto-<lf>matische Combo 3 auszuführen.<lf>Bis zu drei Angriffe sind möglich.<lf><lf>(Auf der Tastatur ist dies derselben<lf>Taste zugewiesen wie Messerangriffe.)
-<string>
-<string>Drive Impact
-<string><ICON PL_ITEM> mit weggesteckter Waffe
-<string>Ein Angriff, der entweder aus der<lf>Objektleiste gewählt und ausgeführt<lf>werden kann, oder während einer<lf>Combo durch Drücken von <ICON PL_AIM><ICON PLUS><ICON PL_ATTACK_SP_B>.<lf><lf>Triffst du eine Wunde oder einen<lf>Schwachpunkt, führst du Shun Goku<lf>Satsu aus.<lf>Hast du Akumas komplettes<lf>Rüstungsset angelegt, erhält der Drive<lf>Impact Gegenstoß-Eigenschaften.<lf><lf>Shun Goku Satsu und Gegenstoß-Angriff<lf>verbrauchen Drive-Anzeige.
-<string>
-<string><REF ActionGuideDataNameTextCommon_2219>
-<string>Eine Geheimtechnik, die den Gegner<lf>innerhalb einer einzigen Sekunde mit<lf>zahllosen Angriffen malträtiert.<lf>Effektiv gegen Monsterwunden und<lf>Schwachpunkte.<lf><lf>Angeblich kann dieser Angriff auch<lf>anders ausgelöst werden...
-<string>
-<string><REF ActionGuideDataNameTextCommon_4962>
-<string>Eine Anzeige, die sich langsam füllt.<lf>Bei voller Ladung ist Drive Impact<lf>nutzbar.<lf><lf>Shun Goku Satsu und Gegenstöße<lf>durch einen Drive Impact verbrauchen<lf>Drive-Anzeige (Drive Impact hat nur<lf>dann Gegenstoß-Eigenschaften, wenn<lf>Akumas komplettes Rüstungsset<lf>angelegt ist).
-<string>
-<string><REF Gesture_NAME_31>
-<string>Eine Geste, bei der du dem Gegner<lf>einen Kinnhaken verpasst.<lf><lf>Eingesetzt nach dem letzten Angriff<lf>einer Automatischen Combo wird er<lf>zur mächtigeren Gou Shoryuken.<lf>Weise ihn im angepassten Tortenmenü<lf>zu, um ihn während Quests schnell<lf>einzusetzen zu können.<lf><lf>Angeblich kann dieser Angriff auch<lf>anders ausgelöst werden...
-<string>
-<string><REF ActionGuideDataNameTextCommon_5188>
-<string><INPUTMSG MsgGUI600200_00_031> mit weggesteckter Waffe
-<string><INPUTMSG MsgGUI600200_00_045>
-<string>
-<string>Besondere Kooperation: FFXIV
-<string>Piktomanten
-<string>Piktomantie ist eine Schule der Magie,<lf>die von einer wandernden Künstlerin<lf>und Magierin begründet wurde, die<lf>ihren Stab gegen einen Magiepinsel<lf>eintauschte, mit dem sie abstrakte<lf>Bilder zum Leben erweckte. Meister<lf>dieser Disziplin können die Farben des<lf>Äthers nutzen, um verschiedenste<lf>Wesen, Waffen und Landschaften zu<lf>beschwören. Die Quelle ihrer Macht<lf>liegt nicht im künstlerischen Können,<lf>sondern in ihrer Vorstellungskraft, mit<lf>der sie die Welt verschönern.
-<string>
-<string><REF ActionGuideDataNameTextCommon_24467>
-<string><ICON PL_ITEM> mit weggesteckter Waffe
-<string>Magie, die aus der Objektleiste<lf>heraus eingesetzt werden kann.<lf><lf>Die erste Nutzung malt eine<lf>Mogry-Bommel.<lf><lf>Die zweite Nutzung malt Mogry-<lf>Schwingen.<lf><lf>Die dritte Nutzung kombiniert die<lf>Bommel und die Flügel, um den Mogry<lf>zum Leben zu erwecken und mächtigen<lf>Magieschaden zu verursachen.
-<string>
-<string><REF ActionGuideDataNameTextCommon_29752>
-<string>
-<string><REF ActionGuideDataNameTextCommon_6613>
-<string>
-<string><REF ActionGuideDataNameTextCommon_3529>
-<string>
-<string>Dunkelritter
-<string>Nur wenige Tapfere nehmen die Waffe<lf>zur Hand, um die Geknechteten zu ver-<lf>teidigen und den unantastbaren Eliten,<lf>die sich jenseits des Gesetzes wähnen,<lf>Gerechtigkeit widerfahren zu lassen.<lf>Weder Priester noch Ritter können ihrem<lf>Urteil entgehen. Im eigenen Land sind<lf>sie Ausgestoßene, und bei vielen nur als<lf>„Dunkelritter“ bekannt. Diese Wächter<lf>tragen weder Schilde noch Banner.<lf>Stattdessen dienen ihre Großschwerter<lf>den Schwachen als Leuchtfeuer.
-<string>
-<string><REF ActionGuideDataNameTextCommon_3530>
-<string><ICON PL_ITEM> mit weggesteckter Waffe
-<string>Eine Aktion, die verfügbar wird, wenn<lf>„Schwärzeste Nacht“ (die Setbonus-<lf>Fähigkeit einer Rüstung) aktiv ist.<lf><lf>Verwende das Objekt, um Gesundheit<lf>zu verbrauchen und eine Barriere<lf>gegen Angriffe zu erschaffen.<lf><lf>Drücke <ICON PL_BT_RIDE_ATTACK_L>, solange die Barriere aktiv<lf>ist, um „Schattenklinge“ zu entfesseln.<lf>Schattenklinge wird außerdem auto-<lf>matisch entfesselt, wenn die Barriere<lf>sich auflöst.
-<string>Wird die Barriere zerstört, verwandelt<lf>sich deine gesamte Gesundheit in<lf>erholbare Gesundheit und „Däm-<lf>merung“ wird aktiviert.<lf><lf>Verwendest du diese Aktion als<lf>Kurzbefehl, kannst du sie auch bei<lf>weggesteckter Waffe ausführen.
-<string><REF ActionGuideDataNameTextCommon_162>
-<string><ICON PL_BT_RIDE_ATTACK_L> während „Schwärzeste Nacht“
-<string>
-<string><REF ActionGuideDataNameTextCommon_31664>
-<string>
-<string><ICON ST_COLABO01_01>Untote Erlösung
-<string>Eine Stärkung, die du erhältst, wenn<lf>„Dämmerung“ entfesselt wird.<lf><lf>Wenn aktiv, nimmt der rote Teil<lf>deines Gesundheitsbalkens selbst<lf>durch Angriffe nicht ab und deine<lf>Verteidigung steigt enorm.<lf><lf>Außerdem stellen kontinuierliche<lf>Angriffe gegen Monster deine<lf>Gesundheit wieder her (je nach<lf>Waffentyp unterschiedlich viel).
-<string>
-<string><ICON ST_COLABO01_03> Resonanzprogramm: Nah
-<string>Diese Stärkung erhöht die Affinität,<lf>wenn „Omega-Resonanz“ (die Set-<lf>bonus-Fähigkeit einer Rüstung) aktiv<lf>ist, und du dich innerhalb einer<lf>bestimmten Entfernung von anderen<lf>Jägern aufhältst.
-<string>
-<string><ICON ST_COLABO01_04> Resonanzprogramm: Fern
-<string>Diese Stärkung erhöht den Angriff,<lf>wenn „Omega-Resonanz“ (die Set-<lf>bonus-Fähigkeit einer Rüstung) aktiv<lf>ist und du dich außerhalb einer<lf>bestimmten Entfernung von anderen<lf>Jägern aufhältst.
 <string>

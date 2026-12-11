@@ -1,5 +1,5 @@
 ﻿<string>-----
-<string>목록에서 조합
+<string>아이템 조합
 <string>아이템 주머니
 <string>장비 목록
 <string>일시 정지
@@ -19,7 +19,7 @@
 <string>퀘스트에서 귀환
 <string>간이 캠프
 <string>모닥불 요리
-<string>화로 메뉴
+<string>식사/휴식/이동 메뉴
 <string>링크 파티
 <string>링크 파티로 초대
 <string>링크 파티에서 이탈
@@ -47,7 +47,7 @@
 <string>플레이 가이드
 <string>튜토리얼 목록
 <string>TIPS 목록
-<string>아이템 주머니 확인
+<string>주머니 확인
 <string>헌터 프로필
 <string>채팅 로그
 <string>맵
@@ -63,10 +63,10 @@
 <string>찜 목록에서 생산/강화
 <string>친구 초대하기
 <string>임시 보관 주머니
-<string>참가 의뢰 확인
-<string>참가 인원수 확장
+<string>퀘스트 참가 의뢰 확인
+<string>퀘스트 참가 인원수 확장
 <string>세크레트 부르기
-<string>초대 알림 목록
+<string>알림 목록
 <string>서포트 헌터 정보
 <string>포토 모드
 <string>몬스터 도감
@@ -84,11 +84,11 @@
 <string>지원 물자 구입
 <string>매입 신청
 <string>호석 생산/강화
-<string>추천 로비
+<string>추천 로비에 참가
 <string>조건 상관없이 추천 로비에 참가합니다.
 <string>기간 한정 로비
-<string>로비 검색
-<string>비공개 로비
+<string>임의 로비 참가/검색
+<string>비공개 로비 작성
 <string>헌터 친구 참가 가능
 <string>로비 ID 검색으로만 참가 가능
 <string>로비 ID 검색을 통해서만 참가 가능한 비공개 로비를 생성합니다.(최대 인원수는 일반 로비와 다릅니다.)
@@ -99,7 +99,7 @@
 <string>추천
 <string>조건 검색
 <string>임의의 조건에 맞는 로비를 검색합니다.
-<string>헌터 친구 검색
+<string>헌터 친구 로비 참가
 <string>헌터 친구가 참가한 로비를 검색합니다.
 <string>서클 로비 검색
 <string>소속된 서클 로비를 검색하고 있습니다.
@@ -131,8 +131,6 @@
 <string>버튼 역할
 <string>버튼 역할(도끼 모드)
 <string>버튼 역할(검 모드)
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_00_3
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_00_4
 <string>무기 특성
 <string>추천 콤보
 <string>아이템 사용법
@@ -155,7 +153,6 @@
 <string>고우키
 <string>수중에서의 사냥
 <string><REF TutorialCategory_CATEGORY_9881>
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_23
 <string>환경 링크에 모두 초대
 <string>환경 링크 해산
 <string>수련 가이드 표시 전환
@@ -172,7 +169,7 @@
 <string>이름 짓기
 <string>푸기 이름을 입력합니다.<lf><lf><COLOR preset="TXT_Accent">최대 전각 10자까지 표시할 수 있습니다.</COLOR>
 <string>{0}<lf>결정하시겠습니까?
-<string>사냥벌레 관리
+<string>사냥벌레 육성/구매
 <string>사냥벌레 육성
 <string>사냥벌레 구입
 <string>미션 관리
@@ -187,7 +184,7 @@
 <string>베이스캠프로 돌아가기
 <string>베이스캠프로 돌아갑니다.<lf>계속하시겠습니까?
 <string>퀘스트 메뉴
-<string>아이템 관리 메뉴
+<string>아이템 BOX 메뉴
 <string>장비 관리 메뉴
 <string>동반자 관리 메뉴
 <string>가공점 메뉴
@@ -214,7 +211,7 @@
 <string>의상 변경
 <string>도전하기
 <string>도전 그만두기
-<string>배포 현상금 확인
+<string>배포 현상금
 <string>포획한 환경생물 관리
 <string>에릭 의상 변경
 <string>젬마 의상 변경
@@ -223,7 +220,7 @@
 <string>대화 로그
 <string>로비 ID 복사
 <string>{0}<lf><lf>로비 ID를 클립보드에 복사합니다.<lf>계속하시겠습니까?
-<string>클립보드에 복사
+<string>ID 복사
 <string>헌터 ID 복사
 <string>{0}<lf><lf>헌터 ID를 클립보드에 복사합니다.<lf>계속하시겠습니까?
 <string>빠른 시작
@@ -232,7 +229,7 @@
 <string>부적의 연금술
 <string>감정 호석으로 연금술
 <string>아이템으로 연금술
-<string>링크 파티 설정
+<string>헌터 친구 참가 설정
 <string>로그인 상태 설정
 <string>온라인 상태일 때 다른 플레이어에게 표시되는<lf>자신의 로그인 상태를 변경합니다.<lf><COLOR preset="TXT_Danger">'오프라인 표시'로 설정되어 있어도<lf>로비 멤버나 링크 멤버, 퀘스트 멤버에게는<lf>온라인으로 표시되므로 주의하세요.</COLOR>
 <string>온라인

@@ -1,5 +1,5 @@
 ﻿<string>－－－－－
-<string>リストから調合
+<string>アイテム調合
 <string>アイテムポーチ
 <string>装備一覧
 <string>一時停止
@@ -19,16 +19,16 @@
 <string>クエストから帰還
 <string>簡易キャンプ
 <string>焚き火料理
-<string>焚き火台メニュー
+<string>食事・休憩・移動メニュー
 <string>リンクパーティ
-<string>リンクパーティに勧誘
+<string>リンクパーティに招待
 <string>リンクパーティから離脱
-<string>環境リンクに勧誘
+<string>環境リンクに招待
 <string>環境リンクから離脱
 <string>環境リンクを解散
 <string>リンクメンバーの確認
-<string>リンクパーティ勧誘通知
-<string>環境リンク勧誘通知
+<string>リンクパーティ招待通知
+<string>環境リンク招待通知
 <string>クエスト勧誘通知
 <string>メンバーリスト
 <string>アイテムの入れ替え
@@ -39,7 +39,7 @@
 <string>待機させる
 <string>BGMの変更
 <string>クエストの受注・参加
-<string>出発画面を開く
+<string>クエスト出発画面を開く
 <string>購入する
 <string>売却する
 <string>コミュニケーション
@@ -47,7 +47,7 @@
 <string>プレイガイド
 <string>チュートリアル一覧
 <string>TIPS一覧
-<string>アイテムポーチ確認
+<string>ポーチ確認
 <string>ハンタープロフィール
 <string>チャットログ
 <string>マップ
@@ -63,10 +63,10 @@
 <string>ウィッシュリストから生産・強化
 <string>フレンドを招待する
 <string>一時保管ポーチ
-<string>参加依頼の確認
-<string>参加人数の拡張
+<string>クエスト参加依頼の確認
+<string>クエスト参加人数の拡張
 <string>セクレト呼び
-<string>勧誘通知リスト
+<string>通知リスト
 <string>サポートハンター情報
 <string>フォトモード
 <string>モンスター図鑑
@@ -84,11 +84,11 @@
 <string>支援物資の購入
 <string>仕入れの要望
 <string>護石の生産・強化
-<string>おすすめロビー
+<string>おすすめロビーに参加
 <string>条件は問わず、おすすめのロビーに参加します。
 <string>期間限定ロビー
-<string>ロビー検索
-<string>プライベートロビー
+<string>任意のロビーに参加・検索
+<string>プライベートロビーの作成
 <string>ハンターフレンド参加可能
 <string>ロビーID検索のみ参加可能
 <string>ロビーID検索でのみ参加が可能なプライベートロビーを作成します。（最大人数は一般ロビーと異なります）
@@ -99,9 +99,9 @@
 <string>おすすめ
 <string>条件検索
 <string>任意の条件でロビーを検索します。
-<string>ハンターフレンド検索
+<string>ハンターフレンドのロビーに参加
 <string>ハンターフレンドが参加しているロビーを検索します。
-<string>サークルロビー検索
+<string>サークルロビーに参加
 <string>所属しているサークルのロビーを検索します。
 <string>ロビーID検索
 <string>IDからロビーを検索します。
@@ -119,8 +119,8 @@
 <string>アーティア武器の復元強化・解体
 <string>アーティア武器の復元強化
 <string>解体
-<string>ハンター装備の見た目設定
-<string>オトモ装備の見た目設定
+<string>ハンターの重ね着設定
+<string>オトモの重ね着設定
 <string>簡易キャンプの撤去
 <string>簡易キャンプの撤去・修復
 <string>簡易キャンプの編集
@@ -131,8 +131,6 @@
 <string>ボタンの役割
 <string>ボタンの役割（斧モード）
 <string>ボタンの役割（剣モード）
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_00_3
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_00_4
 <string>武器の特性
 <string>おすすめコンボ
 <string>アイテムの使い方
@@ -155,8 +153,7 @@
 <string>豪鬼
 <string>水中での狩猟
 <string><REF TutorialCategory_CATEGORY_9881>
-<string><COLOR FF0000>#Rejected#</COLOR> RefMenu_110_23
-<string>環境リンクに全員を勧誘
+<string>環境リンクに全員を招待
 <string>環境リンクを解散
 <string>トレーニングガイド表示切替
 <string>ウィッシュリスト
@@ -187,7 +184,7 @@
 <string>ベースキャンプに戻る
 <string>ベースキャンプに戻ります。<lf>よろしいですか？
 <string>クエストメニュー
-<string>アイテム管理メニュー
+<string>アイテムBOXメニュー
 <string>装備管理メニュー
 <string>オトモ管理メニュー
 <string>加工屋メニュー
@@ -214,7 +211,7 @@
 <string>衣装変更
 <string>挑戦する
 <string>挑戦をやめる
-<string>配信バウンティの確認
+<string>配信バウンティ
 <string>捕獲した環境生物の管理
 <string>エリックの衣装変更
 <string>ジェマの衣装変更
@@ -223,7 +220,7 @@
 <string>会話ログ
 <string>ロビーIDのコピー
 <string>{0}<lf><lf>ロビーIDをクリップボードにコピーします。<lf>よろしいですか？
-<string>クリップボードへコピー
+<string>IDのコピー
 <string>ハンターIDのコピー
 <string>{0}<lf><lf>ハンターIDをクリップボードにコピーします。<lf>よろしいですか？
 <string>クイックスタート

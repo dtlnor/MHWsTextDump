@@ -38,10 +38,10 @@
 <string>实地调查任务
 <string>将开始{0}的实地调查任务
 <string>取消
-<string>已发动“{0}”技能
-<string>“{0}”技能效果结束
-<string>已发动餐点技能“{0}”
-<string>餐点技能“{0}”效果结束
+<string>“{0}”技能发动
+<string>“{0}”技能结束
+<string>餐点技能“{0}”发动
+<string>餐点技能“{0}”结束
 <string>已发出救难信号
 <string>任务队长已发出救难信号
 <string>已停止发出救难信号
@@ -61,8 +61,8 @@
 <string>离线期间收到了{0}条通知
 <string>通知
 <string>收到了{0}条邀请通知
-<string>猎人好友邀请
-<string>{0}发来了猎人好友邀请
+<string>猎人好友申请
+<string>{0}发来了猎人好友申请
 <string>与{0}成为了猎人好友
 <string>已可使用栅栏的操作开关
 <string>距离栅栏准备完成还有{0}分钟
@@ -148,7 +148,7 @@
 <string>已取消实地调查任务
 <string>无法持有更多回收的补给品<lf>已舍弃
 <string>获得旋律效果“{0}”
-<string>已发动旋律效果“{0}”
+<string>旋律效果“{0}”发动
 <string>旋律效果“{0}”结束
 <string>“{0}”效果结束
 <string>可以使用“{0}”了
@@ -165,11 +165,11 @@
 <string>可游玩时间剩余{0}分钟
 <string>测试版时间剩余{0}分钟
 <string><REF RefGeneral_0023>
-<string>感谢您参加测试！<lf>正式版游戏现正接受预购！
+<string>感谢您参加测试！<lf>游戏现正接受预购！
 <string>打开
 <string>部分环境连结成员仍在结算<lf>无法开启实地调查任务
 <string>此{0}无法成为任务目标<lf>（进度不足）
-<string>已发动响玉效果“{0}”
+<string>响玉效果“{0}”发动
 <string>已交纳{0}
 <string>{0}
 <string>获得了新的勋章
@@ -245,10 +245,10 @@
 <string><REF RefGeneral_0029_000>正在举办中！<lf>（还剩{0}天）
 <string><REF RefGeneral_0029_000>正在举办中！<lf>（还剩{0}小时）
 <string><REF RefGeneral_0029_000>正在举办中！<lf>（即将结束）
-<string>可以使用“{0}”技能了
+<string>可发动“{0}”技能了
 <string>无法接受共享个人组合
 <string>共享个人组合的通知数已达上限，无法接收。
-<string>已收到邀请通知。<lf>请在开始菜单“邀请通知列表”中查看。
+<string>已收到邀请通知。<lf>请在开始菜单“通知列表”中查看。
 <string>已收到参加申请。<lf>请在开始菜单“确认参加申请”中查看。
 <string>无法承接任务
 <string>{0}在滚桶挑战中<lf>获得总分 {1} 分！
@@ -273,15 +273,15 @@
 <string>获得了新的姿势
 <string>{0}
 <string>获得了新的肢体动作
-<string>已发动特殊动作的威力强化效果。
-<string>特殊动作的威力强化效果结束。
+<string>已发动特殊动作的威力强化效果
+<string>特殊动作的威力强化效果结束
 <string><REF EnemyText_NAME_EM0166_00_0>发动<lf>多弹头导弹
 <string>{0}吸引了<lf><EMID EM0070_00_0 CLB_01>的仇恨
 <string>无法持有回收的补给品<lf>已舍弃
 <string>{0}吸引了<REF EnemyText_NAME_EM0078_00_0>的仇恨
 <string>{0}吸引了<REF EnemyText_NAME_EM0162_00_0>的仇恨
 <string><ICON NOT>装备箱容量不足
-<string>装备箱空间当前剩余{0}格<lf>请确认是否有不需要的装备
+<string>装备箱空间当前剩余{0}格<lf>请检查是否有不需要的装备
 <string><REF RefGeneral_0029_001>正在举办中！<lf>（还剩{0}天）
 <string><REF RefGeneral_0029_001>正在举办中！<lf>（还剩{0}小时）
 <string><REF RefGeneral_0029_001>正在举办中！<lf>（即将结束）
@@ -300,26 +300,26 @@
 <string><EMID EM0070_00_0 CLB_01>出现
 <string><REF EnemyText_NAME_EM5011_00_0>与<REF EnemyText_NAME_EM5010_00_0>出现
 <string><ICON NOT><COLOR preset="TXT_Danger">装备箱已满</COLOR>
-<string>装备箱剩余容量不足<lf>请确认是否有不需要的装备
+<string>装备箱剩余容量不足<lf>请检查是否有不需要的装备
 <string>现在，特别的支援猎人可以参加任务！<lf>在任务设置中指定<REF NpcName_NN_m478646304>吧！
-<string>已发动“<REF Skill_536>”技能
-<string>“<REF Skill_536>”技能效果结束
-<string>已发动“不死救赎”
-<string>“不死救赎”效果结束
-<string>已发动“共鸣：近”技能
-<string>已发动“共鸣：远”技能
-<string>“共鸣：近”技能效果已触发
-<string>“共鸣：远”技能效果已触发
-<string>“共鸣：近”技能效果已失效
-<string>“共鸣：远”技能效果已失效
-<string>“共鸣：近”技能效果结束
-<string>“共鸣：远”技能效果结束
+<string>“<REF Skill_536>”技能发动
+<string>“<REF Skill_536>”技能结束
+<string>“不死救赎”发动
+<string>“不死救赎”结束
+<string>“共鸣：近”技能发动
+<string>“共鸣：远”技能发动
+<string>“共鸣：近”技能效果触发
+<string>“共鸣：远”技能效果触发
+<string>“共鸣：近”技能效果失效
+<string>“共鸣：远”技能效果失效
+<string>“共鸣：近”技能结束
+<string>“共鸣：远”技能结束
 <string>现在，特别的支援猎人可以参加任务！<lf>在任务设置中指定<REF NpcName_NN_27921>吧！
 <string>巨戟龙来袭！请到任务柜台查看！
-<string>宣战呼应Ⅱ的防壁出现了
-<string>宣战呼应Ⅱ的防壁消失了
+<string>“宣战呼应Ⅱ”的防壁出现
+<string>“宣战呼应Ⅱ”的防壁消失
 <string>怪物掉落了{0}！
 <string>已交纳<REF Item_IT_838>
 <string><REF Item_IT_838><COLOR preset="I_PINK">破了……</COLOR><lf>（剩余{0}个）
 <string><REF NpcName_NN_21970>正在发放<REF Item_IT_790>！
-<string>可以使用“宣战呼应Ⅱ”的防壁了
+<string>可发动“宣战呼应Ⅱ”的防壁了

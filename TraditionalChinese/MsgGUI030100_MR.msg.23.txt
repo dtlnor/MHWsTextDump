@@ -1,0 +1,380 @@
+﻿<string>領取道具的游標位置
+<string>設定任務結算和獎勵目標的完成報酬等領取道具畫面的<lf>游標預設位置。
+<string>類型1
+<string>將預設游標位置設置在道具的位置。
+<string>類型2
+<string><PLATMSG MsgGUI030100_MR_001_01_Help>
+<string>將預設游標位置設置在領取按鈕的位置。
+<string>自動跳過重覆過場動畫
+<string>設定是否自動跳過工匠生產裝備或用餐等重覆過場動畫。
+<string>關
+<string>不自動跳過重覆過場動畫。
+<string>開
+<string>自動跳過重覆過場動畫。
+<string>重新選擇目標時的魔物
+<string>設定長按<ICON PL_CAMERA_LOCK_CHANGE>或用<ICON PL_DUMMY_CAMERA>等操作手動解除目標鎖定後，<lf>再次按<ICON PL_CAMERA_LOCK_CHANGE>時會重新選擇的魔物。
+<string>類型1
+<string>有多於一個任務目標時，將手動取消鎖定的魔物<lf>設定為重新選擇的對象。
+<string>類型2
+<string>有多於一個任務目標時，將離角色最近的魔物<lf>設定為重新選擇的對象。
+<string>增威計量表
+<string>鷺鷹龍氣流自動滑翔設定
+<string>設定鷺鷹龍接觸氣流時是否自動滑翔。
+<string>開
+<string>接觸氣流後，鷺鷹龍就會自動開始滑翔。
+<string>關
+<string>手動操作鷺鷹龍時，即使接觸氣流也不會自動<lf>開始滑翔。自動操作時，接觸氣流就會自動開<lf>始滑翔。
+<string>鷺鷹龍補給品領取設定
+<string>設定領取補給品的操作方式。
+<string>類型1
+<string><PLATMSG MsgGUI030100_MR_006_00_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>領取補給品的按鍵，就會開啟補給品領取畫面。<lf><COLOR preset="TXT_Accent">長按</COLOR>會直接領取可領取的道具，不會開啟補給品領取<lf>畫面。
+<string>類型2
+<string><PLATMSG MsgGUI030100_MR_006_01_Help>
+<string><COLOR preset="TXT_Accent">長按</COLOR>領取補給品的按鍵，就會開啟補給品領取畫面。<lf><COLOR preset="TXT_Accent">短按</COLOR>會直接領取可領取的道具，不會開啟補給品領取<lf>畫面。
+<string>鷺鷹龍地形自動滑翔設定
+<string>設定鷺鷹龍從特定地形跳下時是否自動開始滑翔。
+<string>開
+<string>鷺鷹龍自高處跳下時，會於部分地形自動開始滑翔。
+<string>關
+<string>無論地形如何，鷺鷹龍都不會自動開始滑翔。
+<string>其他玩家角色的飾物
+<string>設定是否在原野上顯示其他玩家角色的飾物。<lf><COLOR preset="TXT_Accent">（不會影響自身角色）</COLOR>
+<string>顯示
+<string>顯示原野上其他玩家角色的飾物。
+<string>不顯示
+<string>不顯示原野上其他玩家角色的飾物。
+<string>槍手計量表顯示設定
+<string>設定輕弩槍的速射計量表、重弩槍的龍熱計量表、<lf>弓的特殊箭計量表是否顯示於準星下方。
+<string>恆常顯示
+<string>恆常顯示於準星下方所有計量表。
+<string>不顯示
+<string>弓：<lf>不於準星下方顯示特殊箭計量表，<lf>僅顯示彈藥/瓶快捷欄。<lf><lf>弩槍：<lf>不在準星下方顯示各計量表，<lf>僅顯示彈藥/瓶快捷欄。<lf><COLOR preset="TXT_Accent">（龍熱/速射模式時仍會於準星下方顯示各計量表）</COLOR>
+<string>拔刀時裝填設定
+<string>設定裝備弩槍並按<ICON RA PL_WEAPON_ON>拔刀時是否裝填。
+<string>裝填
+<string>按<ICON RA PL_WEAPON_ON>拔刀時會自動裝填。
+<string>不裝填
+<string>按<ICON RA PL_WEAPON_ON>拔刀時不會自動裝填。
+<string>擴散彈操作設定
+<string>設定以弩槍發射擴散彈時的操作方法。
+<string><INPUTMSG MsgGUI030100_MR_011_00>
+<string><ICON RA PL_AIM>
+<string><ICON RA PL_AIM_SHOOTING>
+<string><INPUTMSG MsgGUI030100_MR_011_00_Help>
+<string>以<ICON RA PL_AIM>準備發射。
+<string>以<ICON RA PL_AIM_SHOOTING>準備發射。
+<string><ICON RA merge="PL_ATTACK_SP,HOLD_ON">
+<string>以<ICON RA merge="PL_ATTACK_SP,HOLD_ON">準備發射。
+<string>切換武器設定
+<string>設定切換武器的操作方法。
+<string>類型1
+<string><PLATMSG MsgGUI030100_MR_012_00_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>切換武器的按鍵就會策騎並切換武器。<lf><COLOR preset="TXT_Accent">長按</COLOR>會直接切換武器，不會策騎。
+<string>類型2
+<string><PLATMSG MsgGUI030100_MR_012_01_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>切換武器的按鍵會直接切換武器，不會策騎。<lf><COLOR preset="TXT_Accent">長按</COLOR>會策騎並切換武器。
+<string>類型3
+<string><PLATMSG MsgGUI030100_MR_012_02_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>切換武器的按鍵會策騎並切換武器。<lf><COLOR preset="TXT_Accent">（長按無效）</COLOR>
+<string>類型4
+<string><PLATMSG MsgGUI030100_MR_012_03_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>切換武器的按鍵直接切換武器，不會策騎。<lf><COLOR preset="TXT_Accent">（長按無效）</COLOR>
+<string>高速滑翔操作設定
+<string><PLATMSG MsgGUI030100_MR_013_Help>
+<string>設定高速滑翔的開始操作。<lf><COLOR preset="TXT_Accent">（控制器操作專用）</COLOR>
+<string>類型1
+<string>滑翔期間<ICON PAD PL_PT_MAX_SPEED>或按<ICON PAD PL_PT_TOGGLE_DASH>就會開始高速滑翔。
+<string>類型2
+<string>滑翔期間<ICON PAD PL_PT_MAX_SPEED>、按<ICON PAD PL_PT_TOGGLE_DASH>、或朝鷺鷹龍正面方向<lf>（前進方向）推動<ICON PAD PL_DUMMY_MOVE>就會開始高速滑翔。
+<string>類型3
+<string>滑翔期間朝鷺鷹龍正面方向（前進方向）推動<ICON PAD PL_DUMMY_MOVE><lf>就會開始高速滑翔。
+<string>高速滑翔操作設定
+<string>設定高速滑翔的開始操作。<lf><COLOR preset="TXT_Accent">（鍵盤操作專用）</COLOR>
+<string>類型1
+<string>滑翔期間<ICON MKB PL_PT_MAX_SPEED>，或輸入鍵盤/滑鼠配置中「策騎<lf>鷺鷹龍時的操作→全速前進（按一次）」設定的<lf>按鍵，就會高速滑翔。
+<string>類型2
+<string>滑翔期間<ICON MKB PL_PT_MAX_SPEED>、輸入鍵盤/滑鼠配置中「策騎<lf>鷺鷹龍時的操作→全速前進（按一次）」設定的<lf>按鍵，或朝鷺鷹龍正面方向（前進方向）按<lf><ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT>，就會高速滑翔。
+<string>類型3
+<string>滑翔期間，朝鷺鷹龍正面方向（前進方向）按<lf><ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT>就會高速滑翔。
+<string>超載裝填操作設定
+<string>設定重弩槍的超載裝填與全彈種裝填的操作方法。
+<string>類型1
+<string><INPUTMSG MsgGUI030100_MR_015_00_Help>
+<string>長按<ICON WP12 PL_ATTACK_00>：全彈種裝填<lf><ICON WP12 PL_AIM>+長按<ICON WP12 PL_ATTACK_00>：超載裝填
+<string>長按<ICON WP12 PL_ATTACK_00>：全彈種裝填<lf><ICON WP12 PL_AIM_SHOOTING>+長按<ICON WP12 PL_ATTACK_00>：超載裝填
+<string>類型2
+<string><INPUTMSG MsgGUI030100_MR_015_01_Help>
+<string>長按<ICON WP12 PL_ATTACK_00>：超載裝填<lf><ICON WP12 PL_AIM>+長按<ICON WP12 PL_ATTACK_00>：全彈種裝填
+<string>長按<ICON WP12 PL_ATTACK_00>：超載裝填<lf><ICON WP12 PL_AIM_SHOOTING>+長按<ICON WP12 PL_ATTACK_00>：全彈種裝填
+<string>類型3
+<string><INPUTMSG MsgGUI030100_MR_015_02_Help>
+<string>長按<ICON WP12 PL_ATTACK_00>：超載裝填<lf><ICON WP12 PL_AIM>+長按<ICON WP12 PL_ATTACK_00>：超載裝填
+<string>長按<ICON WP12 PL_ATTACK_00>：超載裝填<lf><ICON WP12 PL_AIM_SHOOTING>+長按<ICON WP12 PL_ATTACK_00>：超載裝填
+<string>獵人好友申請通知
+<string>設定收到申請時是否顯示通知。<lf><COLOR preset="TXT_Accent">（通知清單仍會收到獵人好友申請，不受此設定影響）</COLOR>
+<string>恆常顯示
+<string>收到獵人好友申請時顯示通知。
+<string>僅於任務期間隱藏
+<string>收到獵人好友申請時顯示通知，但於任務期間隱藏。
+<string>不顯示
+<string>收到獵人好友申請時也不顯示通知。
+<string>追蹤通知
+<string>設定被追蹤時是否顯示通知。<lf><COLOR preset="TXT_Accent">（追蹤仍會生效，不受此設定影響）</COLOR>
+<string>恆常顯示
+<string>被追蹤時顯示通知。
+<string>僅於任務期間隱藏
+<string>被追蹤時顯示通知，但於任務期間隱藏。
+<string>不顯示
+<string>被追蹤時也不顯示通知。
+<string>小隊邀請通知
+<string>設定收到小隊邀請時是否顯示通知。<lf><COLOR preset="TXT_Accent">（通知清單仍會收到小隊邀請，<lf>　不受此設定影響）</COLOR>
+<string>恆常顯示
+<string>收到小隊邀請時顯示通知。
+<string>僅於任務期間隱藏
+<string>收到小隊邀請時顯示通知，但於任務期間隱藏。
+<string>不顯示
+<string>收到小隊邀請時也不顯示通知。
+<string>加入小隊申請通知
+<string>設定收到加入小隊申請時是否顯示通知。<lf><COLOR preset="TXT_Accent">（小隊管理的申請加入者清單仍會收到加入小隊申請，<lf>　不受此設定影響）</COLOR>
+<string>恆常顯示
+<string>收到加入小隊申請時顯示通知。
+<string>僅於任務期間隱藏
+<string>收到加入小隊申請時顯示通知，但於任務期間隱藏。
+<string>不顯示
+<string>收到加入小隊申請時也不顯示通知。
+<string>連結隊伍邀請通知
+<string>設定收到連結隊伍邀請時是否顯示通知。<lf><COLOR preset="TXT_Accent">（通知清單仍會收到連結隊伍邀請，<lf>　不受此設定影響）</COLOR>
+<string>恆常顯示
+<string>收到連結隊伍邀請時顯示通知。
+<string>僅於任務期間隱藏
+<string>收到連結隊伍邀請時顯示通知，但於任務期間隱藏。
+<string>不顯示
+<string>收到連結隊伍邀請時也不顯示通知。
+<string>個人組合分享通知
+<string>設定收到分享時是否顯示通知。<lf><COLOR preset="TXT_Accent">（通知清單仍會收到各種個人組合分享，<lf>　不受此設定影響）</COLOR>
+<string>恆常顯示
+<string>收到各種個人組合分享時顯示通知。
+<string>僅於任務期間隱藏
+<string>收到各種個人組合分享時顯示通知，<lf>但於任務期間隱藏。
+<string>不顯示
+<string>收到各種個人組合分享時也不顯示通知。
+<string>獵人好友申請
+<string>設定是否接收獵人好友申請。
+<string>允許
+<string>接收獵人好友申請。
+<string>拒絕
+<string>不會收到獵人好友申請。
+<string>追蹤
+<string>設定是否接受追蹤。
+<string>允許
+<string>接受追蹤。
+<string>拒絕
+<string>不接受追蹤。
+<string>通知顯示設定
+<string>設定是否顯示個別通知。
+<string>設定體力計量表與小地圖等介面元素移近畫面中央的幅度。<lf><COLOR preset="TXT_Accent">（僅可於畫面比例為超寬螢幕時設定）</COLOR>
+<string>類型3
+<string>將八個快捷盤以上下左右各兩個的方式配置，<lf>朝相同方向操作<INPUTMSG MsgGUI030100_INPUT_01>，就能交替選擇該方向的<lf>兩個快捷盤。
+<string>重置視角的操作類型
+<string>按<ICON PL_CAMERA_RESET>也不會改變視角，<lf>但可以馬上操作自訂捷徑。
+<string>自訂捷徑的顯示速度
+<string>設定按<ICON PL_CAMERA_RESET>後顯示自訂捷徑的速度。<lf>但若將速度設定得太快，重置視角的判斷時間會變得非常短。
+<string>裝備中的衣裝的穿脫捷徑設定
+<string><INPUTMSG MsgGUI030100_MR_029_Help>
+<string>設定輸入<ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_WP_ON_ACTIVE_SKILL>時啟動的裝備中的衣裝穿脫捷徑。<lf><COLOR preset="TXT_Accent">（不適用於隱身衣裝）</COLOR>
+<string>設定輸入<ICON PL_WP_ON_ACTIVE_SKILL>啟動的裝備中的衣裝的穿脫捷徑。<lf><COLOR preset="TXT_Accent">（不適用於隱身衣裝）</COLOR>
+<string>類型1
+<string>支援穿上與脫下兩種操作。
+<string>類型2
+<string>只支援穿上的操作。
+<string>類型3
+<string>只支援脫下的操作。
+<string>類型4
+<string>不支援穿上與脫下的操作。
+<string>瞄準時切換模式操作設定
+<string>設定在瞄準/集中模式時可否切換至速射模式或<lf>龍熱模式。
+<string>類型1
+<string>瞄準/集中模式時按<ICON RA PL_ATTACK_01>切換模式。
+<string>類型2
+<string>瞄準/集中模式時按<ICON RA PL_ATTACK_01>也不會切換模式。
+<string>捷徑登錄模式
+<string>設定在登錄捷徑時，以何種設備的模式開啟捷徑。
+<string>依遊玩中的設備為基準登錄
+<string>依照遊玩時使用設備的模式開啟並登錄捷徑。
+<string><PLATMSG MsgGUI030100_MR_032_01>
+<string>以控制器模式登錄
+<string><PLATMSG MsgGUI030100_MR_032_01_Help>
+<string>不論遊玩時使用設備為何，一律以控制器模式<lf>開啟並登錄捷徑。
+<string>以鍵盤模式登錄
+<string>不論遊玩時使用設備為何，一律以鍵盤模式<lf>開啟並登錄捷徑。
+<string>技能效果的通知顯示類型
+<string>設定技能、旋律與響玉等效果發動及結束的通知顯示類型。
+<string>浮動文字顯示
+<string>以浮動文字中顯示。
+<string>聊天顯示
+<string>在聊天中顯示。
+<string>不顯示
+<string>不顯示。
+<string>介面設定
+<string>調整介面的相關設定。
+<string>小地圖設定
+<string>調整小地圖的相關設定。
+<string>原野地圖設定
+<string>調整原野地圖的相關設定。
+<string>字幕設定
+<string>調整字幕的相關設定。
+<string>角色顯示設定
+<string>調整獵人、編輯者與其他玩家角色等的顯示相關設定。
+<string>支援獵人設定
+<string>調整支援獵人的相關設定。
+<string>教學設定
+<string>調整教學的相關設定。
+<string>聊天設定
+<string>調整聊天的相關設定。
+<string>多人遊玩設定
+<string>調整多人遊玩的相關設定。
+<string>其他設定
+<string>調整其他設定。
+<string>選單操作設定
+<string>調整選單操作的相關設定。
+<string>獵人操作設定
+<string>調整獵人操作的相關設定。
+<string>弩槍操作設定
+<string>調整弩槍操作的相關設定。
+<string>鷺鷹龍操作設定
+<string>調整鷺鷹龍操作的相關設定。
+<string>道具快捷欄設定
+<string>調整道具快捷欄操作的相關設定。
+<string>自訂捷徑設定
+<string>調整自訂捷徑操作的相關設定。
+<string><PLATMSG MsgGUI030100_MR_16_CATEGORY>
+<string>控制器設定
+<string><PLATMSG MsgGUI030100_MR_16_01_CATEGORY>
+<string>調整控制器操作的相關設定。
+<string>鍵盤/滑鼠設定
+<string>調整鍵盤/滑鼠操作的相關設定。
+<string>視角敏感度設定
+<string>調整視角敏感度的相關設定。
+<string>視角操作反轉設定
+<string>調整視角操作反轉的相關設定。
+<string>視角校正設定
+<string>調整視角校正的相關設定。
+<string>目標視角設定
+<string>調整目標視角的相關設定。
+<string>其他視角設定
+<string>調整其他視角相關設定。
+<string>視角速度設定
+<string>調整視角速度的相關設定。
+<string>隨從艾路語音設定
+<string>調整隨從艾路語音的相關設定。
+<string>非活動狀態下的播放設定
+<string>調整非活動狀態下音效播放的相關設定。
+<string><PLATMSG MsgGUI030100_MR_29_CATEGORY>
+<string>陀螺儀設定
+<string><PLATMSG MsgGUI030100_MR_29_01_CATEGORY>
+<string>設定以陀螺儀操作視角的功能。
+<string>浮動文字顯示
+<string>關閉當前展開的項目
+<string>關閉已展開項目
+<string>關閉所有已展開項目
+<string>打開項目
+<string>打開所有項目
+<string>大幅向下移動
+<string>大幅向上移動
+<string>重置選擇中類別內所有項目至初始設定
+<string>重置{0}至初始設定
+<string>確定要將目前選擇的類別的所有項目恢復至初始設定嗎？
+<string>確定要將目前顯示的{0}的所有項目<lf>恢復至初始設定嗎？
+<string>任務計時器顯示位置
+<string>變更任務計時器的顯示位置。
+<string>於任務/使命目標顯示
+<string>與畫面右方的任務/使命目標一同顯示。
+<string>於體力計量表旁顯示
+<string>於體力計量表左方橫向顯示。<lf><COLOR preset="TXT_Accent">（與系列前作相同）</COLOR>
+<string>體力與耐力計量表顯示類型
+<string>設定體力與耐力計量表的顯示類型。
+<string>類型1
+<string>以動態效果顯示體力與耐力計量表。
+<string>類型2
+<string>不以動態效果顯示體力與耐力計量表。
+<string>增威計量表顯示設定
+<string>設定角色的增威計量表的顯示模式。
+<string>恆常顯示
+<string>恆常顯示增威計量表。
+<string>不恆常顯示（最小化）
+<string>以最小化狀態顯示增威計量表，並因應情況<lf>自動展開。
+<string>體力計量表/時鐘
+<string>目標導引/時鐘
+<string>切換武器的通知顯示類型
+<string>設定切換武器時的通知顯示類型。
+<string>浮動文字顯示
+<string>以浮動文字中顯示。
+<string>聊天顯示
+<string>在聊天中顯示。
+<string>不顯示
+<string>不顯示。
+<string>XeSS FG
+<string>啟用畫格生成技術，提升幀率。使用此功能時，<lf>幀率可能會超過顯示設定裡「幀率」設定的<lf>上限值。
+<string>NVIDIA DLSS Dynamic
+<string>啟用此功能後，將配合顯示器的更新率，<lf>自動調整所需的畫格生成數並生成畫格。<lf><COLOR preset="TXT_Accent">（僅可於使用NVIDIA GeForce RTX50系列或以上的<lf>顯示卡時啟用此設定。）</COLOR>
+<string>NVIDIA DLSS 5x
+<string>NVIDIA DLSS 6x
+<string>AMD Radeon Anti-Lag 2
+<string>設定是否使用降低系統延遲，提升遊戲反應速度的功能。<lf><COLOR preset="TXT_Accent">（僅可於使用支援的顯示卡時啟用此設定）</COLOR>
+<string>啟用
+<string>使用AMD Radeon Anti-Lag 2。<lf><COLOR preset="TXT_Accent">（使用支援顯示卡，且「圖形」的「畫格生成」<lf>　設為AMD FSR時，將自動套用此設定）</COLOR>
+<string>停用
+<string>不使用AMD Radeon Anti-Lag 2。<lf><COLOR preset="TXT_Accent">（如環境不支援，將自動套用此設定）</COLOR>
+<string>Intel Xe Low Latency
+<string>設定是否使用降低系統延遲的功能，提升遊戲反應速度。
+<string>啟用
+<string>使用Intel Xe Low Latency。<lf><COLOR preset="TXT_Accent">（當「圖形」的「畫格生成」設為Intel XeSS時，<lf>　將自動套用此設定）</COLOR>
+<string>停用
+<string>不使用Intel Xe Low Latency。
+<string>DLSS Super Resolution預設組合
+<string>變更運行DLSS的內部預設組合設定。
+<string>預設
+<string>使用DLSS4第一代Transformer模型。
+<string>DLSS4.5預設組合M
+<string>使用DLSS4.5第二代Transformer模型。使用<lf>RTX20系列或30系列的顯示卡時，效能可能<lf>會較差。
+<string>DLSS4.5預設組合L
+<string>使用DLSS4.5第二代Transformer模型。<lf>由於此設定專門強化從超低解析度的輸出，<lf>建議採用以下設定：<lf>・解析度：4K或以上<lf>・升頻模式：極高效能<lf><lf>使用RTX20系列或30系列的顯示卡時，效能<lf>可能會較差。
+<string>只在原野上顯示
+<string>獵人、隨從艾路或支援獵人發動技能或道具效果<lf>期間，於其身體顯示發光視覺效果。<lf><COLOR preset="TXT_Accent">（在據點時不顯示）</COLOR>
+<string>恆常顯示
+<string>不論位於原野或據點，獵人、隨從艾路或支援獵人<lf>發動技能或道具效果期間，均於其身體顯示發光<lf>視覺效果。<lf><COLOR preset="TXT_Accent">（部分效果在據點時不顯示）</COLOR>
+<string>類型1
+<string>將魔物設為目標時，視角將鎖定對象，並持續追蹤。<lf>按<ICON PL_CAMERA_LOCK_CHANGE>會解除鎖定。
+<string>類型2
+<string>類型3
+<string>將魔物設為目標時，視角將鎖定對象，並持續追蹤。<lf>長按<ICON PL_CAMERA_LOCK_CHANGE>會解除鎖定。
+<string>目標視角的聚焦點
+<string>設定重置目標視角後面向魔物時，視角將聚焦於<lf>魔物身體何處。
+<string>類型1
+<string>聚焦於最接近角色的魔物部位。
+<string>類型2
+<string>無視魔物各部位，僅聚焦於魔物中心。
+<string>特定武器的迴避指令輸入設定
+<string>設定使用太刀、狩獵笛或操蟲棍並按<ICON PL_DODGE>時，系統<lf>是否識別對應的組合指令。
+<string>類型1
+<string>使用太刀、狩獵笛或操蟲棍時，按<ICON PL_DODGE>後至實際使出<lf>迴避動作期間，系統會識別同時按下的指令。<lf><COLOR preset="TXT_Accent">（如想要在按<ICON PL_DODGE>後馬上迴避，建議使用類型2）</COLOR>
+<string>類型2
+<string>按<ICON PL_DODGE>後會馬上使出迴避動作，使用太刀、狩獵笛或<lf>操蟲棍時，系統在上述期間不可識別同時按下的<lf>指令。
+<string>遠
+<string>不論遠近，植物均會搖曳。
+<string>近
+<string>只有較近的植物會搖曳。
+<string><COLOR preset="TXT_Danger">在公開測試版無法選擇此項目。</COLOR>
+<string><INPUTMSG MsgGUI030100_MR_078_01>
+<string><REF MsgGUI030100_01_22_00_HELP>
+<string>放開推動的<ICON UI_SHORTCUT_RING_MOUSE_RELEASE>來確定使用的道具。
+<string><INPUTMSG MsgGUI030100_MR_078_02>
+<string><REF MsgGUI030100_01_22_01_HELP>
+<string>按<ICON UI_SHORTCUT_RING_MOUSE_CLICK>來確定使用的道具。
+<string><INPUTMSG MsgGUI030100_MR_079_INPUT_00>
+<string><ICON UI_CHAT_LOG_OPEN>
+<string><ICON UI_START_MENU_OPEN>
+<string><INPUTMSG MsgGUI030100_MR_080_INPUT_00>
+<string><ICON PAD PL_DUMMY_MOVE>
+<string><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>

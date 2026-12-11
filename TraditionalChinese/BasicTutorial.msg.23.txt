@@ -82,12 +82,6 @@
 <string><REF Item_IT_155>
 <string><REF Item_IT_EXP_155>
 <string>
-<string><REF Item_IT_813>
-<string><REF Item_IT_EXP_813>
-<string>
-<string><REF Item_IT_814>
-<string><REF Item_IT_EXP_814>
-<string>
 <string><REF Item_IT_189>
 <string><REF Item_IT_EXP_189>
 <string>
@@ -132,9 +126,6 @@
 <string>
 <string><REF Item_IT_469>
 <string><REF Item_IT_EXP_469>
-<string>
-<string><REF Item_IT_820>
-<string>從巨戟龍身體表面獲得後，就能裝填到投射<lf>器再發射。<lf><lf>以<ICON merge="PL_SLINGER_SHOOT,HOLD_ON">積蓄能量再發射，就能造成巨大<lf>傷害。<lf><lf>如在策騎鷺鷹龍期間積蓄能量，解除投射器<lf>瞄準就能中止積蓄。<lf><lf>裝備單手劍並拔刀期間不能積蓄能量。
 <string>
 <string><REF Item_IT_182>
 <string><REF Item_IT_EXP_182>
@@ -312,9 +303,6 @@
 <string><ICON ST_MEAL_UP>餐點效果
 <string>餐點效果發動的狀態。<lf><lf>主要發動方法：<lf>・用餐
 <string>
-<string><ICON ST_POISON><REF RefStatus_0008_002_02>
-<string>毒值累積至一定量後會發作，體力會隨時間<lf>經過而減少。<lf><lf>主要解除方法：<lf>・使用<REF Item_IT_4>或<REF Item_IT_174><lf>・等候至狀態解除
-<string>
 <string><ICON ST_PARALYSIS><REF RefStatus_0008_002_03>
 <string><INPUTMSG MsgGUI600200_00_020>
 <string><INPUTMSG MsgGUI600200_00_020_01>
@@ -333,7 +321,7 @@
 <string><ICON ST_STUN>閃光昏厥
 <string><INPUTMSG MsgGUI600200_00_022>
 <string><INPUTMSG MsgGUI600200_00_022_01>
-<string><ICON ST_STRING>繩束縛
+<string><ICON ST_STRING_SMALL>繩束縛狀態【小】/<ICON ST_STRING>繩束縛狀態【大】
 <string><INPUTMSG MsgGUI600200_00_023>
 <string><INPUTMSG MsgGUI600200_00_023_01>
 <string><ICON ST_ICE_RESTRAINT>凍結異常
@@ -381,9 +369,6 @@
 <string>炎熱
 <string>在特定地區中，體力隨時間經過而減少的<lf>狀態。<lf><lf>主要解除方法：<lf>・使用<REF Item_IT_166><lf>・利用<REF EnemyText_NAME_EM5005_10_0>
 <string>
-<string><ICON ST_COLABO01_00>最大HP減少
-<string>體力上限暫時下降的狀態。狀態異常的<lf>累積數增加，體力上限就會進一步下降。<lf><lf>主要解除方法：<lf>・在仇恨未集中在自身（自身未被紅線<lf>　標示）的狀態下等候一定時間
-<string>
 <string>收刀狀態
 <string><INPUTMSG MsgGUI600200_00_025>
 <string><INPUTMSG MsgGUI600200_00_025_01>
@@ -407,12 +392,6 @@
 <string>
 <string><REF Item_IT_21>
 <string>砥石是獵人隨身攜帶的<REF RefItem_0023_06>，可以用來<lf>恢復耗損的<REF RefStatus_0003_005>。<lf><lf>以自訂捷徑使用砥石，更可以在拔刀後磨刀。
-<string>
-<string>裝備技能「<REF SkillCommon_1160639488>」
-<string>此技能可延長武器的銳利度計量表。<lf>延長後的<REF RefStatus_0003_005>顏色因武器而異。<lf><lf>銳利度計量表的延長部分會預先顯示在<lf>狀態內的銳利度計量表中。
-<string>
-<string>裝備技能「<REF SkillCommon_1500129152>」
-<string>使用<REF Item_IT_21>時發動的技能。發動後的<lf>一定時間內不會消耗<REF RefStatus_0003_005>。
 <string>
 <string>集中模式
 <string>集中模式是什麼？
@@ -450,18 +429,6 @@
 <string><REF RefMenu_110_14>
 <string><REF Item_IT_161>
 <string>裝備後可在一段時間內隱身，躲避魔物。<lf>一旦攻擊或受傷害，隱身效果會立即消失。<lf><lf>隱身衣裝與其他<REF RefMenu_110_14>不同，獵人會一直<lf>攜帶在身上。
-<string>
-<string><REF Item_IT_626>
-<string>消除受到傷害時的反應，並獲得<REF MusicSkillDataText_Wp05_33>、<lf>聽覺保護和<REF MusicSkillDataText_Wp05_30>效果，亦會減少所受<lf>傷害。<lf><lf>另外，受到攻擊時，效果時間會縮短。
-<string>
-<string><REF Item_IT_627>
-<string>體力會緩緩回復。受到攻擊後一段時間內<lf>若沒有再次受傷，回復速度就會上升。<lf><lf>攻擊魔物時也會緩緩回復體力。
-<string>
-<string><REF Item_IT_628>
-<string>抓準時機迴避魔物的攻擊，就會發動特殊<lf>迴避動作，躲開攻擊不受傷害。<lf><lf>發動此特殊迴避動作後，攻擊力將暫時<lf>上升。
-<string>
-<string><REF Item_IT_629>
-<string><REF HunterActiveSkill_5>
 <string>
 <string>狩獵魔物的訣竅
 <string>騎乘狀態
@@ -537,114 +504,4 @@
 <string>束縛魔物
 <string>
 <string>以<REF Item_IT_181>命中
-<string>
-<string>狂龍化是什麼
-<string>魔物感染狂龍病毒後變得凶暴的狀態稱為<lf>「狂龍化」。<lf><lf>狂龍化魔物的特徵是不會為睡眠或捕食等<lf>需求而自主移動，並比一般個體更兇殘。<lf><lf>此外，由於受到狂龍症影響，牠們的壽命<lf>比一般個體短，體力也比較少。
-<string>
-<string>護龍是什麼
-<string>以古代文明人工製作的造龍種。牠們沒有<lf>生殖能力，也不會捕食，並以龍乳為能量<lf>來源。<lf><lf>護龍的生命力比普通魔物更強，能透過吸收<lf>龍乳後獲得的能量修復身上的傷口。牠們會<lf>出於本能自我保衛，因此對可獲得能量的地<lf>點相當執著，並會攻擊入侵者。
-<string>
-<string>歷戰個體是什麼
-<string>在無數戰鬥中存活下來的個體。與一般個體<lf>相比，體力及攻擊力都大幅提升，是非常強<lf>大的魔物。<lf><lf>另外，可能是受到過去戰鬥的影響，牠們與<lf>一般個體不同，身體各部位從一開始就帶有<lf>稱為「歷戰傷口」的傷口。
-<string>
-<string>歷戰傷口是什麼
-<string>歷戰個體經歷無數戰鬥時，在身體各部位<lf>留下的傷口。<lf><lf>歷戰個體與一般個體不同，出現時身上就有<lf>許多這種傷口。只要加以攻擊，傷口會漸漸<lf>裂開，帶來留下大傷口的機會。
-<string>
-<string>屍體變化
-<string>魔物的屍體會在一定時間後變成腐壞屍體。<lf>不同狀態下可剝取的素材也會有所變化。<lf><lf>小型魔物的腐壞屍體可能會變成<REF Gimmick_NAME_1176528640>或<lf><REF Item_IT_270>，採集就可以獲得相應素材。<lf>此外，護龍也可能變成結晶化屍體，<lf>可剝取的素材亦會改變。
-<string>
-<string>在水中狩獵
-<string>在水中狩獵
-<string>在水中狩獵海龍時能採取與陸地上不同的<lf>行動，例如朝上下方移動，還有抓牢海龍<lf>身體等等。
-<string>
-<string>移動
-<string><INPUTMSG MsgGUI600200_00_048>
-<string><INPUTMSG MsgGUI600200_00_046>
-<string>
-<string><REF ActionGuideDataNameTextCommon_24512>
-<string><INPUTMSG MsgGUI600200_00_047>
-<string><INPUTMSG MsgGUI600200_00_049>
-<string>
-<string><REF ActionGuideDataNameTextCommon_12267>
-<string>抓牢時<ICON PL_BT_RIDE_ATTACK_WP>
-<string>以裝備的武器攻擊。<lf><lf>雖然威力十足，但會在攻擊後解除<lf>抓牢狀態。
-<string>
-<string><REF ActionGuideDataNameTextCommon_11718>
-<string>抓牢時<ICON PL_BT_RIDE_ATTACK_S><REF RefGeneral_0001_006><ICON PL_BT_RIDE_ATTACK_L>
-<string>在抓牢狀態下以小刀砍擊。<lf><lf>雖然威力比裝備的<REF ActionGuideDataNameTextCommon_12267>低，但能容易造成<lf>創傷，有時還會出現掉落物。<lf><lf>此外，攻擊後會繼續維持抓牢狀態，因此能<lf>連續攻擊。
-<string>
-<string><REF ActionGuideDataNameTextCommon_18139>
-<string>抓牢時<ICON PL_DODGE><REF RefGeneral_0001_006><ICON PL_BT_RIDE_CANCEL>
-<string>脫離抓牢海龍的狀態。
-<string>
-<string><REF TutorialCategory_CATEGORY_30105>
-<string>豪鬼是誰
-<string>不斷格鬥的修羅，為精進拳法而身攜<lf>殺意波動。
-<string>
-<string>豪鬼的能力
-<string>豪鬼的動作攻擊力會隨裝備的主武器變化。<lf><lf>此外，裝備整套防具時，攻擊力會較使用<lf>外觀裝備時高，動力衝擊更會帶抵消效果。<lf>輔助連段亦會有昏厥等追加效果。
-<string>
-<string><REF ActionGuideDataNameTextCommon_24360>
-<string>收刀時<ICON PL_ITEM>
-<string>從道具快捷欄選擇「<REF Item_IT_782>」後<lf>使用的攻擊。<lf><lf>按一次<ICON PL_ITEM>後，再按<ICON PL_ITEM>就可繼續使出<lf>輔助連段1，最多可連至三段。<lf><lf>此外，連段中改按<ICON PL_BT_RIDE_ATTACK_L>可使出<REF ActionGuideDataNameTextCommon_26652>，<lf>按<ICON PL_BT_RIDE_ATTACK_S>則可使出<REF ActionGuideDataNameTextCommon_14220>。
-<string>
-<string><REF ActionGuideDataNameTextCommon_26652>
-<string><REF ActionGuideDataNameTextCommon_24360>時<ICON PL_BT_RIDE_ATTACK_L>
-<string>可從<REF ActionGuideDataNameTextCommon_24360>衍生的攻擊。<lf><lf>在<REF ActionGuideDataNameTextCommon_24360>後按<ICON PL_BT_RIDE_ATTACK_L>，再<ICON PL_BT_RIDE_ATTACK_L>便可繼續使出<lf><REF ActionGuideDataNameTextCommon_26652>，最多可連至三段。<lf><lf>連段中改按<ICON PL_BT_RIDE_ATTACK_S>也可使出<REF ActionGuideDataNameTextCommon_14220>。<lf><lf>*使用鍵盤時，操作與小刀重攻擊相同。
-<string>
-<string><REF ActionGuideDataNameTextCommon_14220>
-<string><REF ActionGuideDataNameTextCommon_24360>時<ICON PL_BT_RIDE_ATTACK_S>
-<string>可從<REF ActionGuideDataNameTextCommon_24360>和<REF ActionGuideDataNameTextCommon_26652>衍生的攻擊。<lf><lf>在各個輔助連段後按<ICON PL_BT_RIDE_ATTACK_S>，再按<ICON PL_BT_RIDE_ATTACK_S>便可<lf>繼續使出<REF ActionGuideDataNameTextCommon_14220>，最多可連至三段。<lf><lf>*使用鍵盤時，操作與小刀輕攻擊相同。
-<string>
-<string>動力衝擊
-<string>收刀時<ICON PL_ITEM>
-<string>從道具快捷欄選擇「<REF Item_IT_784>」，<lf>或在輔助連段中<ICON PL_AIM><ICON PLUS><ICON PL_ATTACK_SP_B>就可使出，<lf>但只可於<REF ActionGuideDataNameTextCommon_4962>全滿時使用。<lf><lf>擊中魔物的傷口或弱點後便會衍生至<lf><REF ActionGuideDataNameTextCommon_2219>。此外，裝備豪鬼的整套防具時<lf>使用的動力衝擊會帶有抵消效果。<lf><lf>衍生至<REF ActionGuideDataNameTextCommon_2219>或發動連消帶打時將會<lf>消耗<REF ActionGuideDataNameTextCommon_4962>。
-<string>
-<string><REF ActionGuideDataNameTextCommon_2219>
-<string>在一瞬間使出無數打擊的奧義。此攻擊對<lf>魔物的傷口和弱點效果絕佳。<lf><lf>此外，好像還有其他使出這招的方法……
-<string>
-<string><REF ActionGuideDataNameTextCommon_4962>
-<string>隨時間經過累積的計量表。只有在計量表<lf>全滿時才可使用動力衝擊。<lf><lf>裝備豪鬼的整套防具下使出動力衝擊而發動<lf>連消帶打時，或是衍生至<REF ActionGuideDataNameTextCommon_2219>時都會消耗<lf>此計量表。
-<string>
-<string><REF Gesture_NAME_31>
-<string>向上跳躍出拳的攻擊動作。<lf><lf>在各個輔助連段的最終招式後使出的話，<lf>會衍生為強化版的<REF ActionGuideDataNameTextCommon_28399>。登錄於自訂<lf>捷徑就可方便使用。<lf><lf>此外，好像還有其他使出這招的方法……
-<string>
-<string><REF ActionGuideDataNameTextCommon_5188>
-<string>收刀時<INPUTMSG MsgGUI600200_00_031>
-<string><INPUTMSG MsgGUI600200_00_045>
-<string>
-<string>《FFXIV》特別合作
-<string>繪靈法師是什麼
-<string>「<REF ActionGuideDataNameTextCommon_24467>」是由流浪畫家所創造的魔法。<lf>他們將魔杖換成畫筆，用魔力代替顏料，畫<lf>出想像中的事物，改變虛實──據說只要能<lf>讓此魔法登峰造極，連不存在的野獸、武器<lf>及環境都能化為現實。<lf><lf>對身為<REF ActionGuideDataNameTextCommon_24467>好手的繪靈法師而言，最重<lf>要的並不是繪畫能力，而是操控魔力的才能<lf>與在心中描繪未來的想像力。
-<string>
-<string><REF ActionGuideDataNameTextCommon_24467>
-<string>收刀時<ICON PL_ITEM>
-<string>從道具快捷欄選擇後使用的魔法。<lf><lf>首次使用時，會描繪出莫古利的絨球<lf>並使其化為實體。<lf><lf>第二次使用時，會描繪出莫古利的翅膀<lf>並使其化為實體。<lf><lf>第三次使用時，會組合描繪出來的絨球<lf>與翅膀，使其化為實體的莫古利，並施<lf>放強力的魔法攻擊。
-<string>
-<string><REF ActionGuideDataNameTextCommon_29752>
-<string>
-<string><REF ActionGuideDataNameTextCommon_6613>
-<string>
-<string><REF ActionGuideDataNameTextCommon_3529>
-<string>
-<string>暗黑騎士是什麼
-<string>為了守護被捨棄之人，為了伸張未能實現的<lf>正義，他們不惜打破禁忌。他們會為了信念<lf>而背負罪孽，馴服內心的黑暗……人們稱他<lf>們為「暗黑騎士」。<lf><lf>他們絕不會高舉盾牌，因為騎士的盾牌上畫<lf>有象徵權力的紋章。他們只會將大劍對準黑<lf>暗，默默砥礪前行。
-<string>
-<string><REF ActionGuideDataNameTextCommon_3530>
-<string>收刀時<ICON PL_ITEM>
-<string>只有發動指定防具的系列技能「至黑之夜」<lf>時才可使用這個動作。從道具快捷欄選擇並<lf>使用時，就會消耗一定體力來展開阻擋各種<lf>攻擊的護盾。<lf><lf>展開護盾時按<ICON PL_BT_RIDE_ATTACK_L>，或經過一定時間後解除<lf>護盾時，會自動發動「<REF ActionGuideDataNameTextCommon_162>」。如果護盾<lf>遭到破壞，就會將體力轉換為紅色，並發動<lf>強力的「<REF ActionGuideDataNameTextCommon_31664>」。<lf><lf>此外，只要登錄至自訂捷徑，就可在拔刀<lf>狀態下使用此動作。
-<string>
-<string><REF ActionGuideDataNameTextCommon_162>
-<string><REF ActionGuideDataNameTextCommon_3530>時<ICON PL_BT_RIDE_ATTACK_L>
-<string>
-<string><REF ActionGuideDataNameTextCommon_31664>
-<string>
-<string><ICON ST_COLABO01_01>不死救贖
-<string>發動「<REF ActionGuideDataNameTextCommon_31664>」時獲得的強化狀態。<lf><lf>狀態期間，即使受到攻擊，體力計量表的<lf>紅色部分也不會減少，並大幅提升防禦力。<lf>此外，攻擊不斷命中魔物時，還會回復少量<lf>體力。<lf>（回復量依武器種類而不同）
-<string>
-<string><ICON ST_COLABO01_03>共鳴：近
-<string>發動指定防具的系列技能「歐米茄共鳴」，<lf>並接近其他獵人至一定距離，就會獲得<lf>強化，提升自己的會心率。
-<string>
-<string><ICON ST_COLABO01_04>共鳴：遠
-<string>發動指定防具的系列技能「歐米茄共鳴」，<lf>並遠離其他獵人至一定距離，就會獲得<lf>強化，提升自己的攻擊力。
 <string>

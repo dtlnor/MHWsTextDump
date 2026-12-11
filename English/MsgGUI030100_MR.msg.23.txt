@@ -1,0 +1,380 @@
+﻿<string>Item Claiming Cursor Position
+<string>Adjusts the default cursor position when claiming items<lf>on the quest results or bounty rewards screens.
+<string>Type 1
+<string>Positions the cursor on items by default.
+<string>Type 2
+<string><PLATMSG MsgGUI030100_MR_001_01_Help>
+<string>Positions the cursor to receive all items by default.
+<string>Auto-skip Recurring Cutscenes
+<string>Selects whether or not to skip recurring cutscenes<lf>such as when you forge equipment or eat meals.
+<string>Off
+<string>Does not automatically skip recurring cutscenes.
+<string>On
+<string>Automatically skips recurring cutscenes.
+<string>Next Targeted Monster
+<string>Adjusts which monster is targeted next<lf>by pressing <ICON PL_CAMERA_LOCK_CHANGE> after manually removing<lf>a target by holding <ICON PL_CAMERA_LOCK_CHANGE> or using <ICON PL_DUMMY_CAMERA>.
+<string>Type 1
+<string>When multiple quest targets are present,<lf>selects the monster you untargeted as<lf>the next target.
+<string>Type 2
+<string>When multiple quest targets are present,<lf>selects the closest monster to you as<lf>the next target.
+<string>Boost Gauge
+<string>Seikret Auto-glide
+<string>Determines whether your Seikret will automatically glide<lf>when entering an updraft.
+<string>On
+<string>Your Seikret automatically glides when entering<lf>an updraft.
+<string>Off
+<string>Your Seikret, when controlling it manually, does not<lf>automatically glide when entering an updraft.
+<string>Seikret Supply Settings
+<string>Selects how to receive supply items.
+<string>Type 1
+<string><PLATMSG MsgGUI030100_MR_006_00_Help>
+<string><COLOR preset="TXT_Accent">Pressing</COLOR> the receive supply items button opens<lf>the supply screen. <COLOR preset="TXT_Accent">Holding</COLOR> the button makes<lf>you receive the items directly without opening<lf>the supply screen.
+<string>Type 2
+<string><PLATMSG MsgGUI030100_MR_006_01_Help>
+<string><COLOR preset="TXT_Accent">Holding</COLOR> the receive supply items button opens<lf>the supply screen. <COLOR preset="TXT_Accent">Pressing</COLOR> the button makes<lf>you receive the items directly without opening<lf>the supply screen.
+<string>Terrain-based Auto-glide
+<string>Determines whether your Seikret will automatically<lf>glide when jumping from certain kinds of terrain.
+<string>On
+<string>Your Seikret automatically glides when jumping down<lf>from elevated terrain.
+<string>Off
+<string>Your Seikret does not automatically glide, regardless<lf>of terrain.
+<string>Pendants of Other Players
+<string>Selects whether to display the pendants of other players<lf>while out in locales.<lf><COLOR preset="TXT_Accent">(This will not affect your hunter.)</COLOR>
+<string>Display
+<string>Displays the pendants of other players while out<lf>in locales.
+<string>Do Not Display
+<string>Does not display the pendants of other players while<lf>out in locales.
+<string>Gunner Gauge Display
+<string>Selects whether to display the light bowgun's<lf>Rapid Fire Gauge, the heavy bowgun's Ignition<lf>Gauge, or the bow's Trick Arrow Gauge.
+<string>Always Display
+<string>Always displays all gauges below the aiming reticle.
+<string>Do Not Display
+<string>Bow:<lf>Does not display the Trick Arrow Gauge below the reticle,<lf>only displays it above the Ammo/Coatings Bar.<lf><lf>Light/Heavy Bowgun:<lf>Does not display any gauges below the reticle,<lf>only displays them above the Ammo/Coatings Bar.<lf><COLOR preset="TXT_Accent">(During Ignition Mode and Rapid Fire Mode,<lf>the respective gauges will still display.)</COLOR>
+<string>Reload When Drawing Weapon
+<string>Determines whether to reload your bowgun when drawing<lf>it with <ICON RA PL_WEAPON_ON>.
+<string>Reload
+<string>Reloads your bowgun when drawing it with <ICON RA PL_WEAPON_ON>.
+<string>Do Not Reload
+<string>Does not reload your bowgun when drawing<lf>it with <ICON RA PL_WEAPON_ON>.
+<string>Cluster Bomb Controls
+<string>Adjusts the control method for the bowgun's Cluster Bombs.
+<string><INPUTMSG MsgGUI030100_MR_011_00>
+<string><ICON RA PL_AIM>
+<string><ICON RA PL_AIM_SHOOTING>
+<string><INPUTMSG MsgGUI030100_MR_011_00_Help>
+<string>Hold <ICON RA PL_AIM>: Ready fire
+<string>Hold <ICON RA PL_AIM_SHOOTING>: Ready fire
+<string><ICON RA merge="PL_ATTACK_SP,HOLD_ON">
+<string>Hold <ICON RA merge="PL_ATTACK_SP,HOLD_ON">: Ready fire
+<string>Seikret Weapon Switching
+<string>Adjusts weapon switching controls.
+<string>Type 1
+<string><PLATMSG MsgGUI030100_MR_012_00_Help>
+<string><COLOR preset="TXT_Accent">Pressing</COLOR> the Switch Weapon button mounts<lf>your Seikret and switches weapons.<lf><lf><COLOR preset="TXT_Accent">Holding</COLOR> the Switch Weapon button switches<lf>weapons without mounting your Seikret.
+<string>Type 2
+<string><PLATMSG MsgGUI030100_MR_012_01_Help>
+<string><COLOR preset="TXT_Accent">Pressing</COLOR> the Switch Weapon button switches<lf>weapons without mounting your Seikret.<lf><lf><COLOR preset="TXT_Accent">Holding</COLOR> the Switch Weapon button mounts<lf>your Seikret and switches weapons.
+<string>Type 3
+<string><PLATMSG MsgGUI030100_MR_012_02_Help>
+<string><COLOR preset="TXT_Accent">Pressing</COLOR> the Switch Weapon button mounts<lf>your Seikret and switches weapons.<lf><lf><COLOR preset="TXT_Accent">(Holding the button will do nothing.)</COLOR>
+<string>Type 4
+<string><PLATMSG MsgGUI030100_MR_012_03_Help>
+<string><COLOR preset="TXT_Accent">Pressing</COLOR> the Switch Weapon button switches<lf>weapons without mounting your Seikret.<lf><lf><COLOR preset="TXT_Accent">(Holding the button will do nothing.)</COLOR>
+<string>Accelerated Gliding Controls
+<string><PLATMSG MsgGUI030100_MR_013_Help>
+<string>Adjusts accelerated gliding controls.<lf><COLOR preset="TXT_Accent">(Controller)</COLOR>
+<string>Type 1
+<string>While gliding, holding <ICON PAD PL_PT_MAX_SPEED> or pressing <ICON PAD PL_PT_TOGGLE_DASH><lf>initiates accelerated gliding.
+<string>Type 2
+<string>While gliding, holding <ICON PAD PL_PT_MAX_SPEED>, pressing <ICON PAD PL_PT_TOGGLE_DASH>, or tilting <ICON PAD PL_DUMMY_MOVE><lf>in the direction your Seikret is facing initiates<lf>accelerated gliding.
+<string>Type 3
+<string>While gliding, tilting <ICON PAD PL_DUMMY_MOVE> in the direction your Seikret<lf>is facing initiates accelerated gliding.
+<string>Accelerated Gliding Controls
+<string>Adjusts accelerated gliding controls.<lf><COLOR preset="TXT_Accent">(Keyboard)</COLOR>
+<string>Type 1
+<string>While gliding, holding <ICON MKB PL_PT_MAX_SPEED> or using the Sprint<lf>(Press Once) key set under Seikret Controls<lf>in Keyboard Configuration initiates accelerated<lf>gliding.
+<string>Type 2
+<string>While gliding, holding <ICON MKB PL_PT_MAX_SPEED>, using the Sprint<lf>(Press Once) key set under Seikret Controls<lf>in Keyboard Configuration, or using <ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT><lf>in the direction your Seikret is facing initiates<lf>accelerated gliding.
+<string>Type 3
+<string>While gliding, using <ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT> in the direction<lf>your Seikret is facing initiates accelerated gliding.
+<string>Overcharge Controls
+<string>Adjusts the heavy bowgun's Overcharge and Reload All<lf>ammo controls.
+<string>Type 1
+<string><INPUTMSG MsgGUI030100_MR_015_00_Help>
+<string>Hold <ICON WP12 PL_ATTACK_00>: Reload All ammo<lf>Hold <ICON WP12 PL_AIM> + <ICON WP12 PL_ATTACK_00>: Overcharge
+<string>Hold <ICON WP12 PL_ATTACK_00>: Reload All ammo<lf>Hold <ICON WP12 PL_AIM_SHOOTING> + <ICON WP12 PL_ATTACK_00>: Overcharge
+<string>Type 2
+<string><INPUTMSG MsgGUI030100_MR_015_01_Help>
+<string>Hold <ICON WP12 PL_ATTACK_00>: Overcharge<lf>Hold <ICON WP12 PL_AIM> + <ICON WP12 PL_ATTACK_00>: Reload All ammo
+<string>Hold <ICON WP12 PL_ATTACK_00>: Overcharge<lf>Hold <ICON WP12 PL_AIM_SHOOTING> + <ICON WP12 PL_ATTACK_00>: Reload All ammo
+<string>Type 3
+<string><INPUTMSG MsgGUI030100_MR_015_02_Help>
+<string>Hold <ICON WP12 PL_ATTACK_00> or Hold <ICON WP12 PL_AIM> + <ICON WP12 PL_ATTACK_00>: Overcharge
+<string>Hold <ICON WP12 PL_ATTACK_00> or Hold <ICON WP12 PL_AIM_SHOOTING> + <ICON WP12 PL_ATTACK_00>: Overcharge
+<string>Hunter Friend Request Notifications
+<string>Adjusts preferences for Hunter Friend requests.<lf><COLOR preset="TXT_Accent">(Hunter Friend requests will be sent to the<lf>Notification List regardless of this setting.)</COLOR>
+<string>Always Display
+<string>Displays a notification when a Hunter Friend<lf>request is received.
+<string>Not During Quests
+<string>Displays a notification when a Hunter Friend<lf>request is received, but does not display<lf>notifications during quests.
+<string>Do Not Display
+<string>Does not display a notification when<lf>a Hunter Friend request is received.
+<string>Follow Notifications
+<string>Adjusts preferences for follow notifications.<lf><COLOR preset="TXT_Accent">(You will be followed regardless of this setting.)</COLOR>
+<string>Always Display
+<string>Displays a notification when a player follows you.
+<string>Not During Quests
+<string>Displays a notification when a player follows you,<lf>but does not display a notification during quests.
+<string>Do Not Display
+<string>Does not displays a notification when a player<lf>follows you.
+<string>Squad Invitation Notifications
+<string>Adjusts preferences for Squad Invitations.<lf><COLOR preset="TXT_Accent">(Squad Invitations will be sent to the<lf>Notification List regardless of this setting.)</COLOR>
+<string>Always Display
+<string>Displays a notification when you receive<lf>a Squad Invitation.
+<string>Not During Quests
+<string>Displays a notification when you receive<lf>a Squad Invitation, but does not display<lf>notifications during quests.
+<string>Do Not Display
+<string>Does not display a notification when<lf>you receive a Squad Invitation.
+<string>Squad Request Notifications
+<string>Adjusts preferences for Squad Requests.<lf><COLOR preset="TXT_Accent">(Squad requests will be sent to the Squad Management<lf>Applicant List regardless of this setting.)</COLOR>
+<string>Always Display
+<string>Displays a notification when you receive<lf>a request to join your squad.
+<string>Not During Quests
+<string>Displays a notification when you receive<lf>a request to join your squad, but does not<lf>display notifications during quests.
+<string>Do Not Display
+<string>Does not display a notification when you<lf>receive a request to join your squad.
+<string>Link Party Invite Notifications
+<string>Adjusts preferences for Link Party Invitations.<lf><COLOR preset="TXT_Accent">(Link Party Invitations will be sent to the<lf>Notification List regardless of this setting.)</COLOR>
+<string>Always Display
+<string>Displays a notification when you receive<lf>a Link Party Invitation.
+<string>Not During Quests
+<string>Displays a notification when you receive<lf>a Link Party Invitation, but does not display<lf>notifications during quests.
+<string>Do Not Display
+<string>Does not display a notification when<lf>you receive a Link Party Invitation.
+<string>Shared Loadout Notifications
+<string>Adjusts preferences for shared loadouts.<lf><COLOR preset="TXT_Accent">(Shared loadouts will still be sent to the<lf>Notification List regardless of this setting.)</COLOR>
+<string>Always Display
+<string>Displays a notification when someone<lf>shares a loadout with you.
+<string>Not During Quests
+<string>Displays a notification when someone shares<lf>a loadout with you, but notifications will not<lf>display during quests.
+<string>Do Not Display
+<string>Does not display a notification when someone<lf>shares a loadout with you.
+<string>Hunter Friend Requests
+<string>Adjusts whether to allow Hunter Friend requests.
+<string>Allow
+<string>Allows Hunter Friend requests.
+<string>Do Not Allow
+<string>Does not allow Hunter Friend requests.
+<string>Follows
+<string>Adjusts whether to allow follows.
+<string>Allow
+<string>Allows other players to follow you.
+<string>Do Not Allow
+<string>Does not allow other players to follow you.
+<string>Notifications Display
+<string>Allows you to configure notification<lf>display settings.
+<string>Shifts the health gauge, minimap, and other HUD elements<lf>toward the center of the screen. <COLOR preset="TXT_Accent"><lf>(Can only be used when the aspect ratio is set to ultrawide.)</COLOR>
+<string>Type 3
+<string>Displays eight radial menus, two per direction,<lf>allowing you to alternate between them with <INPUTMSG MsgGUI030100_INPUT_01>.
+<string>Camera Reset Control Type
+<string>Pressing <ICON PL_CAMERA_RESET> does not aim the camera<lf>at all, instead, instantly displays the<lf>Custom Radial Menu.
+<string>Custom Radial Menu Display Speed
+<string>Adjusts the speed at which the Custom Radial Menu<lf>is displayed after pressing <ICON PL_CAMERA_RESET>. Faster settings result<lf>in limited time to perform a camera reset.
+<string>Equip/Unequip Mantle Shortcut
+<string><INPUTMSG MsgGUI030100_MR_029_Help>
+<string>Adjusts the Equip/Unequip Mantle Shortcut activated<lf>when pressing <ICON PL_ITEM_SLIDER_OPEN> + <ICON PL_WP_ON_ACTIVE_SKILL>.<lf><COLOR preset="TXT_Accent">(Does not apply to Ghillie Mantle.)</COLOR>
+<string>Adjusts the Equip/Unequip Mantle Shortcut activated<lf>when pressing <ICON PL_WP_ON_ACTIVE_SKILL>.<lf><COLOR preset="TXT_Accent">(Does not apply to Ghillie Mantle.)</COLOR>
+<string>Type 1
+<string>Enables both equipping and unequipping.
+<string>Type 2
+<string>Only enables equipping.
+<string>Type 3
+<string>Only enables unequipping.
+<string>Type 4
+<string>Does not enable either equipping or unequipping.
+<string>Mode Switching While Aiming
+<string>Adjusts controls for switching to Rapid Fire Mode<lf>or Ignition Mode during Aim/Focus Mode.
+<string>Type 1
+<string>Pressing <ICON RA PL_ATTACK_01> switches modes during Aim/Focus Mode.
+<string>Type 2
+<string>Pressing <ICON RA PL_ATTACK_01> does not switch modes during<lf>Aim/Focus Mode.
+<string>Customize Radial Menu Mode
+<string>Adjusts whether the Radial Menu or Shortcuts Menu<lf>is displayed by default when opening Customize Radial<lf>Menu.
+<string>Use Device Settings
+<string>Defaults to the menu relative to the device being<lf>used for play.
+<string><PLATMSG MsgGUI030100_MR_032_01>
+<string>Controller Mode
+<string><PLATMSG MsgGUI030100_MR_032_01_Help>
+<string>Defaults to the Radial Menu when opening<lf>Customize Radial Menu regardless of the<lf>device being used.
+<string>Keyboard Mode
+<string>Defaults to the Shortcuts Menu when opening<lf>Customize Radial Menu regardless of the device<lf>being used.
+<string>Skill Effect Notification Type
+<string>Adjusts the notification display type for Skill, Melody,<lf>or Echo Bubble Effects upon activation and deactivation.
+<string>Display as Floating Text
+<string>Displays the notifications as floating text<lf>on the HUD.
+<string>Display in Chat
+<string>Displays the notifications in Chat.
+<string>Do Not Display
+<string>Does not display the notifications on the HUD<lf>or in the chat.
+<string>HUD
+<string>Allows you to configure HUD settings.
+<string>Minimap
+<string>Allows you to configure minimap settings.
+<string>Detailed Map
+<string>Allows you to configure detailed map settings.
+<string>Subtitles
+<string>Allows you to configure subtitle settings.
+<string>Character Display
+<string>Allows you to configure settings related<lf>to your hunter, handler, other players, etc.
+<string>Support Hunters
+<string>Allows you to configure Support Hunter settings.
+<string>Tutorials
+<string>Allows you to configure tutorial settings.
+<string>Chat
+<string>Allows you to configure chat settings.
+<string>Multiplayer
+<string>Allows you to configure multiplayer settings.
+<string>Miscellaneous
+<string>Allows you to configure miscellaneous settings.
+<string>Menu Controls
+<string>Allows you to adjust menu controls.
+<string>Hunter Controls
+<string>Allows you to adjust hunter controls.
+<string>Bowgun Controls
+<string>Allows you to adjust bowgun controls.
+<string>Seikret Controls
+<string>Allows you to adjust Seikret controls.
+<string>Item Bar Controls
+<string>Allows you to adjust Item Bar controls.
+<string>Custom Radial Menu Controls
+<string>Allows you to adjust Custom Radial Menu controls.
+<string><PLATMSG MsgGUI030100_MR_16_CATEGORY>
+<string>Controller Settings
+<string><PLATMSG MsgGUI030100_MR_16_01_CATEGORY>
+<string>Allows you to adjust controller settings.
+<string>Keyboard/Mouse
+<string>Allows you to adjust keyboard and mouse settings.
+<string>Camera Sensitivity
+<string>Allows you to adjust camera sensitivity settings.
+<string>Camera Inversion
+<string>Allows you to adjust camera inversion settings.
+<string>Camera Correction
+<string>Allows you to adjust camera correction settings.
+<string>Target Camera
+<string>Allows you to adjust target camera settings.
+<string>Miscellaneous Camera Settings
+<string>Allows you to adjust miscellaneous camera settings.
+<string>Camera Speed
+<string>Allows you to adjust camera speed settings.
+<string>Palico Language
+<string>Allows you to adjust Palico language settings.
+<string>Inactive Audio
+<string>Adjusts audio settings when the game window<lf>is inactive.
+<string><PLATMSG MsgGUI030100_MR_29_CATEGORY>
+<string>Gyroscope
+<string><PLATMSG MsgGUI030100_MR_29_01_CATEGORY>
+<string>Allows you to adjust gyro camera controls.
+<string>Floating Text
+<string>Collapse All Options
+<string>Close Section
+<string>Close All Open Sections
+<string>Expand Section
+<string>Expand All Sections
+<string>Quick Scroll Down
+<string>Quick Scroll Up
+<string>Reset Section to Default
+<string>Reset {0} to Default
+<string>Reset all options within the current<lf>section to their default settings?
+<string>Reset all options within {0}<lf>to their default settings?
+<string>Quest Timer Placement
+<string>Adjusts the placement of the Quest Timer.
+<string>Next to Objectives
+<string>Displays the Quest Timer next to the Objectives<lf>on the right side of the screen.
+<string>Next to Health Gauge
+<string>Displays the Quest Timer to the left of the Health<lf>Gauge, like in past entries of the series.
+<string>Health & Stamina Gauge Display
+<string>Adjusts how both the Health and Stamina Gauges<lf>display on the HUD.
+<string>Type 1
+<string>Fully displays the Hunter's Health and Stamina Gauges<lf>at all times.
+<string>Type 2
+<string>Displays minimized Health and Stamina Gauges<lf>by default. The gauges will expand to its full display<lf>in response to certain situations.
+<string>Boost Gauge Display
+<string>Adjusts display settings for the Boost Gauge.
+<string>Fixed
+<string>Fully displays the Hunter's Boost Gauge at all times.
+<string>Dynamic
+<string>Displays a minimized Boost Gauge by default.<lf>The gauge will expand to to its full display in<lf>response to certain situations.
+<string>Health Gauge/Clock
+<string>Objectives/Clock
+<string>Weapon Switch Notification Type
+<string>Adjusts the notification display type for switching weapons.
+<string>Display as Floating Text
+<string>Displays notifications as floating text on the HUD.
+<string>Display in Chat
+<string>Displays notifications in the Chat.
+<string>Do Not Display
+<string>Does not display notifications on the HUD or in the Chat.
+<string>XeSS FG
+<string>When enabled, improves frame rate.<lf>This setting may allow you to surpass<lf>the maximum frame rate set under<lf>the Display options.
+<string>NVIDIA DLSS Dynamic
+<string>Enabling this feature will dynamically adjust<lf>and generate the required number of frames<lf>to match the refresh rate of your display.<lf><COLOR preset="TXT_Accent">This setting is only available when using<lf>NVIDIA GeForce RTX 50 Series or higher<lf>graphics cards.</COLOR>
+<string>NVIDIA DLSS 5x
+<string>NVIDIA DLSS 6x
+<string>AMD Radeon Anti-Lag 2
+<string>Adjusts whether to increase game responsiveness<lf>and reduce system latency. <COLOR preset="TXT_Accent">(Only available on<lf>graphics cards that support this feature.)</COLOR>
+<string>Enable
+<string>Enables AMD Radeon Anti-Lag 2.<lf><COLOR preset="TXT_Accent">(This setting is automatically enabled if<lf>a supported graphics card is being used<lf>and AMD FSR is selected under Frame<lf>Generation in the Graphics Settings.)</COLOR>
+<string>Disable
+<string>Disables AMD Radeon Anti-Lag 2.<lf><COLOR preset="TXT_Accent">(AMD Radeon Anti-Lag 2 will be<lf>automatically disabled on<lf>unsupported devices.)</COLOR>
+<string>Intel Xe Low Latency
+<string>Adjusts whether to increase game responsiveness<lf>and reduce system latency.
+<string>Enable
+<string>Enables Intel Xe Low Latency.<lf><COLOR preset="TXT_Accent">(This setting is automatically enabled if<lf>Frame Generation is set to Intel XeSS.)</COLOR>
+<string>Disable
+<string>Disables Intel Xe Low Latency.
+<string>DLSS Super Resolution Presets
+<string>Adjusts internal presets for DLSS.
+<string>Default
+<string>Enables DLSS 4 first generation transformer model.
+<string>DLSS 4.5 Preset M
+<string>Enables DLSS 4.5 second generation transformer<lf>model. May reduce performance when using<lf>RTX 20 series or RTX 30 series graphics cards.
+<string>DLSS 4.5 Preset L
+<string>Enables DLSS 4.5 second generation transformer<lf>model. Because it specializes in super-low resolution<lf>output, the following settings are recommended:<lf>- Resolution: 4K or higher<lf>- Upscaling Mode: Ultra Performance<lf><lf>May reduce performance when using<lf>RTX 20 series or RTX 30 series graphics cards.
+<string>Display Only in Locales
+<string>Displays a glowing effect for the Hunter, Palico,<lf>and/or Support Hunters indicating that a skill<lf>or item is active.<lf><lf><COLOR preset="TXT_Accent">The effect does not display at base camps<lf>and other safe areas.</COLOR>
+<string>Show
+<string>Displays a glowing effect for the Hunter, Palico,<lf>and/or Support Hunters indicating that a skill<lf>or item is active, regardless of whether they<lf>are in a locale or at a Base Camp.<lf><lf><COLOR preset="TXT_Accent">The effect does not display at certain base<lf>camps and other safe areas.</COLOR>
+<string>Type 1
+<string>While targeting a monster, the camera<lf>remains locked onto it.<lf><lf>Press <ICON PL_CAMERA_LOCK_CHANGE> to release the lock-on.
+<string>Type 2
+<string>Type 3
+<string>While targeting a monster, the camera<lf>remains locked onto it.<lf><lf>Hold <ICON PL_CAMERA_LOCK_CHANGE> to release the lock-on.
+<string>Target Camera Focus Point
+<string>Sets which part of the monster the camera<lf>focuses on when resetting the Target Camera.
+<string>Type 1
+<string>Focuses on the part of the monster closest<lf>to the player.
+<string>Type 2
+<string>Focuses on the center of the monster,<lf>rather than individual parts.
+<string>Evasion Input Settings for Weapons
+<string>Determines which simultaneous input commands<lf>are prioritized with the long sword, hunting horn,<lf>and insect glaive.
+<string>Type 1
+<string>In the case of simultaneous inputs, prioritizes<lf>other commands over evades for the long sword,<lf>hunting horn, and insect glaive.<lf><lf><COLOR preset="TXT_Accent">(Type 2 is recommended if you want to evade<lf>immediately upon pressing <ICON PL_DODGE>.)</COLOR>
+<string>Type 2
+<string>In the case of simultaneous inputs, prioritizes<lf>evades over other commands for the long sword,<lf>hunting horn, and insect glaive.
+<string>Far
+<string>Enables grass and trees to sway at long distances.
+<string>Near
+<string>Enables grass and trees to sway only<lf>at close distances.
+<string><COLOR preset="TXT_Danger">Cannot be selected in the Beta Test.</COLOR>
+<string><INPUTMSG MsgGUI030100_MR_078_01>
+<string><REF MsgGUI030100_01_22_00_HELP>
+<string>Releasing <ICON UI_SHORTCUT_RING_MOUSE_RELEASE> selects items, Shoutouts, etc.
+<string><INPUTMSG MsgGUI030100_MR_078_02>
+<string><REF MsgGUI030100_01_22_01_HELP>
+<string>Clicking <ICON UI_SHORTCUT_RING_MOUSE_CLICK> selects items, Shoutouts, etc.
+<string><INPUTMSG MsgGUI030100_MR_079_INPUT_00>
+<string><ICON UI_CHAT_LOG_OPEN>
+<string><ICON UI_START_MENU_OPEN>
+<string><INPUTMSG MsgGUI030100_MR_080_INPUT_00>
+<string><ICON PAD PL_DUMMY_MOVE>
+<string><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>

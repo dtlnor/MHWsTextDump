@@ -9,11 +9,7 @@
 <string>¿Quieres devolver las asignaciones de teclas de<lf><COLOR preset="TXT_Accent">{0}</COLOR> a sus asignaciones predeterminadas?
 <string>¿Quieres devolver las asignaciones de teclas<lf>seleccionadas a su función por defecto?
 <string>Reinicia todas las opciones
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0035
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0036
 <string>Reinicia las opciones seleccionadas
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0038
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0039
 <string>Controles de cazador
 <string>Controles de armas
 <string>Controles de la eslinga
@@ -43,11 +39,11 @@
 <string>Desenvainar arma/ataque normal (<ICON PAD PL_ATTACK_00>)
 <string>Ataque especial (arma desenvainada) (<ICON PAD PL_ATTACK_01>)
 <string>Bloqueo/acción especial del arma (<ICON PAD PL_ATTACK_SP>)
-<string>Acciones simultáneas (<ICON PAD PL_ATTACK_00><ICON PLUS><ICON PAD PL_ATTACK_01>)
-<string>Acciones simultáneas (<ICON PAD PL_ATTACK_SP><ICON PLUS><ICON PAD PL_ATTACK_00>)
-<string>Acciones simultáneas (<ICON PAD PL_ATTACK_SP><ICON PLUS><ICON PAD PL_ATTACK_01>)
-<string>Acciones simultáneas (<ICON PAD PL_ATTACK_SP><ICON PLUS><ICON PAD PL_DODGE>)
-<string>Acciones simultáneas (<ICON PAD PL_ATTACK_SP><ICON PLUS><ICON PAD PL_ATTACK_00><ICON PLUS><ICON PAD PL_ATTACK_01>)
+<string>Acciones simultáneas (<ICON PAD PL_ATTACK_00>+<ICON PAD PL_ATTACK_01>)
+<string>Acciones simultáneas (<ICON PAD PL_ATTACK_SP>+<ICON PAD PL_ATTACK_00>)
+<string>Acciones simultáneas (<ICON PAD PL_ATTACK_SP>+<ICON PAD PL_ATTACK_01>)
+<string>Acciones simultáneas (<ICON PAD PL_ATTACK_SP>+<ICON PAD PL_DODGE>)
+<string>Acciones simultáneas (<ICON PAD PL_ATTACK_SP>+<ICON PAD PL_ATTACK_00>+<ICON PAD PL_ATTACK_01>)
 <string>Modo preciso/apuntar eslinga con arma envainada (mantener)
 <string>Modo preciso/apuntar eslinga con arma envainada (pulsar una vez)
 <string>Ataque preciso (en modo preciso) (<ICON PAD PL_ATTACK_SP_B>)
@@ -65,7 +61,6 @@
 <string>Llamar al Seikret (manual)/cambiar a manual en montura
 <string>Cambiar de arma
 <string>Esprint (pulsar una vez)
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0233
 <string>Acelerar (pulsar una vez)/esprint (mantener)
 <string>Reducir velocidad (pulsar una vez)/detenerse (mantener)
 <string>Desmontar del Seikret
@@ -127,7 +122,7 @@
 <string>Conjuntos de poses
 <string>Lista de miembros
 <string>Lista de chat de voz
-<string>Lista de invitaciones
+<string>Lista de notificaciones
 <string>Notificación de ausencia
 <string>Chat: Historial de interacción
 <string>Chat: Miembros de la sala
@@ -165,7 +160,7 @@
 <string>(Adicional) Apuntar arma/eslinga (pulsar una vez <ICON PAD PL_AIM>)
 <string>(Adicional) Apuntar arma/eslinga (mantener <ICON PAD PL_AIM>)
 <string>Ataque preciso (al apuntar/modo preciso) (<ICON PAD PL_ATTACK_SP_B>)
-<string>Bloqueo/acción especial del arma (<ICON PAD PL_ATTACK_00><ICON PLUS><ICON PAD PL_ATTACK_01>)
+<string>Bloqueo/acción especial del arma (<ICON PAD PL_ATTACK_00>+<ICON PAD PL_ATTACK_01>)
 <string>Cambiar modo
 <string>Envainar arma
 <string>Disparar munición de eslinga (al apuntar con la eslinga/arma)
@@ -185,7 +180,7 @@
 <string>Acercar vista
 <string>Alejar vista
 <string>Submenú
-<string>Gestionar sets
+<string>Sets
 <string>Cambiar columna
 <string>Mostrar filtro
 <string>Ordenar opciones/lista
@@ -231,10 +226,6 @@
 <string>Armas a distancia
 <string>Duplicar perfil
 <string>Eliminar perfil
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0807
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0808
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0810
-<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI010202_0811
 <string>¿Para qué tipo de arma quieres crear un perfil?<lf><COLOR preset="TXT_Accent">(Puedes crear un perfil para cada tipo de arma).</COLOR>
 <string>¿A qué perfil de tipo de arma quieres cambiar?<lf><COLOR preset="TXT_Accent">(Puedes crear un perfil para cada tipo de arma).</COLOR>
 <string>¿Para qué tipo de arma quieres duplicar el perfil <COLOR preset="TXT_Accent">{0}</COLOR>?<lf><COLOR preset="TXT_Accent">(Si el perfil ya se ha creado, se sobrescribirá. De lo contrario, se creará un nuevo perfil).</COLOR>

@@ -23,7 +23,7 @@
 <string>
 <string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON">, potem <ICON RELEASE> po naładowaniu
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string>Atak tnący w górę, który może<lf>przełamać ataki potwora.<lf><lf>Jeśli naładujesz Cięcie w górę<lf>i wypuścisz je dokładnie wtedy,<lf>gdy atakuje potwór, a atak<lf>odepchnie potwora, naciśnij <ICON WP00 PL_ATTACK_00>,<lf>aby wykonać po nim Cięcie<lf>po przekątnej.
+<string>Atak tnący w górę, który może<lf>przełamać ataki potwora.<lf><lf>Jeśli naładujesz Cięcie w górę<lf>i wypuścisz je dokładnie wtedy,<lf>gdy atakuje potwór, a atak<lf>odepchnie potwora, naciśnij <ICON WP00 PL_ATTACK_00>,<lf>aby wykonać po nim Cięcie<lf>po przekątnej.<lf><lf>Można go wykonać również gdy broń<lf>jest schowana, co pozwala na<lf>wyciąganie broni i bezpośrednie<lf>przejście do ładowania.
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
@@ -33,7 +33,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
 <string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>Szeroki atak, skuteczny przeciwko<lf>ranom. Uderzenie potwora w ranę<lf>lub jego słaby punkt umożliwi ci<lf>zadanie wielu obrażeń.<lf><lf>Naciśnij <ICON WP00 PL_ATTACK_SP_B> podczas ataku,<lf>aby go wcześniej zakończyć.
+<string>Szeroki atak, skuteczny przeciwko<lf>ranom. Uderzenie potwora w ranę<lf>lub jego słaby punkt umożliwi ci<lf>zadanie wielu obrażeń. Jeśli<lf>wykonasz ten ruch w powietrzu,<lf>będziesz ciąć w dół podczas opadania.<lf><lf>Naciśnij <ICON WP00 PL_ATTACK_SP_B> podczas ataku,<lf>aby go wcześniej zakończyć.<lf><lf>Gdy broń jest schowana, użyj<lf><ICON WP00 PL_AIM> + <ICON WP00 PL_ATTACK_SP_B> + <ICON WP00 PL_ATTACK_SP> + <ICON WP00 PL_ATTACK_00> + <ICON WP00 PL_ATTACK_01>, aby<lf>wykonać Skupione cięcie: przebicie.
 <string>
 <string>Kombinacja prawdziwych naładowanych cięć
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -75,7 +75,7 @@
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>Wykonuje podstawową kombinację.<lf><lf>Naciśnij <ICON WP03 PL_ATTACK_00> po: cięcie z góry, by wykonać<lf>cięcie z góry i ponownie <ICON WP03 PL_ATTACK_00>,<lf>by wykonać cięcie z półobrotem.<lf><lf>Wszystkie ataki są wzmocnione,<lf>kiedy pasek ducha jest czerwony.
+<string>Wykonuje podstawową kombinację.<lf><lf>Naciśnij <ICON WP03 PL_ATTACK_00>, by wykonać cięcie z góry I,<lf>ponownie aby wykonać cięcie z góry II,<lf>a potem <ICON WP03 PL_ATTACK_00>, by wykonać cięcie<lf>z półobrotem.<lf><lf>Wszystkie ataki są wzmocnione,<lf>kiedy pasek ducha jest czerwony.
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string>Naciśnij <ICON WP03 PL_ATTACK_01> po pchnięciu, by wykonać<lf>Cięcie w górę.
@@ -103,8 +103,8 @@
 <string>
 <string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE> po atakowaniu
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>Specjalna akcja chowająca twoją broń.<lf><lf>Po chowaniu specjalnym naciśnij <ICON WP03 PL_ATTACK_00>,<lf>by wykonać cięcie Iai, lub <ICON WP03 PL_ATTACK_SP>,<lf>by wykonać cięcie ducha Iai.<lf><lf>Trafienie cięciem Iai automatycznie<lf>napełnia pasek ducha przez krótki czas.<lf>Zgranie cięcia ducha Iai z atakiem potwora<lf>podniesie pasek ducha o jeden poziom.
-<string>
+<string><INPUTMSG MsgGUI600200_MR_010>
+<string>Trafienie cięciem Iai spowoduje,<lf>że pasek ducha będzie się przez krótki<lf>czas automatycznie napełniał.<lf>Zsynchronizowanie cięcia ducha Iai<lf>z atakiem potwora spowoduje wzrost<lf>paska ducha o jeden poziom. Jeśli cios<lf>zostanie wykonany w momencie, gdy<lf>pochwa miecza zamigocze, atak staje<lf>się silniejszy.
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
 <string>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>Podstawowa kombinacja do szybkiego<lf>wypełnienia paska ducha.
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>Kombinacja do podniesienia poziomu paska ducha
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string>Podstawowa kombinacja, która szybko<lf>podniesie poziom paska ducha.
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> podczas kroku w tył
-<string>Wykonanie naładowanego cięcia<lf>po kroku w tył pozwala ci wyskoczyć<lf>wysoko w powietrze. W powietrzu<lf>możesz łączyć atak z różnymi atakami<lf>powietrznymi, takimi jak cięcie<lf>z wyskoku lub spadające uderzenie.
+<string>Wykonanie naładowanego cięcia<lf>po kroku w tył pozwala ci wyskoczyć<lf>wysoko w powietrze. W powietrzu<lf>możesz łączyć atak z różnymi atakami<lf>powietrznymi, takimi jak cięcie<lf>powietrzne lub spadające uderzenie.<lf><lf>Po cięciu powietrznym naciśnij <ICON WP01 PL_ATTACK_00>,<lf>aby wykonać cięcie z wyskoku,<lf>lub <ICON WP01 PL_ATTACK_01>, aby wykonać spadające<lf>uderzenie.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string><ICON WP01 PL_ATTACK_00> Podczas skoku
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string><ICON WP01 PL_ATTACK_01> Podczas skoku
@@ -219,10 +219,10 @@
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
 <string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string>Możesz używać pewnych przedmiotów<lf>z dobytą bronią.
+<string>Możesz używać pewnych przedmiotów<lf>z dobytą bronią.<lf><lf>Podczas używania przedmiotu naciśnij<lf><ICON WP01 PL_ATTACK_00>, aby wykonać cięcie pokrywające<lf>ostrze. Pozwoli to na atakowanie<lf>podczas korzystania z przedmiotu.<lf><lf>Niektóre przedmioty pokrywają ostrze,<lf>zapewniając różne efekty w zależności<lf>od użytego przedmiotu.
 <string>
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>Pchnięcie, skuteczne przeciwko ranom.<lf>Po uderzeniu potwora w ranę lub jego<lf>słaby punkt naciśnij <ICON WP01 PL_ATTACK_00>,by wykonać<lf>szybki atak opadający, oraz <ICON WP01 PL_ATTACK_01>, by wykonać<lf>atak tarczą w górę.
+<string>Pchnięcie, skuteczne przeciwko ranom.<lf>Można je wykonać również w powietrzu.<lf><lf>Po uderzeniu potwora w ranę lub jego<lf>słaby punkt naciśnij <ICON WP01 PL_ATTACK_00>,by wykonać<lf>szybki atak opadający, oraz <ICON WP01 PL_ATTACK_01>,<lf>by wykonać atak tarczą w górę.
 <string>
 <string>Podstawowa kombinacja
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -273,13 +273,13 @@
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>Kombinacja naładowanych cięć
-<string>Naładowane cięcie można połączyć<lf>z następującymi atakami:<lf><lf>– Cięcie z wyskoku: ułatwia<lf>dosiadanie potworów.<lf>– Spadające uderzenie: ogłusza potwory.<lf>– Spadające pchnięcie: zadaje<lf>dużo obrażeń.
+<string>Naładowane cięcie można połączyć<lf>z następującymi atakami:<lf><lf>– Cięcie powietrzne: ułatwia<lf>dosiadanie potworów.<lf>– Spadające uderzenie: ogłusza<lf>potwory.<lf>– Spadające pchnięcie: zadaje dużo<lf>obrażeń.
 <string>
 <string>
 <string>Po trafieniu
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
@@ -402,11 +402,11 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>Bezlitosny miażdżący atak, który można<lf>powtórzyć za każdym razem, gdy trafi<lf>potwora.<lf><lf>Po trafieniu wielkim wybuchem po raz<lf>czwarty (wielki wybuch IV) można<lf>wykonać potężny kończący wielki wybuch.<lf><lf>Jeśli nie trafisz choć raz, kombinacja<lf>zostanie przerwana.
+<string>Bezlitosny miażdżący atak, który można<lf>powtórzyć.<lf><lf>Po trafieniu czterech uderzeń można<lf>wykonać potężny kończący wielki wybuch.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Przytrzymaj <ICON WP04 PL_ATTACK_SP>, by zużyć<lf>wytrzymałość i zgromadzić więcej mocy.<lf>Są trzy poziomy naładowania, które<lf>różnią się od siebie atakami.<lf><lf>Naciśnij <ICON WP04 PL_ATTACK_01>, by podczas<lf>ładowania wykonać Naładowany<lf>krok, co ci pozwoli unikać ataki<lf>bez straty ładowania.
+<string>Przytrzymaj <ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">, by zużyć<lf>wytrzymałość i zgromadzić więcej mocy.<lf>Są trzy poziomy naładowania, które<lf>różnią się od siebie atakami.<lf><lf>Naciśnij <ICON WP04 PL_ATTACK_01>, by podczas<lf>ładowania wykonać Naładowany<lf>krok, co ci pozwoli unikać ataki<lf>bez straty ładowania.
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
@@ -417,7 +417,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01> Na 3. poziomie naładowania
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>Gdy młot jest w pełni naładowany<lf>(poziom 3), możesz wykonać boskie<lf>natarcie. Jeśli wypuścisz ładunek<lf>wcześniej, wykonasz potężne<lf>naładowane natarcie, ale pełne<lf>naładowanie boskiego natarcia<lf>pozwoli ci wykonać potężne boskie<lf>natarcie: uderzenie.
+<string>Gdy młot jest w pełni naładowany<lf>(poziom 3), możesz wykonać boskie<lf>natarcie. Jeśli wypuścisz ładunek<lf>wcześniej, wykonasz potężne<lf>naładowane natarcie, ale pełne<lf>naładowanie pozwoli ci wykonać<lf>potężne boskie natarcie: uderzenie.<lf><lf>Po wykonaniu naładowanego wielkiego<lf>wybuchu lub kończącego wielkiego<lf>wybuchu można również wykonać<lf>boskie natarcie.
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
@@ -428,7 +428,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
 <string><ICON WP04 PL_AIM><ICON PLUS><ICON WP04 PL_ATTACK_SP_B>
 <string><REF ActionGuideDataNameText_Wp04_m1790485120>
-<string>Szeroki miażdżący atak, skuteczny<lf>przeciwko ranom. Uderz potwora w ranę<lf>lub w słaby punkt, aby zacząć się<lf>obracać, zadając obrażenia w wielu<lf>miejscach.<lf><lf>Naciśnij <ICON WP04 PL_ATTACK_SP> podczas obracania się,<lf>aby naładować, wykonując atak.
+<string>Szeroki miażdżący atak, skuteczny<lf>przeciwko ranom. Uderz potwora w ranę<lf>lub w słaby punkt, aby zacząć się<lf>obracać, zadając obrażenia w wielu<lf>miejscach.<lf><lf>Naciśnij <ICON WP04 PL_ATTACK_SP> podczas kręcenia się,<lf>aby naładować, wykonując atak.
 <string>
 <string>Podstawowa kombinacja
 <string><ICON WP04 PL_ATTACK_00>
@@ -504,7 +504,7 @@
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string>Atak aktywujący efekty melodii.<lf>Jeśli dostępnych jest wiele melodii, zostaną<lf>zagrane w kolejności, ale możesz wybrać<lf>melodię przy użyciu <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00> lub <ICON WP05 PL_ATTACK_01>.<lf><lf>Podczas grania wielu melodii<lf>naciśnij <ICON WP05 PL_ATTACK_SP>, aby wykonać potężne<lf>koncertowe uderzenie. Następnie<lf>wykonaj bis przy użyciu <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>,<lf>aby wzmocnić i wydłużyć efekty melodii.<lf><lf>Siła koncertowego uderzenia<lf>i bisu będzie większa, jeśli zgrasz<lf>je z aktywacją efektów melodii.
+<string>Podczas grania wielu melodii<lf>naciśnij <ICON WP05 PL_ATTACK_SP>, aby wykonać potężne<lf>koncertowe uderzenie. Następnie<lf>wykonaj bis przy użyciu <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>,<lf>aby wzmocnić i wydłużyć efekty melodii.<lf><lf>Siła koncertowego uderzenia<lf>i bisu będzie większa, jeśli zgrasz<lf>je z aktywacją efektów melodii.
 <string>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
@@ -513,9 +513,9 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string>Atak specjalny wytwarzający bańkę<lf>echa. Typ tworzonej bańki echa zależy<lf>od rodzaju rogu łowieckiego, który<lf>masz w ekwipunku.<lf><lf>Podczas tworzenia bańki echa możesz<lf>zagrać do trzech nut, naciskając<lf><ICON WP05 PL_ATTACK_00> lub <ICON WP05 PL_ATTACK_01> lub <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>.
+<string>Atak specjalny wytwarzający bańkę<lf>echa. Typ tworzonej bańki echa zależy<lf>od rodzaju rogu łowieckiego, który<lf>masz w ekwipunku.<lf><lf>Podczas tworzenia bańki echa możesz<lf>zagrać do trzech nut, naciskając<lf><ICON WP05 PL_ATTACK_00> lub <ICON WP05 PL_ATTACK_01> lub <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01><lf><lf>Nawet gdy broń jest schowana, możesz<lf>nacisnąć <ICON WP05 PL_ATTACK_SP> + <ICON WP05 PL_DODGE>, aby stworzyć<lf>bańkę echa.
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> przy dostępnej melodii
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>W przeciwieństwie do normalnych<lf>występów specjalne koncerty zagrywają<lf>unikalny efekt melodii powiązany<lf>z wyposażonym rogiem łowieckim.<lf><lf>Po zebraniu ta melodia nie zostanie<lf>zastąpiona przez nowe melodie.
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string>Po umieszczeniu Bańki echa otrzymasz<lf>specjalny Efekt melodii, działający<lf>tak długo, jak będziesz w jego zasięgu.<lf><lf>Bańka będzie również rezonować, kiedy<lf>wykonujesz Występ i grasz nuty, zadając<lf>obrażenia wszystkim pobliskim potworom.
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>Specjalny koncert, który może<lf>przełamać ataki potworów. Dzięki<lf>wysokim obrażeniom przydaje się<lf>również jako zwykły atak.
+<string>Specjalny koncert, który może<lf>przełamać ataki potworów. Dzięki<lf>wysokim obrażeniom przydaje się<lf>również jako zwykły atak.<lf><lf>Dodatkowo możesz przygotować<lf>wiele melodii.
 <string>
 <string>Unikalne i potężne zagranie,<lf>uderzające wielokrotnie.<lf>Trafienie potwora tym atakiem<lf>wywołuje również falę dźwiękową<lf>o właściwościach przebijających,<lf>która zadaje znaczne dodatkowe<lf>obrażenia.
 <string>
@@ -733,8 +733,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string>Garda wyzwalająca automatyczny<lf>kontratak po zablokowaniu ataku.<lf>Przytrzymaj <ICON WP06 PL_ATTACK_SP> lub <ICON WP06 PL_ATTACK_01>, aby ładować,<lf>a jeśli puścisz w dobrym momencie<lf>w odpowiedzi na nadchodzący atak,<lf>wyzwolisz podwójne kontrpchnięcie.<lf><lf>Podczas ładowania szarży kontratakiem<lf>możesz przejść w gardę mocy dzięki <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>.<lf>Garda mocy znacznie zmniejsza reakcje<lf>na gardę, kosztem wytrzymałości<lf>podczas utrzymywania tej pozycji.
-<string>Kontratak po Gardzie mocy zwiększa swoją<lf>siłę w zależności od liczby zablokowanych<lf>ataków i ich mocy.
+<string>Garda wyzwalająca automatyczny<lf>kontratak po zablokowaniu ataku.<lf>Przytrzymaj <ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> lub <ICON WP06 merge="PL_ATTACK_01,HOLD_ON">, aby ładować,<lf>a jeśli puścisz w dobrym momencie<lf>w odpowiedzi na nadchodzący atak,<lf>wyzwolisz podwójne kontrpchnięcie.<lf><lf>Podczas przygotowywania naładowanego<lf>kontrataku możesz przejść w gardę mocy<lf>dzięki <ICON WP06 PL_ATTACK_SP> + <ICON WP06 PL_DODGE>. Garda mocy znacznie<lf>zmniejsza reakcje na gardę, kosztem<lf>wytrzymałości podczas utrzymywania<lf>tej pozycji.
+<string>Kontratak po Gardzie mocy zwiększa swoją<lf>siłę w zależności od liczby zablokowanych<lf>ataków pod rząd i ich mocy.
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
 <string>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><ICON WP07 PL_ATTACK_00> po szerokim podcięciu
-<string>Atak strzelający z działa na smoczy<lf>śrut. Zadaje ciągłe obrażenia<lf>w część, w którą trafił, zanim<lf>wybuchnie, co zada obrażenia od ognia<lf>przecinające skórę potwora.
-<string>
+<string>Naciśnij <ICON WP07 PL_ATTACK_00> aby wystrzelić smoczy<lf>śrut z działa na smoczy śrut. Zadaje<lf>ciągłe obrażenia w część, w którą<lf>trafił, zanim wybuchnie, co zada<lf>obrażenia od ognia przecinające<lf>skórę potwora.<lf><lf>Naciśnij kilkakrotnie <ICON WP07 merge="PL_ATTACK_01,REPEAT_ON">, aby wykonać<lf>kontynuację gwałtowną salwą smoczego<lf>śrutu. Gdy skończą się pociski, działo<lf>na smoczy śrut wystrzeli ostatni<lf>ogromny wybuch.
+<string>Po wystrzeleniu z działa na smoczy<lf>śrut lub wykonaniu gwałtownej salwy<lf>smoczego śrutu naciśnij <ICON WP07 PL_ATTACK_00>,<lf>aby kontynuować do cięcia z<lf>ładowaniem, które pozwala na ponowne<lf>załadowanie pocisków oraz działa<lf>na smoczy śrut.
 <string><REF ActionGuideDataNameText_Wp07_646080000>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01> po szerokim podcięciu
-<string>Atak wystrzeliwujący pozostałe pociski<lf>i ładunek z działa na smoczy śrut.<lf><lf>Naciśnij <ICON WP07 PL_ATTACK_00> lub <ICON WP07 PL_ATTACK_01> po wybuchu smoczego<lf>śrutu, aby wykonać multiwybuch<lf>smoczego śrutu.
+<string>Atak wystrzeliwujący pozostałe pociski<lf>i ładunek z działa na smoczy śrut.<lf><lf>Naciśnij <ICON WP07 PL_ATTACK_00> lub <ICON WP07 PL_ATTACK_01> po wybuchu<lf>smoczego śrutu, aby wykonać<lf>multiwybuch smoczego śrutu.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,7 +837,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string>Atak, który ładuje pociski i następnie<lf>wystrzeliwuje je wszystkie naraz,<lf>zadając obrażenia od ognia<lf>przecinające skórę potwora.
+<string>Atak, który ładuje pociski,<lf>a następnie wystrzeliwuje je wszystkie<lf>naraz, wywołując wybuch nasycony<lf>atrybutem żywiołowym twojej broni.<lf>Wynikające z tego obrażenia przebijają<lf>skórę potwora.<lf><lf>Czas ładowania ulega znacznemu<lf>skróceniu, gdy atak zostanie wykonany<lf>po idealnej gardzie, po zniszczeniu<lf>rany za pomocą Skupionego ataku:<lf>smoczego świdra lub cięciu<lf>z ładowaniem.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -849,7 +849,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>Przeładowuje pociski i działo na smoczy<lf>śrut. Automatycznie zablokujesz ataki<lf>podczas po przeładowywania.
+<string>Przeładowuje pociski i smoczy śrut.<lf>Automatycznie zablokujesz ataki<lf>podczas po przeładowywania.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01> podczas kombinacji
@@ -861,7 +861,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
 <string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>Pchający atak świdrujący, skuteczny<lf>przeciwko ranom. Uderzenie potwora<lf>w ranę lub słaby punkt wydłuży czas<lf>trwania ataku i umożliwi ci zakończenie<lf>natarcia przez wystrzelenie z działa na<lf>smoczy śrut.<lf><lf>Możesz również wcześniej strzelić z działa<lf>na smoczy śrut, naciskając <ICON WP07 PL_ATTACK_SP_B> podczas<lf>ataku świdrującego.
+<string>Pchający atak świdrujący, skuteczny<lf>przeciwko ranom. Uderzenie potwora<lf>w ranę lub słaby punkt wydłuży czas<lf>trwania ataku. Następnie zakończ<lf>natarcie przez wystrzelenie z działa na<lf>smoczy śrut.<lf><lf>Strzel wcześniej z działa na smoczy<lf>śrut, naciskając <ICON WP07 PL_ATTACK_SP_B> podczas<lf>ataku świdrującego.
 <string>
 <string><REF RefEquipment_SORT_0004>
 <string>Są trzy typy ostrzału: zwykły,<lf>szeroki i długi.<lf><lf>Normalne pociski mają największy<lf>magazynek. Szerokie pociski oferują<lf>potężniejszy ostrzał oraz ataki<lf>ogniem wiwerny. Długie pociski<lf>oferują mocniejszy atak z działa<lf>na smoczy śrut.
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE> Topór sprężynowy
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string>Podstawowa kombinacja w Trybie topora:<lf><ICON WP08 PL_ATTACK_00> Topór: cięcie z góry →<lf><ICON WP08 PL_ATTACK_00> Topór: cięcie w bok →<lf><ICON WP08 PL_ATTACK_00> Topór: spiralne cięcie wybuchowe.<lf><lf>Topór: spiralne cięcie wybuchowe uzupełni<lf>znaczną ilość Paska przemiany.<lf><lf>Użyj <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>, aby wykonać Topór: cięcie<lf>do przodu, atak o średnim zasięgu z ruchem<lf>do przodu.
+<string>Podstawowa kombinacja w Trybie topora:<lf><ICON WP08 PL_ATTACK_00> Topór: cięcie z góry →<lf><ICON WP08 PL_ATTACK_00> Topór: cięcie w bok →<lf><ICON WP08 PL_ATTACK_00> Topór: spiralne cięcie wybuchowe.<lf><lf>Topór: spiralne cięcie wybuchowe uzupełni<lf>znaczną ilość Paska przemiany.<lf><lf>Użyj <ICON WP08 PL_MOVE_FRONT> + <ICON WP08 PL_ATTACK_00>, aby wykonać Topór: cięcie<lf>do przodu – atak o średnim zasięgu<lf>z ruchem do przodu.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string>Wielokrtone wciśnięcie <ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> wykonuje<lf>topór: dzikie cięcie. Po wykonaniu<lf>topora: dzikiego cięcia co najmniej<lf>dwa razy naciśnij <ICON WP08 PL_ATTACK_00>, aby wykonać<lf>topór: potężne uderzenie, przez co<lf>przejdziesz w tryb topora mocy.<lf><lf>Użyj <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>, aby wykonać topór:<lf>cięcie z góry do przodu, atak<lf>z ruchem w przód o dalekim zasięgu.
+<string>Wielokrotne wciśnięcie <ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> wykonuje<lf>topór: dzikie cięcie. Po wykonaniu<lf>topora: dzikiego cięcia co najmniej<lf>dwa razy naciśnij <ICON WP08 PL_ATTACK_00>, aby wykonać<lf>topór: potężne uderzenie, przez co<lf>przejdziesz w tryb topora mocy.<lf><lf>Po trzecim trafieniu topór: dzikie<lf>cięcie zyskuje na sile, zwiększając<lf>jednocześnie siłę kolejnych ataków<lf>topór: potężne uderzenie i topór:<lf>podcięcie z transformacją.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
 <string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>Cięcie w górę, które może przełamać<lf>ataki potwora.<lf><lf>Jeśli twój atak odepchnie potwora,<lf>naciśnij <ICON WP08 PL_ATTACK_00>, by wykonać Topór:<lf>kontynuacja z potężnym uderzeniem,<lf>czym przejdziesz w Tryb topora mocy,<lf>lub naciśnij <ICON WP08 PL_ATTACK_SP>, by wykonać Topór:<lf>kontynuacja z cięciem transformującym,<lf>czym przejdziesz w Tryb miecza.
+<string>Cięcie w górę, które może przełamać<lf>ataki potwora. Można opóźnić moment<lf>ataku, używając <ICON WP08 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP08 merge="PL_ATTACK_01,HOLD_ON">.<lf><lf>Jeśli twój atak odepchnie potwora,<lf>naciśnij <ICON WP08 PL_ATTACK_00>, by wykonać topór:<lf>kontynuacja z potężnym uderzeniem,<lf>czym przejdziesz w tryb topora mocy,<lf>lub naciśnij <ICON WP08 PL_ATTACK_SP>, by wykonać topór:<lf>kontynuacja z cięciem transformującym,<lf>czym przejdziesz w tryb miecza.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><ICON WP08 PL_ATTACK_00> po idealnym przebiciu
@@ -1013,7 +1013,7 @@
 <string><ICON WP08 PL_ATTACK_00>
 <string>Podstawowa kombinacja wypełniania Paska<lf>zmiany trybu w Trybie topora.<lf><lf>Użyj <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00>, aby uruchomić<lf>kombinację Topór: cięcie do przodu lub<lf>użyj <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01>, aby uruchomić<lf>kombinację Topór: cięcie z góry do<lf>przodu.<lf><lf>Pozycjonowanie to klucz do wyboru<lf>ataku w oparciu o odległość od celu.
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string>Topór: podwójne cięcie w bok
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1078,10 +1078,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Blokuj ataki, używając tarczy.<lf>Zablokowanie w odpowiedniej chwili<lf>skutkuje idealną gardą.<lf><lf>Jeśli się to uda, naciśnij <ICON WP09 PL_ATTACK_00>,<lf>aby wykonać Dzikie cięcie toporem.
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><ICON WP09 PL_ATTACK_00> po idealnej gardzie
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
 <string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
@@ -1096,7 +1096,7 @@
 <string>Zużyj fiolki, aby zyskać żywiołowe<lf>wzmocnienie tarczy, co wzmocni twoją<lf>gardę i umożliwi wykonanie topora:<lf>podkręconego superwyładowania<lf>żywiołów.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> podczas ładowania
+<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> podczas ładowania żywiołowym wzmocnieniem
 <string>Wzmacnia miecz ładowanego ostrza po<lf>wzmocnieniu żywiołowym. Ataki mieczem<lf>w stanie wzmocnionym nie odbijają się<lf>od skóry potwora.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
@@ -1117,8 +1117,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
 <string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string><ICON WP09 PL_ATTACK_01> Topór: podkręcone wyładowanie<lf>żywiołów → <ICON WP09 PL_ATTACK_01> Topór: podkręcone<lf>wyładowanie żywiołów kontynuacja.<lf>Przytrzymaj <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> lub <ICON WP09 PL_ATTACK_01> w Trybie<lf>topora mocy, aby wyzwolić serię ataków<lf>zadających ogromne obrażenia.<lf>Naciśnij <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> (z żywiołowym<lf>wzmocnieniem), aby wykonać Topór:<lf>podkręcone superwyładowanie żywiołów<lf>lub <ICON WP09 PL_ATTACK_SP> (przygotowując Topór:<lf>podkręcone wyładowanie żywiołów), aby<lf>wykonać cięcie z obrotu.
-<string>
+<string>Podkręcone wyładowanie żywiołów można<lf>połączyć z <ICON WP09 PL_ATTACK_01>, wywołując atak topór:<lf>kontynuacja podkręconego wyładowania<lf>żywiołów.<lf><lf>Przytrzymaj <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> lub <ICON WP09 PL_ATTACK_01> w trybie<lf>topora mocy aby wykonać atak<lf>wielokrotny, który zadaje ogromne<lf>obrażenia. Naciśnij <ICON WP09 PL_ATTACK_01>, aby wykonać<lf>kontynuację atakiem topór: podkręcone<lf>wyładowanie żywiołów, który posiada<lf>efekt przełamania. Możesz również<lf>opóźnić moment wykonania ataku,<lf>naciskając <ICON WP09 merge="PL_ATTACK_01,HOLD_ON">.
+<string>Korzystając z żywiołowego wzmocnienia,<lf>naciśnij <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01>, aby wykonać<lf>topór: podkręcone superwyładowanie<lf>żywiołów. Podczas przygotowywania ataku<lf>topór: podkręcone superwyładowanie<lf>żywiołów naciśnij <ICON WP09 PL_ATTACK_SP>, aby wykonać cięcie<lf>z obrotu z żywiołami, który aktywuje<lf>również wzmocnienie żywiołowe.
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
 <string>Atak, który przekształci twoją broń<lf>z Trybu topora w Tryb miecza.
@@ -1131,7 +1131,7 @@
 <string>Ładowane ostrze umożliwia przełączanie<lf>pomiędzy dwoma trybami: trybem miecza<lf>i trybem topora. Jeśli podczas<lf>przełączania masz tarczę w gotowości,<lf>będziesz automatycznie blokować ataki.
 <string>
 <string>Blokowanie ataków
-<string>Niektóre ataki w Trybie miecza mogą<lf>także blokować. Wykonanie ruchu tak,<lf>by tarcza była skierowana<lf>na nadchodzący atak, spowoduje<lf>automatyczną gardę.<lf><lf>Po skutecznej gardzie z użyciem jednego<lf>z ataków w Trybie miecza naciśnij <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01><lf>(z żywiołowym wzmocnieniem), aby<lf>wykonać Topór: podkręcone<lf>superwyładowanie żywiołów.
+<string>Niektóre ataki w Trybie miecza mogą<lf>także blokować. Wykonanie ruchu tak,<lf>by tarcza była skierowana<lf>na nadchodzący atak, spowoduje<lf>automatyczną gardę.<lf><lf>Po skutecznej gardzie z użyciem jednego<lf>z ataków w Trybie miecza naciśnij <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01><lf>(z żywiołowym wzmocnieniem), aby<lf>wykonać Topór: podkręcone<lf>superwyładowanie żywiołów.
 <string>
 <string>Pasek ładowania
 <string>Atakowanie mieczem magazynuje<lf>energię miecza, której można użyć<lf>do wypełnienia fiolek, gdy pasek jest<lf>na co najmniej żółtym poziomie.<lf><lf>Zgromadzenie zbyt dużej ilości energii<lf>miecza sprawi, że twoje ataki będą<lf>się odbijać.
@@ -1212,7 +1212,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_816598592>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
-<string>Rozkazuje twojemu kinsektowi atak na<lf>tę część potwora, która jest oznaczona<lf>celownikiem, w celu zebrania ekstraktu.<lf><lf>Przytrzymanie <ICON WP10 PL_ATTACK_SP>: wyświetl. celownika<lf>Naciśnięcie <ICON WP10 PL_ATTACK_SP>: oznaczenie celu
+<string>Rozkazuje twojemu kinsektowi atak na<lf>tę część potwora, która jest oznaczona<lf>celownikiem, w celu zebrania ekstraktu.<lf><lf>Przytrzymanie <ICON WP10 PL_ATTACK_SP>: wyświetl. celownika<lf>Naciśnięcie <ICON WP10 PL_ATTACK_SP>: oznaczenie celu<lf><lf>Gdy Kinsect zawisa w powietrzu,<lf>przechodzi w stan naładowania.<lf>Ponowne użycie kinsekt: zebranie<lf>ekstraktu wywoła jeszcze potężniejszy<lf>przypływ mocy.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
@@ -1225,9 +1225,9 @@
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01> kiedy kinsekt jest w locie
 <string>Rozkazuje kinsektowi wrócić do ciebie.<lf>Ekstrakty, które ze sobą przyniesie,<lf>wzmocnią cię.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string>Kinsekt: oznaczenie celu I
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Oznaczenie celu spowoduje, że twój<lf>kinsekt skupi ataki na konkretnej<lf>części potwora.<lf><lf>Kiedy twój kinsekt zaatakuje<lf>oznaczoną część, zostawi za<lf>sobą kinsektowy proch.
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
 <string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
@@ -1248,17 +1248,17 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>Atak pchający, skuteczny<lf>przeciwko ranom.<lf><lf>Trafienie rany lub słabego punktu<lf>sprawi, że kinsekt przebije się przez<lf>potwora i zbierze czerwony, biały<lf>i pomarańczowy ekstrakt.
+<string>Atak pchający, skuteczny<lf>przeciwko ranom. Można go<lf>wykonać również w powietrzu.<lf><lf>Trafienie rany lub słabego punktu<lf>sprawi, że kinsekt przebije się przez<lf>potwora i zbierze czerwony, biały<lf>i pomarańczowy ekstrakt.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON"> z czerwonym ekstraktem
-<string>Mając czerwony ekstrakt, możesz<lf>przytrzymać <ICON WP10 PL_ATTACK_01>, aby naładować atak,<lf>a ładowanie utrzyma się nawet<lf>podczas wykonywania innych akcji.<lf>Puść <ICON WP10 PL_ATTACK_01> po krótkim czasie, aby wykonać<lf>Opadające cięcie (jeśli puścisz będąc<lf>na ziemi) lub Opadające pchnięcie<lf>(będąc w powietrzu).<lf><lf>Te ruchy można łączyć z wieloma innymi<lf>atakami, a także wykonać je bez ładowania,<lf>używając kombinacji <ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>.
-<string>Naciśnij <ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> (mając wszystkie<lf>trzy ekstrakty w zapasie) po Opadającym<lf>cięciu lub pchnięciu, aby wykonać<lf>potężne zakończenie.<lf><lf>Podczas wykonywania zakończenia<lf>zużywane są wszystkie trzy ekstrakty,<lf>ale twój kinsect odnowi je,<lf>wykorzystując ekstrakt zebrany<lf>w trakcie zakończenia.
+<string>Mając czerwony ekstrakt, możesz<lf>przytrzymać <ICON WP10 PL_ATTACK_01>, aby naładować atak,<lf>a ładowanie utrzyma się nawet<lf>podczas wykonywania innych akcji.<lf>Puść <ICON WP10 PL_ATTACK_01> po krótkim czasie, aby wykonać<lf>Opadające cięcie (jeśli puścisz będąc<lf>na ziemi) lub Opadające pchnięcie<lf>(będąc w powietrzu).<lf><lf>Te ruchy można łączyć z wieloma innymi<lf>atakami, a także wykonać je bez ładowania,<lf>używając kombinacji <ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>.
+<string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
-<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> z trzema ekstraktami
+<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> z 3 ekstraktami
 <string>
 <string>Kinsekty
 <string>Owady walczące u twojego boku<lf>słuchają poleceń owadziej glewii.<lf>Kinsekty potrafią zbierać różne<lf>ekstrakty z potworów, które cię<lf>wzmocnią. Masz do wyboru<lf>szeroką gamę kinsektów, które<lf>możesz wyposażać i wzmacniać.
@@ -1267,14 +1267,14 @@
 <string>Atakowanie w trybie skupienia<lf>(przy użyciu<ICON WP10 PL_AIM>) sprawi, że kinsekt<lf>będzie atakować potwora,<lf>zbierając ekstrakty.<lf><lf>Tor lotu kinsekta również się zmieni<lf>w zależności od twoich ataków.
 <string>
 <string><REF RefStatus_0008_002_00>
-<string>Kinsekty zostawią za sobą chmurę<lf>pyłu zwaną kinsektowym prochem,<lf>kiedy atakują oznaczoną część potwora.<lf>Trafienie proszku spowoduje, że<lf>wybuchnie, co wywoła różne<lf>efekty.<lf><lf><COLOR preset="TXT_Accent">Wybuch</COLOR>: nakłada wybuch<lf><COLOR preset="TXT_Accent">Trucizna</COLOR>: nakłada truciznę<lf><COLOR preset="TXT_Accent">Paraliż</COLOR>: nakłada paraliż<lf><COLOR preset="TXT_Accent">Regeneracja</COLOR>: przywraca nieco zdrowia
-<string>
+<string>Kinsekty zostawią za sobą chmurę<lf>pyłu zwaną kinsektowym prochem,<lf>kiedy atakują oznaczoną część potwora.<lf><lf>Aby wywołać wybuch prochu, wykonaj<lf>uderzenie z góry, cięcie tornada lub<lf>odwrócone cięcie tornada, co spowoduje<lf>szereg różnych efektów. Jednoczesne<lf>użycie kilku rodzajów kinsektowego<lf>prochu wzmacnia te efekty.
+<string><COLOR preset="TXT_Accent">Wybuch</COLOR>: nakłada wybuch<lf><COLOR preset="TXT_Accent">Trucizna</COLOR>: nakłada truciznę<lf><COLOR preset="TXT_Accent">Paraliż</COLOR>: nakłada paraliż<lf><COLOR preset="TXT_Accent">Regeneracja</COLOR>: przywraca nieco zdrowia
 <string>Ekstrakty
 <string>Substancja pozyskiwana z potworów.<lf>Są cztery rodzaje ekstraktu: czerwony,<lf>biały, pomarańczowy i zielony. Kolor,<lf>który możesz pozyskać, różni się w<lf>zależności od części każdego potwora.<lf><lf>Możesz wchłonąć zebrane ekstrakty,<lf>przywołując kinsekta. Każdy kolor daje<lf>inny efekt, ale wchłonięcie wielu<lf>kolorów naraz da jeszcze więcej<lf>efektów. Działanie efektów skończy<lf>się po pewnym czasie.
 <string>
 <string>Efekty ekstraktów
-<string>Różne kolory ekstraktów zapewniają<lf>różne efekty. Łącz kolory, aby dawały<lf>więcej efektów.<lf><lf><COLOR preset="TXT_Accent">Czerwony</COLOR>: możesz ładować <ICON WP10 PL_ATTACK_01><lf><COLOR preset="TXT_Accent">Biały</COLOR>: zwiększa szybkość ruchu<lf>i wysokość skoku<lf><COLOR preset="TXT_Accent">Pomarańczowy</COLOR>: neutralizuje odepchnięcia,<lf>gdy broń jest wyciągnięta<lf><COLOR preset="TXT_Accent">Czerwony + biały</COLOR>: zwiększa atak<lf><COLOR preset="TXT_Accent">Biały + pomarańczowy</COLOR>: zwiększa obronę<lf><COLOR preset="TXT_Accent">Czerwony + biały + pomarańczowy</COLOR>: zmienia niektóre<lf>ataki, zmniejsza napór wiatru, wstrząsy i<lf>ryki oraz dodatkowo zwiększa atak.
-<string>
+<string>Różne kolory ekstraktów zapewniają<lf>różne efekty. Łącz kolory, aby dawały<lf>więcej efektów.
+<string><COLOR preset="TXT_Accent">Czerwony</COLOR>: możesz ładować <ICON WP10 PL_ATTACK_01><lf><COLOR preset="TXT_Accent">Biały</COLOR>: Zwiększa szybkość ruchu<lf>i wysokość skoków<lf><COLOR preset="TXT_Accent">Pomarańczowy</COLOR>: Zapobiega odepchnięciu,<lf>kiedy broń jest wyciągnięta<lf><COLOR preset="TXT_Accent">Zielony</COLOR>: Przywraca zdrowie<lf><COLOR preset="TXT_Accent">Czerwony + biały</COLOR>: Zwiększa atak<lf><COLOR preset="TXT_Accent">Biały + pomarańczowy</COLOR>: Zwiększa obronę<lf><COLOR preset="TXT_Accent">Czerwony + biały + pomarańczowy</COLOR>:<lf>Modyfikuje niektóre ataki, zmniejsza<lf>siłę wiatru, wstrząsy i ryki oraz<lf>dodatkowo zwiększa siłę ataku.
 <string>Podstawowa kombinacja
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
 <string><ICON WP10 PL_ATTACK_00>
@@ -1290,15 +1290,15 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Kombinacja z kinsektowym prochem
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Kombinacja zostawiająca oznaczenie,<lf>rozkazuje kinsektowi zostawiać we<lf>wskazanym miejscu proszek efektu.<lf>Możesz następnie wykonać szybki unik,<lf>zanim proszek wybuchnie.<lf><lf>Można połączyć z kolejnym atakiem.
+<string>Kombinacja polegająca na wyznaczeniu<lf>celu, który zaatakuje twój kinsekt,<lf>a następnie wykonaniu uderzenia,<lf>aby zdetonować proch, który<lf>pozostawił kinsekt.
 <string>
-<string>Wybicie (w tył)
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Kombinacja w locie
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
@@ -1317,10 +1317,10 @@
 <string>Potężna kombinacja zużywająca<lf>wszystkie trzy ekstrakty.<lf><lf>Możesz połączyć kombinację kinsekta<lf>z cięciem z wyskoku aż do etapu<lf>kombinacji z cięciem tornada.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
@@ -1340,7 +1340,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><ICON WP13 PL_ATTACK_01> po strzale
-<string>Naciśnij w trybie skupienia <ICON WP13 PL_ATTACK_01><lf>po wystrzeleniu, aby wykonać<lf>ścigający strzał, który jest silniejszy<lf>i przywraca więcej paska szybkiego<lf>ognia niż normalny strzał.<lf><lf>Nie można go połączyć z atakami<lf>po wystrzeleniu skupionego wybuchu<lf>lub po użyciu amunicji specjalnej.
+<string>Naciśnij w trybie skupienia <ICON WP13 PL_ATTACK_01><lf>po wystrzeleniu, aby wykonać<lf>ścigający strzał, który jest silniejszy<lf>od zwykłego i wypełnia więcej<lf>paska szybkiego ognia.<lf><lf>Nie można go połączyć z atakami<lf>po wystrzeleniu amunicji specjalnej<lf>lub skupionego wybuchu.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
@@ -1348,11 +1348,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>Przełącz tryb strzelania w<lf>Tryb szybkiego ognia, co umożliwi<lf>ci szybkie wystrzelenie określonych<lf>rodzajów amunicji.<lf><lf>Ponowne naciśnięcie <ICON WP13 PL_ATTACK_01> przełączy<lf>cię z powrotem w Tryb standardowy.
+<string>Przełącza tryb strzelania w<lf>tryb szybkiego ognia, co umożliwi<lf>ci szybkie wystrzelenie określonych<lf>rodzajów amunicji.<lf><lf>Ponowne naciśnięcie <ICON WP13 PL_ATTACK_01> przełączy<lf>cię z powrotem w tryb standardowy.<lf><lf>Gdy broń jest schowana, naciśnij<lf><ICON WP13 PL_ATTACK_SP> + <ICON WP13 PL_ATTACK_01> lub <ICON WP13 PL_ATTACK_00> + <ICON WP13 PL_ATTACK_01>, aby wyciągnąć<lf>broń i jednocześnie przełączyć się do<lf>trybu szybkiego ognia.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string>Użyj amunicji specjalnej<lf>na wyposażeniu.<lf><lf>Możesz podłożyć wiwernogrzmot<lf>lub załadować amunicję kleistą<lf>i strzelić przy użyciu <ICON WP13 PL_ATTACK_SP>.
+<string>Użyj amunicji specjalnej<lf>na wyposażeniu.<lf><lf>Możesz podłożyć wiwernogrzmot<lf>lub załadować amunicję kleistą<lf>i strzelić przy użyciu <ICON WP13 PL_ATTACK_SP>.<lf><lf>Strzał kontry wiwerny ma efekt<lf>przełamania.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
@@ -1384,7 +1384,7 @@
 <string>Umieszcza bombę, która wybucha<lf>po uderzeniu w nią. Ta wybuchowa<lf>amunicja będzie się z czasem<lf>stopniowo odnawiać.
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>Użyj <ICON WP13 PL_ATTACK_SP>, aby załadować specjalny<lf>rodzaj amunicji, która przykleja się<lf>do potworów. Trafienie w amunicję<lf>przyczepioną do potwora zwiększy<lf>obrażenia, jakie zada, gdy wybuchnie.<lf><lf>Amunicja będzie się z czasem<lf>stopniowo odnawiać.
+<string>Po załadowaniu amunicji kleistej<lf>użyj <ICON WP13 PL_ATTACK_SP>, aby wystrzelić specjalny<lf>rodzaj pocisku, który przykleja się<lf>do potworów.<lf><lf>Kontynuuj atakowanie przyklejonego<lf>pocisku, aby zwiększyć obrażenia<lf>zadawane podczas jego eksplozji.<lf>Eksplozja napełnia również pasek<lf>szybkiego ognia.<lf><lf>Amunicja będzie się z czasem<lf>stopniowo odnawiać.
 <string>
 <string><ICON WP_HEAVYBOWGUN> Ciężkie łukodziałko
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,14 +1400,14 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string>Przeładuj wybraną amunicję. Użyj <ICON WP12 merge="PL_ATTACK_00,HOLD_ON">,<lf>żeby przeładować całą amunicję w serii.
+<string>Przeładuj wybraną amunicję.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string>Przełącz obecny tryb strzelania<lf>w Tryb zapłonu, co umożliwi ci<lf>szybkie wystrzelenie amunicji<lf>specjalnej.<lf><lf>Ponowne naciśnięcie <ICON WP12 PL_ATTACK_01> przełączy<lf>cię z powrotem w Tryb standardowy.
+<string>Przełącz obecny tryb strzelania<lf>w tryb zapłonu, co umożliwi ci<lf>szybkie wystrzelenie amunicji<lf>specjalnej.<lf><lf>Ponowne naciśnięcie <ICON WP12 PL_ATTACK_01> przełączy<lf>cię z powrotem w tryb standardowy.<lf><lf>Gdy broń jest schowana,<lf>użyj <ICON WP12 PL_ATTACK_SP> + <ICON WP12 PL_ATTACK_01> lub <ICON WP12 PL_ATTACK_00> + <ICON WP12 PL_ATTACK_01>, aby wyciągnąć<lf>broń i jednocześnie przełączyć się<lf>w tryb zapłonu.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00> + <ICON WP12 PL_ATTACK_01>
 <string>Garda wykonywana przy użyciu<lf>ciężkiego łukodziałka.<lf><lf>Zablokuj we właściwym momencie,<lf>by wykonać Idealną gardę, co umożliwi<lf>ci wykonanie specjalnego uskoku.<lf><lf>W zależności od swojej pozycji, możesz<lf>również wywołać Automatyczną gardę<lf>samoistnie.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
@@ -1428,13 +1428,13 @@
 <string>Amunicja specjalna, można jej użyć<lf>w Trybie zapłonu.<lf><lf>Ta amunicja będzie powoli przebijać<lf>się przez cele, zwiększając swoją moc<lf>im więcej razy trafi w cel.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string>Amunicja specjalna, można jej użyć<lf>w Trybie zapłonu. Wyzwala atak<lf>o dalekim zasięgu z efektem<lf>przełamania. Naciśnij i przytrzymaj<lf><ICON WP12 PL_ATTACK_00>, by podczas strzelania<lf>zwiększyć moc.
+<string>Amunicja specjalna, można jej użyć<lf>w trybie zapłonu.<lf><lf>Wyzwala atak o dalekim zasięgu<lf>z efektem przełamania. Naciśnij<lf>i przytrzymaj <ICON WP12 merge="PL_ATTACK_00,HOLD_ON">, by podczas<lf>strzelania zwiększyć moc.<lf><lf>Udane wykonanie przełamania powoduje<lf>uzupełnienie paska zapłonu.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
-<string>Amunicja specjalna, można jej użyć<lf>w Trybie zapłonu. Wyzwala atak<lf>o średnim zasięgu, który uderza<lf>na dużym obszarze.
+<string>Amunicja specjalna, można jej użyć<lf>w Trybie zapłonu. Oddaje strzał<lf>o średnim zasięgu, który obejmuje<lf>duży obszar.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>Trafienie potwora w ranę lub słaby punkt<lf>wywoła przebijającą eksplozję, co zada<lf>znaczące obrażenia.<lf><lf>Amunicja automatycznie odnowi się<lf>z czasem.
+<string>Trafienie potwora w ranę lub słaby punkt<lf>wywoła przebijającą eksplozję, co zada<lf>znaczące obrażenia, które uzupełnią<lf>pasek zapłonu.<lf><lf>Amunicja automatycznie odnowi się<lf>z czasem.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
@@ -1465,10 +1465,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>Specjalny ruch, który można wykonać<lf>podczas celowania.<lf><lf>Zsynchronizuj go z nadchodzącym<lf>atakiem potwora, aby wykonać wyważony<lf>unik. Podniesie to poziom ładowania,<lf>przywróci wytrzymałość i napełni pasek<lf>popisowej strzały.<lf><lf>Idealnie zgrany w czasie wyważony unik<lf>przywróci jeszcze więcej wytrzymałości<lf>i w większym stopniu napełni pasek<lf>popisowej strzały.
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
 <string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
@@ -1488,7 +1489,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>Załaduj wybraną powłokę.<lf><lf>Kiedy jest załadowana, otwórz menu<lf>powłok i naciśnij <ICON WP11 PL_ATTACK_00>, aby zdjąć<lf>wybraną powłokę.
+<string>Ładuje wybraną powłokę.<lf><lf>Wybierz opcję „Zdejmij” w menu powłok<lf>i naciśnij <ICON WP11 PL_ATTACK_00>, aby usunąć aktualną<lf>powłokę.<lf><lf>Gdy broń jest schowana, naciśnij <ICON WP11 PL_ATTACK_SP> + <ICON WP11 PL_ATTACK_00>,<lf>aby jednocześnie wyciągnąć broń<lf>i nałożyć wybraną powłokę.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
@@ -1496,13 +1497,13 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>Atak skuteczny przeciwko ranom.<lf>Skieruj celownik na ranę lub w strzałę<lf>smugową, by wystrzelić strzałę<lf>tropiącą, która trafi potwora w kilku<lf>miejscach.<lf><lf>Naładuj do poziomu trzeciego,<lf>by zwiększyć liczbę strzał i uwolnić<lf>atak kontynuacyjny, przy trafieniu<lf>rany.
+<string>Atak skuteczny przeciwko ranom.<lf>Skieruj celownik na ranę lub w strzałę<lf>smugową, by wystrzelić strzałę<lf>tropiącą, która trafi potwora w kilku<lf>miejscach.<lf><lf>Naładuj do poziomu trzeciego,<lf>by zwiększyć liczbę strzał i uwolnić<lf>atak kontynuacyjny, przy trafieniu<lf>rany.<lf><lf>Po zadaniu kolejnego ciosu osiągniesz<lf>trzeci poziom naładowania.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string>Pasek wymagany do załadowania strzały<lf>smugowej i powłok.<lf><lf>Skuteczne ataki lub wykonanie<lf>Wyważonego uniku napełni pasek.<lf>Załadowanie strzały smugowej<lf>lub powłoki zużywa pasek.
 <string>
 <string>Strzały smugowe i strzały tropiące
-<string>Po wystrzeleniu strzały smugowej<lf>kolejne strzały będą podążać za strzałą<lf>smugową, dopóki ta nie wybuchnie.
+<string>Po wystrzeleniu strzały smugowej<lf>w kierunku potwora kolejne strzały<lf>będą do niego naprowadzane. Strzała<lf>smugowa wybuchnie po określonym<lf>czasie, co zakończy działanie<lf>naprowadzania.<lf><lf>Gdy strzała smugowa jest aktywna,<lf>strzały można wystrzeliwać z niemal<lf>maksymalnym poziomem ładowania<lf>bez konieczności ich ładowania. Nadal<lf>jednak możliwe jest ładowanie strzał.
 <string>
 <string>Typy powłok
 <string>Użyj powłok, aby dodać strzałom efekty.<lf><lf>- Powłoka mocy: zwiększa obrażenia strzał<lf>- Powłoka krótkodystansowa: skraca<lf>zasięg strzał, ale zwiększa zadawane<lf>przez nie obrażenia<lf>- Powłoka przebijająca: umożliwia strzałom<lf>przebijanie<lf>- Powłoka trująca: nakłada truciznę<lf>- Powłoka paraliżująca: nakłada paraliż<lf>- Powłoka usypiająca: nakłada uśpienie<lf>- Powłoka wybuchowa: nakłada wybuch<lf>- Powłoka wyczerpująca: nakłada ogłuszenie/<lf>wyczerpanie

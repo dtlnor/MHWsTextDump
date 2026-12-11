@@ -23,7 +23,7 @@
 <string>
 <string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON">, luego<ICON RELEASE> tras cargar
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string>Un ataque cortante ascendente capaz de<lf>compensar los ataques de monstruos.<lf><lf>Si cargas un Tajo ascendente, lo ejecutas<lf>justo cuando el monstruo ataque<lf>y lo derribas, presiona <ICON WP00 PL_ATTACK_00> para ejecutar<lf>un Tajo cruzado.
+<string>Un ataque cortante ascendente capaz de<lf>compensar los ataques de monstruos.<lf><lf>Si cargas un Tajo ascendente, lo ejecutas<lf>justo cuando el monstruo ataque<lf>y lo derribas, presiona <ICON WP00 PL_ATTACK_00> para ejecutar<lf>un Tajo cruzado.<lf><lf>También se puede realizar con el arma<lf>envainada, lo que te permite desenvainarla<lf>y pasar directamente a una carga.
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
@@ -33,7 +33,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
 <string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>Un barrido que es efectivo contra las<lf>heridas. Si aciertas en la herida o<lf>punto débil de un monstruo, podrás<lf>infligir daño varias veces.<lf><lf>Presiona <ICON WP00 PL_ATTACK_SP_B> durante un ataque<lf>para realizar un ataque final.
+<string>Un barrido que es efectivo contra las<lf>heridas. Si aciertas en la herida o<lf>punto débil de un monstruo, podrás<lf>infligir daño varias veces. Cuando <lf>se realiza en el aire, harás un Tajo<lf>descendente mientras caes.<lf><lf>Presiona <ICON WP00 PL_ATTACK_SP_B> durante un ataque<lf>para realizar un ataque final.<lf><lf>Con el arma envainada,<lf>usa <ICON WP00 PL_AIM> + <ICON WP00 PL_ATTACK_SP_B> + <ICON WP00 PL_ATTACK_SP> + <ICON WP00 PL_ATTACK_00> + <ICON WP00 PL_ATTACK_01> para<lf>realizar un Tajo de enfoque: Perforar.
 <string>
 <string>Combo de Tajo cargado real
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -75,7 +75,7 @@
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>Este ataque estándar realiza un combo<lf>básico.<lf><lf>Presiona <ICON WP03 PL_ATTACK_00> para hacer un Tajo elevado,<lf>nuevamente para otro Tajo elevado<lf>y luego <ICON WP03 PL_ATTACK_00> otra vez para un Tajo creciente.<lf><lf>Todos los ataques se fortalecen<lf>cuando la barra de espíritu está en rojo.
+<string>Este ataque estándar realiza un combo<lf>básico.<lf><lf>Presiona <ICON WP03 PL_ATTACK_00> para<lf>hacer un Tajo descendente I, nuevamente<lf>para otro Tajo descendente II y luego <ICON WP03 PL_ATTACK_00><lf>otra vez para un Tajo creciente.<lf><lf>Todos los ataques se fortalecen<lf>cuando la barra de espíritu<lf>está en rojo.
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string>Presiona <ICON WP03 PL_ATTACK_01> tras una estocada para realizar<lf>un Tajo ascendente.
@@ -103,8 +103,8 @@
 <string>
 <string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE> tras atacar
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>Una acción especial que envaina el arma.<lf><lf>Tras Envainado especial, presiona <ICON WP03 PL_ATTACK_00> para<lf>Tajo Iai o <ICON WP03 PL_ATTACK_SP> para Tajo Iai espiritual.<lf><lf>Si el Tajo Iai impacta, hará que la barra<lf>de espíritu se llene automáticamente<lf>durante un tiempo breve. Si asestas<lf>el Tajo Iai espiritual a la vez que el ataque<lf>del monstruo, tu nivel de barra de espíritu<lf>subirá en uno.
-<string>
+<string><INPUTMSG MsgGUI600200_MR_010>
+<string>Tras acertar un Tajo Iai, tu barra de<lf>espíritu se llenará automáticamente<lf>por un corto tiempo. Usa un Tajo Iai<lf>espiritual justo cuando un monstruo<lf>ataca y tu barra de espíritu subirá<lf>un nivel.<lf>Si lo ejecutas cuando tu envaine<lf>brille, el ataque será más poderoso.
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
 <string>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>Un combo básico para llenar rápidamente<lf>la barra de espíritu.
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>Combo para elevar la barra de espíritu
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string>Un combo básico para subir el nivel de<lf>la barra de espíritu.
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> durante Paso atrás
-<string>Enlazar un Tajo cargado con un Paso<lf>atrás te permite saltar en el aire tras<lf>dañar con éxito a un monstruo.<lf>Podrás ejecutar movimientos aéreos<lf>como el Tajo aéreo o el Golpe en caída.
+<string>Enlazar un Tajo cargado con un Paso<lf>atrás te permite saltar en el aire tras<lf>dañar con éxito a un monstruo. Podrás<lf>ejecutar movimientos aéreos como<lf>el Corte aéreo o el Golpe en caída.<lf><lf>Después de un <REF ActionGuideDataNameText_Wp01_MR_24479>, presiona <ICON WP01 PL_ATTACK_00><lf>para un Tajo aéreo, o presiona <ICON WP01 PL_ATTACK_01> para<lf>un Golpe en caída.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string><ICON WP01 PL_ATTACK_00> en salto
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string><ICON WP01 PL_ATTACK_01> en salto
@@ -219,10 +219,10 @@
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
 <string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string>Puedes usar ciertos objetos mientras<lf>tienes el arma desenvainada.
+<string>Puedes usar ciertos objetos mientras<lf>tienes el arma desenvainada.<lf><lf>Al usar un objeto, presiona <ICON WP01 PL_ATTACK_00><lf>para realizar un Tajo infundidor.<lf>Esto te permitirá atacar mientras<lf>utilizas el objeto.<lf><lf>Algunos objetos recubren tu hoja,<lf>lo que te otorga diferentes efectos<lf>en función del objeto que utilices.
 <string>
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>Una estocada muy efectiva contra las<lf>heridas. Si aciertas en la herida o<lf>punto débil de un monstruo, presiona<lf><ICON WP01 PL_ATTACK_00> para ejecutar un Tajo en caída y <ICON WP01 PL_ATTACK_01><lf>para un Golpe en volteo.
+<string>Una estocada muy efectiva contra las<lf>heridas. Puede realizarse en el aire.<lf><lf>Si aciertas en la herida o punto débil de<lf>un monstruo, presiona <ICON WP01 PL_ATTACK_00> para ejecutar un<lf>Tajo en caída y <ICON WP01 PL_ATTACK_01> para un Golpe de volteo.
 <string>
 <string>Combo básico
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -273,13 +273,13 @@
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>Combo de Tajo cargado
-<string>Un Tajo cargado se puede encadenar<lf>con los siguientes ataques:<lf><lf>- Tajo aéreo: Permite subirse<lf>más fácilmente a los monstruos.<lf>- Golpe en caída: Inflige daño<lf>de aturdimiento.<lf>- Estocada en caída: Inflige una gran<lf>cantidad de daño.
+<string>Un Tajo cargado se puede encadenar<lf>con los siguientes ataques:<lf><lf>- Corte aéreo: Permite subirse<lf>fácilmente a los monstruos.<lf>- Golpe en caída: Inflige daño<lf>de aturdimiento.<lf>- Estocada en caída: Inflige una gran<lf>cantidad de daño.
 <string>
 <string>
 <string>Tras un impacto con éxito
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
@@ -402,11 +402,11 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>Un ataque firme y aplastante<lf>que se puede repetir cada vez<lf>que golpea a un monstruo.<lf><lf>El potente Big Bang final se puede usar<lf>después de acertar el cuarto Big Bang<lf>(Big Bang IV).<lf><lf>Fallas una vez y se detiene el combo.
+<string>Un ataque firme y aplastante<lf>que se puede repetir.<lf><lf>El potente Big Bang final se puede<lf>usar tras acertar cuatro golpes.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Mantén <ICON WP04 PL_ATTACK_SP> para consumir resistencia<lf>y acumular potencia. Hay tres niveles<lf>de carga, cada uno con un ataque diferente.<lf><lf>Presiona <ICON WP04 PL_ATTACK_01> para ejecutar Paso cargado<lf>mientras cargas, lo que te permitirá<lf>evadir ataques sin perder carga.
+<string>Mantén <ICON WP04 merge="PL_ATTACK_SP,HOLD_ON"> para consumir resistencia<lf>y acumular potencia. Hay tres niveles<lf>de carga, cada uno con un ataque diferente.<lf><lf>Presiona <ICON WP04 PL_ATTACK_01> para ejecutar Paso cargado<lf>mientras cargas, lo que te permitirá<lf>evadir ataques sin perder carga.
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
@@ -417,7 +417,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01> en el nivel de carga 3
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>Si cargas al máximo tu martillo<lf>(nivel 3), podrás ejecutar una Carga<lf>poderosa. Si liberas antes la carga,<lf>ejecutarás un Volteo de carga poderosa,<lf>pero cargar por completo una Carga<lf>poderosa te permitirá ejecutar<lf>el potente Golpe con carga poderosa.
+<string>Si cargas al máximo tu martillo (nivel<lf>3), podrás ejecutar una Carga poderosa.<lf>Si liberas antes la carga, ejecutarás un<lf>Volteo de carga poderosa, pero cargar<lf>por completo te permitirá ejecutar el<lf>potente Golpe con carga poderosa.<lf><lf>Puedes continuar un Big Bang cargado o un<lf>Big Bang final con una Carga poderosa.
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
@@ -463,7 +463,7 @@
 <string>Combo de Machaque giratorio
 <string><REF ActionGuideDataNameText_Wp04_86757720>
 <string><ICON WP04 PL_ATTACK_00>
-<string>Combo de Machaque giratorio
+<string>Un combo encadenado con<lf>Machaque giratorio
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01>
@@ -504,8 +504,8 @@
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string>Un ataque especial que activa los Efectos<lf>de melodía. Si acumulas varias melodías,<lf>puedes tocarlas en orden o elegir<lf>una melodía de la lista con <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00> o <ICON WP05 PL_ATTACK_01>.<lf><lf>Mientras tocas varias melodías,<lf>ejecuta un potente Ritmo de actuación<lf>con <ICON WP05 PL_ATTACK_SP>. Luego, puedes hacer un Bis<lf>con <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> para potenciar y<lf>extender los Efectos de melodía.<lf><lf>Si ejecutas el Ritmo de actuación y<lf>el Bis cuando se activan los Efectos<lf>de melodía, infligirás más daño.
-<string>
+<string>Un ataque especial que activa los Efectos<lf>de melodía. Si acumulas varias melodías,<lf>puedes tocarlas en orden o elegir<lf>una melodía de la lista con <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00> o <ICON WP05 PL_ATTACK_01>.<lf><lf>Mientras tocas varias melodías,<lf>ejecuta un potente Ritmo de actuación<lf>con <ICON WP05 PL_ATTACK_SP>. Luego, puedes hacer un Bis<lf>con <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> para potenciar y<lf>extender los Efectos de melodía.
+<string>Si ejecutas el Ritmo de actuación y<lf>el Bis cuando se activan los Efectos<lf>de melodía, infligirás más daño.
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
 <string>
@@ -513,9 +513,9 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string>Un ataque especial que produce<lf>una burbuja sónica. El tipo de burbuja<lf>sónica que puedas crear dependerá<lf>de la cornamusa equipada.<lf><lf>Al crear una burbuja sónica, puedes<lf>producir hasta tres notas<lf>con <ICON WP05 PL_ATTACK_00> o <ICON WP05 PL_ATTACK_01> o <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>.
+<string>Un ataque especial que produce<lf>una Burbuja sónica. El tipo de Burbuja<lf>sónica que puedas crear dependerá<lf>de la cornamusa equipada.<lf><lf>Al crear una Burbuja sónica, puedes<lf>producir hasta tres notas<lf>con <ICON WP05 PL_ATTACK_00> o <ICON WP05 PL_ATTACK_01> o <ICON WP05 PL_ATTACK_00> + <ICON WP05 PL_ATTACK_01>.<lf><lf>Incluso con el arma envainada,<lf>puedes presionar <ICON WP05 PL_ATTACK_SP> + <ICON WP05 PL_DODGE> para<lf>crear una Burbuja sónica
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> con melodía guardada
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>A diferencia de las actuaciones<lf>normales, las especiales ejecutarán<lf>el efecto de melodía único asociado<lf>con tu cornamusa equipada.<lf><lf>Una vez se haya guardado, esta melodía<lf>no se sobreescribirá con otras melodías.
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string>Después de crear una burbuja sónica,<lf>recibirás un efecto de melodía especial<lf>siempre que estés dentro del área<lf>de efecto.<lf><lf>También resonará mientras tocas<lf>las notas, infligiendo daño a cualquier<lf>monstruo alrededor.
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>Ataca con Actuación especial para<lf>compensar los ataques del monstruo.<lf>Gracias al gran daño que inflige,<lf>se trata de un ataque normal muy útil.
+<string>Ataca con Actuación especial para<lf>compensar los ataques del monstruo.<lf>Gracias al gran daño que inflige,<lf>se trata de un ataque normal muy útil.<lf><lf>También puedes acumular varias<lf>melodías.
 <string>
 <string>Un ataque con Tocar único y potente<lf>que golpea varias veces. Si aciertas<lf>al monstruo con el ataque, también<lf>desencadenarás una ola sónica<lf>perforante que inflige mucho daño.
 <string>
@@ -733,8 +733,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string>Un tipo de guardia con la que<lf>contraatacas automáticamente cada que<lf>bloqueas. Mantén <ICON WP06 PL_ATTACK_SP> o <ICON WP06 PL_ATTACK_01> para cargar. Suelta<lf>en el momento preciso al recibir un<lf>ataque para dar una Contraestocada doble.<lf><lf>Mientras cargas la Contracarga, puedes pasar a<lf>una Guardia potente con <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>. Con ella reduces<lf>mucho las reacciones de tu personaje al recibir<lf>ataques, aunque a cambio perderás resistencia<lf>de forma constante mientras mantengas la pose.
-<string>El contraataque que lanzas tras una<lf>guardia potente gana potencia según<lf>la cantidad y la potencia de los ataques<lf>que hayas bloqueado.
+<string>Un tipo de guardia con la que<lf>contraatacas automáticamente cada vez<lf>que bloqueas. Mantén <ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> o <ICON WP06 merge="PL_ATTACK_01,HOLD_ON"> para<lf>cargar. Suelta en el momento preciso<lf>al recibir un ataque para dar<lf>una Contraestocada doble.<lf><lf>Mientras cargas la Contracarga, puedes<lf>pasar a una Guardia potente con<lf><ICON WP06 PL_ATTACK_SP> + <ICON WP06 PL_DODGE>. Con ella reduces mucho las<lf>reacciones de tu personaje al recibir<lf>ataques, aunque a cambio perderás<lf>resistencia de forma constante mientras<lf>mantengas la pose.
+<string>El contraataque que lanzas tras una<lf>Guardia potente gana potencia según<lf>la cantidad y la potencia de los ataques<lf>consecutivos que hayas bloqueado.
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
 <string>
@@ -754,7 +754,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_894130624>
 <string><ICON WP06 PL_ATTACK_01> tras Guardia con éxito
-<string>Un contraataque hacia delante<lf>que se puede ejecutar tras usar guardia.<lf>Si bien inflige más daño que una<lf>Contraestocada, te hará vulnerable<lf>durante más tiempo.
+<string>Un contraataque hacia delante<lf>que se puede ejecutar tras usar Guardia.<lf>Si bien inflige más daño que una<lf>Contraestocada, te hará vulnerable<lf>durante más tiempo.
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1728314368>
 <string><ICON WP06 PL_AIM><ICON PLUS><ICON WP06 PL_ATTACK_SP_B>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><ICON WP07 PL_ATTACK_00> tras Barrido amplio
-<string>Un ataque que dispara el Cañón<lf>de sierpe. Inflige daño continuado<lf>a la parte que golpea antes de terminar<lf>en una explosión, con lo que inflige daño<lf>capaz de abrasar la piel del monstruo.
-<string>
+<string>Presiona <ICON WP07 PL_ATTACK_00> para disparar un tiro<lf>de sierpe de tu Cañón de sierpe.<lf>Inflige daño repetido a la parte que<lf>impacta antes de terminar con una<lf>explosión, causando daño de fuego<lf>a través de la piel del monstruo.<lf><lf>Presiona <ICON WP07 merge="PL_ATTACK_01,REPEAT_ON"> repetidamente para<lf>seguir con una Ráfaga rápida de sierpe<lf>que dispara proyectiles. Al acabarse,<lf>el Cañón de sierpe disparará<lf>una explosión final.
+<string>Tras usar tu Cañón de sierpe o una<lf>Ráfaga rápida de sierpe, presiona <ICON WP07 PL_ATTACK_00><lf>para continuar con un Tajo en carga<lf>que recarga tus cartuchos y el Cañón<lf>de sierpe.
 <string><REF ActionGuideDataNameText_Wp07_646080000>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01> tras Barrido amplio
-<string>Un ataque que dispara los proyectiles<lf>restantes y el Cañón de sierpe.<lf><lf>Presiona <ICON WP07 PL_ATTACK_00> o <ICON WP07 PL_ATTACK_01> tras Nitro de sierpe total<lf>para seguir con Nitro de sierpe total<lf>múltiple.
+<string>Un ataque que dispara los cartuchos<lf>restantes y un Tiro de sierpe.<lf><lf>Presiona <ICON WP07 PL_ATTACK_00> o <ICON WP07 PL_ATTACK_01> tras Nitro de sierpe total<lf>para seguir con Nitro de sierpe total<lf>múltiple.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,7 +837,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string>Un ataque que carga los proyectiles<lf>antes de dispararlos todos a la vez,<lf>con lo que inflige daño de fuego<lf>capaz de abrasar la piel del monstruo.
+<string>Un ataque que carga los cartuchos<lf>antes de dispararlos todos a la vez,<lf>con lo que inflige daño del elemento<lf>de tu arma capaz de perforar la piel<lf>del monstruo.<lf><lf>El tiempo de carga es reducido<lf>considerablemente después de<lf>una Guardia perfecta, tras destruir<lf>una herida con un Ataque de enfoque:<lf>Taladro dracónico o después de<lf>usar un Tajo en carga.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -849,11 +849,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>Recarga los proyectiles y el Cañón<lf>de sierpe. Bloquearás los ataques<lf>automáticamente al recargar.
+<string>Recarga los cartuchos y el Tiro<lf>de sierpe. Bloquearás los ataques<lf>automáticamente al recargar.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01> durante un combo
-<string>Recarga solamente los proyectiles.<lf>Bloquearás los ataques<lf>automáticamente al recargar.
+<string>Recarga solamente los cartuchos.<lf>Bloquearás los ataques<lf>automáticamente al recargar.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m26915160>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -861,13 +861,13 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
 <string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>Un ataque perforante con embestida<lf>efectivo contra las heridas. Si aciertas<lf>en la herida o punto débil de un monstruo,<lf>podrás alargar el ataque y te permitirá<lf>disparar el cañón de sierpe.<lf><lf>También puedes disparar<lf>el cañón de sierpe antes si presionas <ICON WP07 PL_ATTACK_SP_B><lf>durante el ataque perforante.
+<string>Un ataque perforante con embestida<lf>efectivo contra las heridas. Si aciertas<lf>en la herida o punto débil de un monstruo,<lf>podrás alargar el ataque y te permitirá<lf>terminar con el Tiro de sierpe.<lf><lf>También puedes disparar<lf>el Tiro de sierpe antes si presionas <ICON WP07 PL_ATTACK_SP_B><lf>durante el ataque perforante.
 <string>
 <string><REF RefEquipment_SORT_0004>
-<string>Hay tres tipos de proyectiles:<lf>normales, anchos y largos.<lf><lf>Los normales tienen más capacidad<lf>que ningún otro.<lf>Los anchos ofrecen proyectiles<lf>y fuego de wyvern más potentes.<lf>Los largos ofrecen ataques más<lf>potentes con el cañón de sierpe.
+<string>Hay tres tipos de municiones:<lf>normales, anchos y largos.<lf><lf>Los cartuchos normales tienen<lf>más capacidad que ningún otro.<lf>Los anchos ofrecen proyectiles<lf>y Fuego de wyvern más potentes.<lf>Los largos ofrecen ataques más<lf>potentes con el Cañón de sierpe.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_1164200704>
-<string>La munición necesaria para ejecutar<lf>ataques con proyectiles. Cada disparo<lf>consume un proyectil, que se puede<lf>recuperar rápidamente con Recarga<lf>o Recarga rápida.<lf><lf>Si tu barra de afilado está en rojo,<lf>no podrás realizar ataques de disparo<lf>(aunque tengas munición restante).
+<string>La munición necesaria para ejecutar<lf>ataques con cartuchos. Cada disparo<lf>consume un cartucho, que se puede<lf>recuperar rápidamente con Recarga<lf>o Recarga rápida.<lf><lf>Si tu barra de afilado está en rojo,<lf>no podrás realizar ataques de disparo<lf>(aunque tengas munición restante).
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1336808448>
 <string>La munición necesaria para usar<lf>el cañón de sierpe. Se consume<lf>con cada uso del cañón de sierpe<lf>y se puede recuperar con Recarga.
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE> Hacha espada
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string>Un combo del Modo hacha básico:<lf><ICON WP08 PL_ATTACK_00> Hacha: Tajo descendente →<lf><ICON WP08 PL_ATTACK_00> Hacha: Tajo lateral →<lf><ICON WP08 PL_ATTACK_00> Hacha: Tajo en ráfaga espiral.<lf><lf>Hacha: Tajo en ráfaga espiral recupera<lf>una gran cantidad de tu barra de cambio.<lf><lf>Usa <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> para ejecutar<lf>Hacha: Tajo frontal, un ataque de medio<lf>alcance con desplazamiento hacia adelante.
+<string>Un combo del Modo hacha básico:<lf><ICON WP08 PL_ATTACK_00> Hacha: Tajo descendente →<lf><ICON WP08 PL_ATTACK_00> Hacha: Tajo lateral doble →<lf><ICON WP08 PL_ATTACK_00> Hacha: Tajo en ráfaga espiral.<lf><lf>Hacha: Tajo en ráfaga espiral recupera<lf>una gran cantidad de tu barra de cambio.<lf><lf>Usa <ICON WP08 PL_MOVE_FRONT> + <ICON WP08 PL_ATTACK_00> para ejecutar<lf>Hacha: Tajo frontal, un ataque de medio<lf>alcance con desplazamiento hacia adelante.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> ejecutará en forma continua<lf>Hacha: Revés salvaje. Tras ejecutar<lf>Hacha: Revés salvaje al menos dos veces,<lf>presiona <ICON WP08 PL_ATTACK_00> para Hacha: Golpe pesado,<lf>que te pondrá en el Modo hacha poderosa.<lf><lf>Usa <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01> para ejecutar<lf>Hacha: Tajo descendente frontal,<lf>un ataque embistiendo a larga<lf>distancia.
+<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> ejecutará en forma continua<lf>Hacha: Revés salvaje. Tras ejecutar<lf>Hacha: Revés salvaje al menos dos veces,<lf>presiona <ICON WP08 PL_ATTACK_00> para Hacha: Golpe pesado,<lf>que te pondrá en el Modo hacha poderosa.<lf><lf>Después del tercer golpe, Hacha: Revés<lf>salvaje incrementa su poder, potenciando<lf>también los siguientes Hacha: Golpe pesado<lf>y Hacha: Barrido y mutación.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
 <string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>Un tajo ascendente capaz de compensar<lf>los ataques de los monstruos.<lf><lf>Si tu ataque derriba al monstruo,<lf>presiona <ICON WP08 PL_ATTACK_00> para ejecutar<lf>Hacha: Golpe pesado encadenado,<lf>tras lo que pasarás a Modo hacha<lf>poderosa, o presiona <ICON WP08 PL_ATTACK_SP> para ejecutar<lf>Hacha: Tajo mutante encadenado,<lf>lo que te pondrá en Modo espada.
+<string>Un Tajo ascendente capaz de compensar<lf>los ataques de los monstruos. Puede<lf>retrasarse con <ICON WP08 merge="PL_ATTACK_00,HOLD_ON"> + <ICON WP08 merge="PL_ATTACK_01,HOLD_ON">.<lf><lf>Si tu ataque derriba al monstruo,<lf>presiona <ICON WP08 PL_ATTACK_00> para ejecutar<lf>Hacha: Golpe pesado encadenado,<lf>tras lo que pasarás a Modo hacha<lf>poderosa, o presiona <ICON WP08 PL_ATTACK_SP> para ejecutar<lf>Hacha: Tajo mutante encadenado,<lf>lo que te pondrá en Modo espada.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><ICON WP08 PL_ATTACK_00> tras una Compensación perfecta
@@ -1013,7 +1013,7 @@
 <string><ICON WP08 PL_ATTACK_00>
 <string>Un combo básico para llenar la barra<lf>de cambio mientras estás en el Modo<lf>hacha.<lf><lf>Usa <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> para iniciar el combo<lf>con Hacha: Tajo frontal o <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01><lf>para iniciarlo con<lf>Hacha: Tajo descendente frontal.<lf><lf>La posición es clave, así que elige<lf>tu ataque según la distancia<lf>hasta el objetivo.
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string>Hacha: Tajo lateral doble
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1066,7 +1066,7 @@
 <string><ICON WP_CHARGEBLADE> Hacha cargada
 <string><REF ActionGuideDataNameText_Wp09_m584458432>
 <string><ICON WP09 PL_ATTACK_00>
-<string>Inicio para combo básico.<lf><lf><ICON WP09 PL_ATTACK_00> Espada: Tajo suave →<lf><ICON WP09 PL_ATTACK_00> Espada: Contragolpe →<lf><ICON WP09 PL_ATTACK_00> Espada: Tajo giratorio.
+<string>Inicio para combo básico.<lf><lf><ICON WP09 PL_ATTACK_00> Espada: Tajo débil →<lf><ICON WP09 PL_ATTACK_00> Espada: Contragolpe →<lf><ICON WP09 PL_ATTACK_00> Espada: Tajo giratorio.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1630431488>
 <string><ICON WP09 merge="PL_ATTACK_01,HOLD_ON">→<ICON WP09 PL_ATTACK_01><ICON RELEASE>
@@ -1078,10 +1078,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Usa el escudo para protegerte.<lf>Si te proteges en el momento justo,<lf>realizarás una Guardia perfecta.<lf><lf>Si tienes éxito, presiona <ICON WP09 PL_ATTACK_00><lf>para ejecutar un Tajo de hacha salvaje.
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><ICON WP09 PL_ATTACK_00> tras una Guardia perfecta
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
 <string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
@@ -1096,7 +1096,7 @@
 <string>Gasta viales para ganar Bonus elemental;<lf>esto mejorará tu guardia y te permitirá<lf>ejecutar Hacha: superdescarga elemental<lf>amplificada.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> mientras cargas
+<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> mientras cargas con Bonus elemental
 <string>Potencia el hacha cargada tras<lf>un Bonus elemental. Si está<lf>aumentada, los ataques a los<lf>monstruos no serán rechazados.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
@@ -1117,8 +1117,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
 <string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>La Descarga elemental amplificada puede<lf>encadenarse con <ICON WP09 PL_ATTACK_01> para Hacha: Seg.<lf>descarga elemental amplificada.<lf><lf>Mantén <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> o <ICON WP09 PL_ATTACK_01> en Modo hacha poderosa<lf>para lanzar varios golpes muy dañinos.<lf><lf>Presiona <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> (con Bonus elemental) para<lf>ejecutar un Hacha: Superdescarga<lf>elemental amplificada o <ICON WP09 PL_ATTACK_SP> (mientras<lf>preparas Hacha: Descarga elemental<lf>amplificada) para ejecutar un Tajo<lf>rotatorio elemental que activa<lf>el Bonus elemental.
-<string>
+<string>La Descarga elemental amplificada puede<lf>encadenarse con <ICON WP09 PL_ATTACK_01> para Hacha: Seg.<lf>descarga elemental amplificada.<lf><lf>Mantén <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> o <ICON WP09 PL_ATTACK_01> en Modo<lf>hacha poderosa para lanzar varios<lf>golpes muy dañinos.<lf><lf>Presiona <ICON WP09 PL_ATTACK_01> para ejecutar un Hacha:<lf>Segunda descarga elemental amplificada,<lf>el cual puede compensar. Puedes<lf>retrasarlo si usas <ICON WP09 merge="PL_ATTACK_01,HOLD_ON">.
+<string>Mientras Bonus elemental está<lf>activado, presiona <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> para<lf>ejecutar Hacha: Superdescarga<lf>elemental amplificada.<lf>Durante la preparación de<lf>Hacha: Descarga elemental amplificada,<lf>presiona <ICON WP09 PL_ATTACK_SP> para realizar un Tajo<lf> giratorio elemental que también activa<lf>Bonus elemental.
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
 <string>Un ataque que hará que tu arma mute<lf>de Modo hacha a Modo espada.
@@ -1131,7 +1131,7 @@
 <string>El hacha cargada puede cambiar entre<lf>dos modos: Modo espada y Modo hacha.<lf>Si tu escudo está preparado mientras<lf>cambias de modo, te protegerás<lf>automáticamente de los ataques.
 <string>
 <string>Ataques protectores
-<string>Algunos ataques en el Modo espada<lf>también pueden usar guardia. Si usas<lf>el movimiento mientras el escudo<lf>está frente al ataque inminente,<lf>usarás la guardia automáticamente.<lf><lf>Tras bloquear con éxito con uno<lf>de estos ataques del Modo espada,<lf>presiona <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> (con Bonus elemental)<lf>para encadenar con<lf>Hacha: Superdescarga elemental<lf>amplificada.
+<string>Algunos ataques en el Modo espada<lf>también pueden usar Guardia. Si usas<lf>el movimiento mientras el escudo<lf>está frente al ataque inminente,<lf>usarás la guardia automáticamente.<lf><lf>Tras bloquear con éxito con uno<lf>de estos ataques del Modo espada,<lf>usa <ICON WP09 PL_ATTACK_00> + <ICON WP09 PL_ATTACK_01> (con Bonus elemental) para<lf>encadenar con Hacha: Superdescarga<lf>elemental amplificada.
 <string>
 <string>Barra de carga
 <string>Los ataques con espada te permiten<lf>guardar energía de espada,<lf>que se puede usar para llenar los viales<lf>cuando la barra esté en amarillo o más.<lf><lf>Si acumulas demasiada energía de espada,<lf>tus ataques se rechazarán.
@@ -1140,7 +1140,7 @@
 <string>Mejora tu guardia en el modo espada<lf>y te permitirá ejecutar Hacha:<lf>superdescarga elemental amplificada.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1125949696>
-<string>Mejora tus ataques de espada<lf>con los efectos de los viales.<lf>Potencia el daño y evita<lf>que tus ataques sean desviados.
+<string>Mejora tus ataques de espada con los<lf>efectos de los viales. Potencia el daño<lf>y evita que tus ataques sean desviados.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m701543936>
 <string>El Modo hacha poderosa reduce<lf>el uso de viales y te permite<lf>realizar ataques potentes<lf>multigolpes en Modo hacha.<lf><lf>Tras ejecutar una Guardia perfecta,<lf>puedes usar Tajo de hacha salvaje,<lf>que mejorará tus ataques durante un<lf>breve período de tiempo.
@@ -1212,7 +1212,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_816598592>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
-<string>Ordena a tu kinsecto que ataque a<lf>una parte de monstruo marcada por<lf>tu retícula para recoger extractos.<lf><lf>Mantén <ICON WP10 PL_ATTACK_SP>: Mostrar la retícula<lf>Presiona <ICON WP10 PL_ATTACK_SP>: Marcar objetivo
+<string>Ordena a tu kinsecto que ataque a<lf>una parte de monstruo marcada por<lf>tu retícula para recolectar extractos.<lf><lf>Mantén <ICON WP10 PL_ATTACK_SP>: Mostrar la retícula<lf>Presiona <ICON WP10 PL_ATTACK_SP>: Marcar objetivo<lf><lf>Cuando el Kinsecto está inmóvil en<lf>el aire, entra en un estado cargado.<lf>Si usas Kinsecto: Extracción otra vez<lf>desatarás una ráfaga más poderosa.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
@@ -1225,9 +1225,9 @@
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01> mientras el kinsecto está volando
 <string>Ordena al kinsecto a que vuelva contigo.<lf>Los extractos que trae de vuelta te<lf>volverán más fuerte.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string>Kinsecto: Marcar objetivo I
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Marcar un objetivo indica a tu<lf>kinsecto que centre sus ataques en<lf>una parte específica del monstruo.<lf><lf>Tu kinsecto atacará la parte<lf>del cuerpo marcada, y dejará<lf>un Efecto de polvo tras de sí.
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
 <string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
@@ -1248,17 +1248,17 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>Un ataque de estocada efectivo<lf>contra heridas.<lf><lf>Si aciertas en una herida o punto débil<lf>con éxito, tu kinsecto perforará<lf>al monstruo y recolectará extractos<lf>rojos, blancos y naranjas.
+<string>Un ataque de estocada efectivo<lf>contra heridas. Puede realizarse<lf>también en el aire.<lf><lf>Si aciertas en una herida o punto débil<lf>con éxito, tu kinsecto perforará<lf>al monstruo y recolectará extractos<lf>rojos, blancos y naranjas.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON"> con extracto rojo
-<string>Con extracto rojo guardado, mantén <ICON WP10 PL_ATTACK_01> para<lf>cargar y suéltalo lanzar un tajo descendente<lf>(en suelo) o una estocada descendente (en el<lf>aire). También puedes lanzar estos ataques<lf>con <ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>. Ten en cuenta que la carga se<lf>puede mantener mientras lanzas otros ataques.<lf><lf>Presiona <ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> (con los tres extractos<lf>almacenados) tras un Tajo o una<lf>Estocada descendente para desatar un<lf>potente remate. Mientras que el<lf>remate consume los tres extractos, tu<lf>kinsecto se reabastecerá de extractos<lf>que haya recogido durante el remate.
+<string>Con extracto rojo guardado, mantén <ICON WP10 PL_ATTACK_01><lf>para cargar y la carga se mantendrá<lf>incluso tras ejecutar otras acciones.<lf>Suelta <ICON WP10 PL_ATTACK_01> al poco rato<lf>para ejecutar un Tajo descendente<lf>(en suelo) o una Estocada descendente<lf>(en el aire).<lf><lf>Estos ataques se pueden encadenar<lf>con otros, y también se pueden lanzar<lf>sin cargar antes con <ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
-<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> con tres extractos
+<string><ICON WP10 PL_AIM> + <ICON WP10 PL_ATTACK_01> con 3 extractos
 <string>
 <string>Kinsectos
 <string>Insectos que luchan junto a ti y siguen<lf>las instrucciones de tu glaive insecto.<lf>Los kinsectos pueden recolectar<lf>diferentes extractos de los monstruos<lf>que ayudarán a potenciarte. Puedes<lf>equiparte y reforzar varios kinsectos.
@@ -1267,14 +1267,14 @@
 <string>Si atacas mientras apuntas con <ICON WP10 PL_AIM> durante<lf>el Modo enfoque, tu kinsecto atacará<lf>al monstruo y recolectará extractos<lf>al mismo tiempo.<lf><lf>La trayectoria del kinsecto también cambia<lf>según tus ataques.
 <string>
 <string><REF RefStatus_0008_002_00>
-<string>Los kinsectos dejan tras de sí una nube<lf>de polvo llamada Polvo de kinsecto<lf>cuando atacan la parte del monstruo<lf>marcada. Si atacas el polvo, explotará<lf>y generará diferentes efectos.<lf><lf><COLOR preset="TXT_Accent">Nitro</COLOR>: Genera nitro<lf><COLOR preset="TXT_Accent">Veneno</COLOR>: Genera veneno<lf><COLOR preset="TXT_Accent">Parálisis</COLOR>: Genera parálisis<lf><COLOR preset="TXT_Accent">Recuperación</COLOR>: Recupera ligeramente<lf>tu salud
-<string>
+<string>Los kinsectos dejan tras de sí una nube<lf>de polvo llamada Polvo de kinsecto<lf>cuando atacan la parte del monstruo<lf>marcada.<lf><lf>Detona el polvo al atacar con  un<lf>Golpe descendente, Tajo remolino<lf>o Tajo remolino invertido, lo que<lf>desencadena varios efectos. Usar<lf>diversos tipos de Polvo de Kinsecto<lf>a la vez potencia sus efectos.<lf>
+<string><COLOR preset="TXT_Accent">Nitro</COLOR>: Acumula nitro<lf><COLOR preset="TXT_Accent">Veneno</COLOR>: Acumula veneno<lf><COLOR preset="TXT_Accent">Parálisis</COLOR>: Acumula parálisis<lf><COLOR preset="TXT_Accent">Recuperación</COLOR>: Recupera un poco salud
 <string>Extractos
 <string>Una sustancia que se extrae de los<lf>monstruos. Hay cuatro tipos: roja,<lf>blanca, naranja y verde. El color<lf>que se extrae es diferentes según<lf>las partes de cada monstruo.<lf><lf>Absorbe los extractos recolectados<lf>al llamar a un kinsecto. Cada color<lf>otorga un efecto diferente. Si absorbes<lf>varios colores, se producirán aún más<lf>efectos. Estos finalizarán tras<lf>un período de tiempo.
 <string>
 <string>Efectos de extractos
-<string>Cada color de extracto otorga<lf>diferentes efectos. Combina varios<lf>colores para producir aún más efectos.<lf><lf><COLOR preset="TXT_Accent">Rojo</COLOR>: Te permite cargar con <ICON WP10 PL_ATTACK_01><lf><COLOR preset="TXT_Accent">Blanco</COLOR>: Aumenta la velocidad a la que<lf>te mueves y la altura del salto<lf><COLOR preset="TXT_Accent">Naranja</COLOR>: Evita que te derriben con<lf>el arma desenvainada<lf><COLOR preset="TXT_Accent">Rojo+Blanco</COLOR>: Potencia el ataque<lf><COLOR preset="TXT_Accent">Blanco+Naranja</COLOR>: Potencia la defensa<lf><COLOR preset="TXT_Accent">Rojo+Blanco+Naranja</COLOR>: altera algunos ataques,<lf>reduce las ráfagas de viento, los temblores<lf>y los rugidos y aumenta aún más el ataque.
-<string>
+<string>Cada color de extracto otorga<lf>diferentes efectos. Combina varios<lf>colores para producir aún más efectos.
+<string><COLOR preset="TXT_Accent">Rojo</COLOR>: Te permite cargar con <ICON WP10 PL_ATTACK_01><lf><COLOR preset="TXT_Accent">Blanco</COLOR>: Aumenta la velocidad y<lf>la altura de tu salto<lf><COLOR preset="TXT_Accent">Naranja</COLOR>: Anula los derribos con el<lf>arma desenvainada<lf><COLOR preset="TXT_Accent">Verde</COLOR>: Recupera la salud<lf><COLOR preset="TXT_Accent">Rojo + Blanco</COLOR>: Aumenta el ataque<lf><COLOR preset="TXT_Accent">Blanco + Naranja</COLOR>: Aumenta la defensa<lf><COLOR preset="TXT_Accent">Rojo + Blanco + Naranja</COLOR>: Altera algunos<lf>ataques, reduce las ráfagas de vientos<lf>mayores, temblores de tierra y rugidos,<lf>además de aumentar el ataque.
 <string>Combo básico
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
 <string><ICON WP10 PL_ATTACK_00>
@@ -1290,15 +1290,15 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Combo de polvo de kinsecto
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Un combo que consiste en marcar un<lf>objetivo para que tu kinsecto<lf>ataque, evadir hacia atrás y<lf>avanzar hacia delante para detonar<lf>el polvo que deja tu kinsecto.<lf><lf>También puede seguirse<lf>con otros ataques.
+<string>Un combo que consiste en marcar un<lf>objetivo para que tu kinsecto ataque,<lf>y continúa con un golpe para detonar<lf>el polvo que deja tu kinsecto.
 <string>
-<string>Impulso (Atrás)
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Combo en el aire
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
@@ -1317,10 +1317,10 @@
 <string>Un combo potente que<lf>consume los tres extractos.<lf><lf>Puedes emparejar un Combo de<lf>kinsecto con un Tajo en salto hasta<lf>la parte de Tajo remolino del combo.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
@@ -1340,7 +1340,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><ICON WP13 PL_ATTACK_01> tras disparar
-<string>Presiona <ICON WP13 PL_ATTACK_01> tras disparar un Disparo<lf>perseguidor, un ataque más fuerte<lf>que también restaura más energía<lf>de Fuego rápido que uno normal.<lf><lf>No se puede encadenar tras disparar<lf>Nitro enfocado ni munición especial.
+<string>En modo enfoque, presiona <ICON WP13 PL_ATTACK_01> tras<lf>disparar un Disparo perseguidor, un<lf>ataque más fuerte que el normal y que<lf>llena más la barra de Fuego rápido.<lf><lf>No se puede encadenar tras disparar<lf>munición especial ni Nitro enfocado.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
@@ -1348,11 +1348,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>Cambia tu modo de disparo actual al<lf>Modo fuego rápido lo que te permite<lf>disparar rápidamente.<lf><lf>Si presionas <ICON WP13 PL_ATTACK_01> de nuevo, te cambiará<lf>de vuelta al Modo estándar.
+<string>Cambia tu modo de disparo actual al Modo<lf>fuego rápido lo que te permite disparar<lf>rápidamente ciertos tipos de munición.<lf><lf>Si presionas <ICON WP13 PL_ATTACK_01> de nuevo, te cambiará<lf>de vuelta al Modo estándar.<lf><lf>Con el arma envainada, presiona <lf><ICON WP13 PL_ATTACK_SP> + <ICON WP13 PL_ATTACK_01>  o <ICON WP13 PL_ATTACK_00> + <ICON WP13 PL_ATTACK_01> para desenvainar<lf>tu arma y cambiar al mismo tiempo<lf>al modo de fuego rápido.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string>Usa la munición especial equipada.<lf><lf>Puedes utilizar un Estallido wyvern<lf>o cargar munición adhesiva<lf>y disparar con <ICON WP13 PL_ATTACK_SP>.
+<string>Usa la munición especial equipada.<lf><lf>Puedes utilizar un Estallido wyvern<lf>o cargar munición adhesiva<lf>y disparar con <ICON WP13 PL_ATTACK_SP>.<lf><lf>Contradisparo wyvern puede compensar.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
@@ -1384,7 +1384,7 @@
 <string>Coloca una bomba que detona cuando es<lf>atacada. La munición explosiva se<lf>recuperará poco a poco con el tiempo.
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>Usa <ICON WP13 PL_ATTACK_SP> para disparar un tipo<lf>especial de munición que se adhiere<lf>a los monstruos. Atacar la munición<lf>adherida al monstruo aumentará el<lf>daño que infligirá al explotar.<lf><lf>La munición se recuperará poco a<lf>poco con el tiempo.
+<string>Tras cargar Munición adhesiva, usa<lf><ICON WP13 PL_ATTACK_SP> para disparar un tipo especial de<lf>munición que se adhiere a los monstruos.<lf><lf>Sigue atacando la Munición adhesiva<lf>para aumentar el daño que inflige al<lf>explotar. La explosión también llena<lf>la barra de fuego rápido.<lf><lf>La munición se recuperará poco a<lf>poco con el tiempo.
 <string>
 <string><ICON WP_HEAVYBOWGUN> Ballesta pesada
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,14 +1400,14 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string>Recarga la munición seleccionada.<lf>Usa <ICON WP12 merge="PL_ATTACK_00,HOLD_ON"> para recargar toda la<lf>munición en orden.
+<string>Recarga la munición seleccionada.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string>Cambia de modo de disparo al Modo<lf>ignición, lo que te permite disparar<lf>rápidamente municiones especiales.<lf><lf>Si presionas <ICON WP12 PL_ATTACK_01> de nuevo, te cambiará<lf>de vuelta al Modo estándar.
+<string>Cambia de modo de disparo al Modo<lf>ignición, lo que te permite disparar<lf>rápidamente municiones especiales.<lf><lf>Si presionas <ICON WP12 PL_ATTACK_01> de nuevo, te cambiará<lf>de vuelta al Modo estándar.<lf><lf>Con el arma envainada, usa  <ICON WP12 PL_ATTACK_SP> + <ICON WP12 PL_ATTACK_01><lf>o <ICON WP12 PL_ATTACK_00> + <ICON WP12 PL_ATTACK_01> para envainar tu arma y<lf>a la vez cambiar al Modo ignición.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00> + <ICON WP12 PL_ATTACK_01>
 <string>Una guardia con tu ballesta pesada.<lf><lf>Si ejecutas la Guardia perfecta en<lf>el momento concreto, podrás usar<lf>un paso lateral especial.<lf><lf>También puedes usar la guarda<lf>automática sin presionar nada,<lf>según tu posición actual.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
@@ -1428,13 +1428,13 @@
 <string>Munición especial que se puede usar<lf>durante el Modo ignición.<lf><lf>La munición perforará poco a poco a<lf>los objetos, y la potencia aumentará<lf>cuando aciertes al objetivo.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string>Munición especial que se puede usar<lf>durante el Modo ignición.<lf><lf>Desata un ataque a corta distancia<lf>con un efecto de compensación.<lf>Mantén presionado <ICON WP12 PL_ATTACK_00> para aumentar<lf>la potencia al disparar.
+<string>Munición especial que se puede usar<lf>durante el Modo ignición.<lf><lf>Desata un ataque a corta distancia<lf>con un efecto de compensación.<lf>Mantén presionado <ICON WP12 merge="PL_ATTACK_00,HOLD_ON"> para aumentar<lf>la potencia al disparar.<lf><lf>Hacer un ataque compensado exitosamente<lf>llena tu barra de ignición.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
-<string>Munición especial que se puede usar<lf>durante el Modo ignición.<lf><lf>Desata un ataque a media distancia<lf>que afecta a un gran área.
+<string>Munición especial que se puede usar<lf>durante el Modo ignición.<lf>Desata un ataque a media distancia<lf>que afecta a una gran área.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>Acierta en la herida o punto débil<lf>de un monstruo para provocar<lf>una explosión que inflige un daño<lf>considerable.<lf><lf>La munición se restaurará<lf>automáticamente con el tiempo.
+<string>Acierta en la herida o punto débil<lf>de un monstruo para provocar<lf>una explosión que inflige un daño<lf>considerable que llena tu barra de<lf>ignición.<lf><lf>La munición se restaurará<lf>automáticamente con el tiempo.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
@@ -1465,10 +1465,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>Un movimiento especial que se<lf>puede realizar mientras apuntas.<lf><lf>Sincronízalo con el ataque inminente de<lf>un monstruo para ejecutar una Evasión<lf>experta. Esto aumentará tu nivel de<lf>carga, te restaurará resistencia y<lf>llenará la Barra de flecha trampa.<lf><lf>Una Evasión experta ejecutada en el<lf>momento perfecto te restaurará aún<lf>más resistencia y llenará la Barra<lf>de flecha trampa en mayor medida.
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
 <string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
@@ -1488,7 +1489,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>Carga el vial seleccionado.<lf><lf>Mientras está cargado, abre<lf>el menú de viales y presiona <ICON WP11 PL_ATTACK_00><lf>para desequipar el vial seleccionado.
+<string>Carga el vial seleccionado.<lf><lf>Selecciona desequipar en<lf>el menú de viales y presiona <ICON WP11 PL_ATTACK_00><lf>para desequipar el vial seleccionado.<lf><lf>Con el arma envainada, presiona<lf><ICON WP11 PL_ATTACK_SP> + <ICON WP11 PL_ATTACK_00> para desenvainar tu arma<lf>y aplicar el vial seleccionado a la vez.<lf>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
@@ -1496,13 +1497,13 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>Un ataque efectivo contra las heridas.<lf>Apunta la retícula hacia una herida o<lf>rastreador para lanzar una flecha<lf>rastreadora que impactará sobre varias<lf>zonas del monstruo.<lf><lf>Carga hasta tres niveles para aumentar<lf>la cantidad de flechas y lanza un ataque<lf>a continuación cuando aciertes en una<lf>herida.
+<string>Un ataque efectivo contra las heridas.<lf>Apunta la retícula hacia una herida o<lf>rastreador para lanzar una flecha<lf>rastreadora que impactará sobre varias<lf>zonas del monstruo.<lf><lf>Carga hasta tres niveles para aumentar<lf>la cantidad de flechas y lanza un ataque<lf>a continuación cuando aciertes en una<lf>herida.<lf><lf>Alcanzarás un nivel tres de carga luego<lf>de que el ataque encadenado golpee.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string>Una barra necesaria para cargar flechas<lf>rastreadoras y viales.<lf><lf>Cuando conectes ataques, o al hacer<lf>una Evasión experta con éxito, la barra<lf>se llenará. La barra se consumirá al<lf>cargar un rastreador o un vial.
 <string>
 <string>Rastreador y Flecha rastreadora
-<string>Tras disparar un rastreador,<lf>las flechas seguirán apuntando<lf>hacia él hasta que explote.
+<string>Tras disparar un rastreador a un monstruo,<lf>las flechas posteriores se dirigirán hacia<lf>él. El rastreador detonará tras un periodo<lf>de tiempo determinado, poniendo fin al<lf>efecto de seguimiento.<lf><lf>Mientras el rastreador esté activo, se pueden<lf>disparar flechas con una potencia cercana a<lf>la máxima sin necesidad de cargarlas. Sin<lf>embargo, sigue siendo posible cargarlas.
 <string>
 <string>Tipos de vial
 <string>Los viales añaden efectos a tus flechas.<lf><lf>- Vial de potencia: Aumenta el daño.<lf>- Vial quemarropa: Reduce el alcance,<lf>pero aumenta el daño.<lf>- Vial perforante: Aumenta el alcance<lf>y la perforación.<lf>- Vial de veneno: Añade veneno.<lf>- Vial paralizante: Añade parálisis.<lf>- Vial de sueño: Añade sueño.<lf>- Vial de nitro: Añade nitro.<lf>- Vial de fatiga: Añade Aturdimiento/Fatiga.

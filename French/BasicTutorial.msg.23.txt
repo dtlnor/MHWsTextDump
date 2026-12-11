@@ -82,12 +82,6 @@
 <string><REF Item_IT_155>
 <string><REF Item_IT_EXP_155>
 <string>
-<string><REF Item_IT_813>
-<string><REF Item_IT_EXP_813>
-<string>
-<string><REF Item_IT_814>
-<string><REF Item_IT_EXP_814>
-<string>
 <string><REF Item_IT_189>
 <string><REF Item_IT_EXP_189>
 <string>
@@ -132,9 +126,6 @@
 <string>
 <string><REF Item_IT_469>
 <string><REF Item_IT_EXP_469>
-<string>
-<string><REF Item_IT_820>
-<string>Un antique canon qui peut être chargé dans<lf>votre fronde, obtenu en le faisant tomber<lf>de la peau d'un Gogmazios.<lf><lf>Chargez l'énergie avec <ICON merge="PL_SLINGER_SHOOT,HOLD_ON"> pour relâcher<lf>un puissant rayon énergétique.<lf><lf>Vous pouvez charger le canon à dos de<lf>Seikret et annuler la charge en activant<lf>la visée de la fronde. Charge impossible<lf>avec une épée et un bouclier dégainés.
 <string>
 <string>Couteaux de lancer
 <string><REF Item_IT_EXP_182>
@@ -312,9 +303,6 @@
 <string><ICON ST_MEAL_UP> Effets du repas
 <string>Statut indiquant l'obtention d'effets<lf>en mangeant quelque chose.<lf><lf>Méthode d'obtention :<lf>- Manger un repas
 <string>
-<string><ICON ST_POISON> Poison
-<string>Affliction réduisant votre vie au fil<lf>du temps. Se produit une fois<lf>l'affliction suffisamment accumulée.<lf><lf>Méthodes de guérison :<lf>- Utiliser un antidote ou remède d'herbe<lf>- Attendre qu'elle se dissipe
-<string>
 <string><ICON ST_PARALYSIS> Paralysie
 <string><INPUTMSG MsgGUI600200_00_020>
 <string><INPUTMSG MsgGUI600200_00_020_01>
@@ -333,7 +321,7 @@
 <string><ICON ST_STUN> Étourdissement avec un flash
 <string><INPUTMSG MsgGUI600200_00_022>
 <string><INPUTMSG MsgGUI600200_00_022_01>
-<string><ICON ST_STRING> Toile
+<string><ICON ST_STRING_SMALL> Toile (P) / <ICON ST_STRING> Toile (G)
 <string><INPUTMSG MsgGUI600200_00_023>
 <string><INPUTMSG MsgGUI600200_00_023_01>
 <string><ICON ST_ICE_RESTRAINT> Fléau-givre
@@ -381,9 +369,6 @@
 <string>Chaleur
 <string>Affliction réduisant lentement votre<lf>vie dans certaines zones.<lf><lf>Méthodes de guérison :<lf>- Utiliser une boisson fraîche<lf>- Collecter des glacianilles
 <string>
-<string><ICON ST_COLABO01_00> Malus de PV
-<string>Réduit votre vie maximum pendant<lf>un certain temps. Plus les cumuls<lf>de l'affliction augmentent, plus votre<lf>vie maximum est réduite.<lf><lf>Méthodes de guérison :<lf>- Attendre qu'elle se dissipe lorsque<lf>vous n'avez pas l'inimitié du monstre.<lf>(L'inimitié est indiquée par une ligne<lf>rouge dirigée vers vous).
-<string>
 <string>Arme rengainée
 <string><INPUTMSG MsgGUI600200_00_025>
 <string><INPUTMSG MsgGUI600200_00_025_01>
@@ -407,12 +392,6 @@
 <string>
 <string><REF Item_IT_21>
 <string>L'aiguisoir est un objet qui restaure<lf>le tranchant d'une arme. Il est toujours<lf>disponible en tant qu'objet de base.<lf><lf>Vous pouvez l'utiliser même lorsque votre<lf>arme est dégainée en l'ajoutant au menu<lf>radial ou en lui assignant un raccourci.
-<string>
-<string>Talent d'armure : Savoir-faire
-<string>Talent qui augmente la taille de<lf>la jauge de tranchant. La couleur<lf>de la jauge dépend de l'arme.<lf><lf>Les détails de l'augmentation de<lf>la jauge de tranchant sont visibles<lf>dans le menu Équipement du menu<lf>de jeu.
-<string>
-<string>Talent d'armure : Acier trempé
-<string>Acier trempé est un talent qui s'active<lf>lors de l'utilisation d'un aiguisoir.<lf>Il réduit la vitesse à laquelle l'arme<lf>perd de son tranchant.
 <string>
 <string>Mode Focus
 <string>Mode Focus
@@ -450,18 +429,6 @@
 <string><REF RefMenu_110_14>
 <string><REF Item_IT_161>
 <string>La cape caméléon permet de vous cacher<lf>temporairement aux yeux des monstres.<lf>L'effet prend fin immédiatement si vous<lf>attaquez ou subissez des dégâts.<lf><lf>Contrairement aux autres outils de survie,<lf>cette cape fonctionne comme un objet de<lf>base que vous portez toujours sur vous.
-<string>
-<string><REF Item_IT_626>
-<string>La cape immuable ignore certaines<lf>attaques, protège des bourrasques,<lf>des cris et des secousses, en plus<lf>de réduire les dégâts subis.<lf><lf>Subir des dégâts réduit la durée<lf>d'utilisation.
-<string>
-<string><REF Item_IT_627>
-<string>La cape régénératrice restaure<lf>progressivement votre vie.<lf>La récupération de vie est accélérée<lf>si vous ne subissez pas de dégâts<lf>pendant un certain temps après avoir<lf>subi une attaque.<lf><lf>En outre, attaquer des monstres<lf>permet de regagner de la vie.
-<string>
-<string><REF Item_IT_628>
-<string>La cape d'évasion prolonge la période<lf>pendant laquelle vous ne subissez pas<lf>de dégâts lorsque vous esquivez<lf>l'attaque d'un monstre.<lf><lf>De plus, les esquives réussies au<lf>dernier moment augmentent<lf>temporairement votre puissance<lf>d'attaque.
-<string>
-<string><REF Item_IT_629>
-<string>Lorsqu'elle est équipée, la cape<lf>corrompue réduit la vie mais augmente<lf>l'affinité et les performances des armes.<lf>Attaquer les monstres de manière répétée<lf>augmentera davantage votre attaque et<lf>votre affinité.
 <string>
 <string>Apprendre à chasser
 <string>Sur le dos d'un monstre
@@ -537,114 +504,4 @@
 <string>Piéger un monstre
 <string>
 <string>Bombes tranquillisantes
-<string>
-<string>Furie
-<string>Les monstres infectés par la Furie<lf>entrent dans un état dit de furie.<lf><lf>Les monstres en furie renoncent<lf>à leurs habitudes de sommeil<lf>et d'alimentation, et sont plus<lf>agressifs et violents que les<lf>spécimens normaux.<lf><lf>Le virus de la Furie réduit aussi<lf>l'espérance de vie et la vie des<lf>monstres.
-<string>
-<string>Gardiens
-<string>Les Gardiens sont des monstres<lf>artificiels créés par une civilisation<lf>ancienne. Ils ne peuvent pas se reproduire<lf>et n'ont pas besoin de chasser, car<lf>ils se nourrissent de lait de wyverne.<lf><lf>L'énergie du lait de wyverne leur<lf>permet de guérir les blessures et les<lf>rend beaucoup plus résistants que les<lf>monstres normaux. Leur instinct de survie<lf>les pousse à rester près des sources<lf>d'énergie, et ils sont très territoriaux.
-<string>
-<string>Monstres alpha
-<string>Les monstres alpha ont survécu à<lf>d'innombrables batailles. Ils ont plus<lf>de vie et de puissance d'attaque que<lf>les spécimens ordinaires, ce qui en<lf>fait des adversaires redoutables.<lf><lf>Peut-être à cause de combats violents,<lf>ces monstres présentent des<lf><COLOR preset="TXT_Danger">blessures alpha</COLOR> sur tout le corps.
-<string>
-<string>Blessures alpha
-<string>Le corps des monstres alpha est<lf>couvert de blessures alpha, témoignant<lf>des nombreux combats qu'ils ont<lf>endurés.<lf><lf>Contrairement aux monstres normaux,<lf>les monstres alpha sont déjà couverts<lf>de ces blessures avant que vous ne les<lf>rencontriez. Vous pouvez rouvrir<lf>progressivement les blessures en les<lf>attaquant pour créer des points<lf>faibles.
-<string>
-<string>Charognes
-<string>Avec le temps, les charognes de<lf>monstres commencent à pourrir. Selon<lf>leur état (fraîches ou pourries), vous<lf>pourrez récupérer des matériaux<lf>différents.<lf><lf>En pourrissant, les petits monstres<lf>deviendront parfois des carcasses ou<lf>des pousses de wyverne, sur lesquelles<lf>vous pourrez récupérer des matériaux.<lf>Les cadavres de Gardiens se cristallisent<lf>et produisent des matériaux uniques.
-<string>
-<string>Chasse sous-marine
-<string>Chasse sous-marine
-<string>Chasser le Lagiacrus sous l'eau diffère de<lf>la chasse sur terre. Outre la possibilité de<lf>vous déplacer librement vers le haut et le<lf>bas, vous pouvez vous accrocher au corps<lf>du monstre.
-<string>
-<string>Se déplacer
-<string><INPUTMSG MsgGUI600200_00_048>
-<string><INPUTMSG MsgGUI600200_00_046>
-<string>
-<string><REF ActionGuideDataNameTextCommon_24512>
-<string><INPUTMSG MsgGUI600200_00_047>
-<string><INPUTMSG MsgGUI600200_00_049>
-<string>
-<string><REF ActionGuideDataNameTextCommon_12267>
-<string><ICON PL_BT_RIDE_ATTACK_WP> en étant accroché(e)
-<string>Attaquer avec votre arme équipée lorsque<lf>vous vous accrochez à un monstre inflige<lf>des dégâts considérables mais vous fait<lf>également lâcher prise.
-<string>
-<string><REF ActionGuideDataNameTextCommon_11718>
-<string><ICON PL_BT_RIDE_ATTACK_S><REF RefGeneral_0001_006><ICON PL_BT_RIDE_ATTACK_L> en étant accroché(e)
-<string>Vous pouvez effectuer des attaques au couteau<lf>tout en vous accrochant à un monstre. Elles sont<lf>plus faibles que les attaques avec votre arme,<lf>mais infligent des blessures et forcent le monstre<lf>à lâcher des matériaux. Vous pouvez également<lf>les enchaîner sans lâcher prise.
-<string>
-<string><REF ActionGuideDataNameTextCommon_18139>
-<string><ICON PL_DODGE><REF RefGeneral_0001_006><ICON PL_BT_RIDE_CANCEL> en étant accroché(e)
-<string>Lâcher le Lagiacrus.
-<string>
-<string><REF TutorialCategory_CATEGORY_30105>
-<string>À propos d'Akuma
-<string>Un démon du combat qui a accueilli<lf>en lui le Satsui no Hado dans sa quête<lf>pour devenir le maître ultime du poing.
-<string>
-<string>Capacités
-<string>La puissance des attaques d'Akuma<lf>varie selon l'arme principale équipée.<lf><lf>Porter l'ensemble complet d'Akuma<lf>offre également quelques avantages :<lf>- Augmente davantage la puissance<lf>des attaques par rapport à l'utilisation<lf>en tant qu'armure spéciale.<lf>- Confère des effets de Neutralisation<lf>au Drive Impact.<lf>- Confère des effets d'étourdissement<lf>aux Combos automatiques.
-<string>
-<string><REF ActionGuideDataNameTextCommon_24360>
-<string><ICON PL_ITEM> avec l'arme rengainée
-<string>Sélectionnez et utilisez l'objet "Combo<lf>automatique : Akuma" pour effectuer<lf>le Combo Automatique 1.<lf><lf>Lancez une première attaque avec <ICON PL_ITEM>,<lf>et appuyez de nouveau sur <ICON PL_ITEM> pour<lf>continuer l'enchaînement. Vous pouvez<lf>effectuer jusqu'à trois attaques.<lf><lf>Pendant le Combo automatique 1 :<lf>- Enchaînez avec <ICON PL_BT_RIDE_ATTACK_L><lf>pour effectuer le Combo automatique 2.<lf>- Enchaînez avec <ICON PL_BT_RIDE_ATTACK_S><lf>pour effectuer le Combo automatique 3.
-<string>
-<string><REF ActionGuideDataNameTextCommon_26652>
-<string><ICON PL_BT_RIDE_ATTACK_L> pendant Combo automatique 1
-<string>Peut être effectué après avoir démarré<lf>le Combo automatique 1.<lf><lf>Depuis le Combo automatique 1,<lf>appuyez sur <ICON PL_BT_RIDE_ATTACK_L> une à trois fois pour<lf>continuer l'enchaînement.<lf><lf>Utilisez <ICON PL_BT_RIDE_ATTACK_S> pendant le combo pour<lf>enchaîner avec le Combo automatique 3.<lf><lf>Remarque : si vous jouez au clavier,<lf>les commandes sont les mêmes que<lf>pour les attaques au couteau.
-<string>
-<string><REF ActionGuideDataNameTextCommon_14220>
-<string><ICON PL_BT_RIDE_ATTACK_S> pendant Combo automatique 1 ou 2
-<string>Peut être effectué après avoir démarré<lf>le Combo automatique 1 ou 2.<lf><lf>Depuis le Combo automatique 1 ou 2,<lf>appuyez sur <ICON PL_BT_RIDE_ATTACK_S> une à trois fois pour<lf>continuer l'enchaînement.<lf><lf>Remarque : si vous jouez au clavier,<lf>les commandes sont les mêmes que<lf>pour les attaques au couteau.
-<string>
-<string>Drive Impact
-<string><ICON PL_ITEM> avec l'arme rengainée
-<string>Lancez cette attaque en sélectionnant<lf>Drive Impact dans la barre d'objets ou<lf>en appuyant sur <ICON PL_AIM> <ICON PLUS> <ICON PL_ATTACK_SP_B> pendant<lf>un combo. Cette attaque ne peut être<lf>lancée que si la jauge Drive est pleine.<lf><lf>Si vous touchez la blessure ou le point<lf>faible d'un monstre, vous effectuerez<lf>un Shun Goku Satsu. Si l'ensemble<lf>complet d'Akuma est équipé, l'attaque<lf>gagne des propriétés de Neutralisation.<lf>Déclencher un Shun Goku Satsu ou une<lf>Neutralisation vide la jauge Drive.
-<string>
-<string><REF ActionGuideDataNameTextCommon_2219>
-<string>Technique ultime qui libère une<lf>myriade d'attaques en quelques<lf>secondes. Elle est efficace contre<lf>les blessures et les points faibles<lf>des monstres.<lf><lf>Il existe peut-être une autre façon<lf>d'effectuer cette attaque...
-<string>
-<string><REF ActionGuideDataNameTextCommon_4962>
-<string>Jauge se remplissant progressivement.<lf>Une fois pleine, vous pouvez utiliser<lf>un Drive Impact.<lf><lf>Déclencher un Shun Goku Satsu ou<lf>une Neutralisation vide la jauge Drive.<lf><lf>Note : porter l'ensemble complet<lf>de l'armure confère des propriétés<lf>de Neutralisation au Drive Impact.
-<string>
-<string><REF Gesture_NAME_31>
-<string>Une émote qui permet de faire un<lf>uppercut en sautant.<lf><lf>Si vous l'utilisez après la dernière<lf>attaque d'un Combo automatique,<lf>elle devient la variante plus puissante<lf>OD Gou Shoryuken. Ajoutez-la au<lf>menu radial personnalisé pour y<lf>accéder plus facilement.<lf><lf>Il existe peut-être une autre façon<lf>d'effectuer cette attaque...
-<string>
-<string><REF ActionGuideDataNameTextCommon_5188>
-<string><INPUTMSG MsgGUI600200_00_031> avec l'arme rengainée
-<string><INPUTMSG MsgGUI600200_00_045>
-<string>
-<string>Collaboration spéciale FFXIV
-<string>Pictomanciens
-<string>La magie picturale est une école de magie<lf>créée par une mage itinérante. Au lieu d'un<lf>bâton, elle se servait d'un pinceau magique<lf>pour tracer des formes dans l'air. Les maîtres<lf>de cette discipline arcanique utilisent leur<lf>éther pour matérialiser des créatures<lf>chimériques, des armes ou même des<lf>paysages. Leur force ne réside pas dans leur<lf>volonté, mais dans leur maîtrise de leur art<lf>et leur capacité à se figurer l'avenir.
-<string>
-<string><REF ActionGuideDataNameTextCommon_24467>
-<string><ICON PL_ITEM> quand l'arme est rengainée
-<string>Utilisez cette magie en la<lf>sélectionnant dans la barre d'objets.<lf>La première fois que vous l'utilisez,<lf>vous peignez le pompon d'un Mog.<lf><lf>La deuxième fois,<lf>vous peignez les ailes d'un Mog.<lf><lf>La troisième fois, vous combinez le<lf>pompon et les ailes pour matérialiser<lf>un Mog et infliger de puissants<lf>dégâts magiques.
-<string>
-<string><REF ActionGuideDataNameTextCommon_29752>
-<string>
-<string><REF ActionGuideDataNameTextCommon_6613>
-<string>
-<string><REF ActionGuideDataNameTextCommon_3529>
-<string>
-<string>Chevaliers noirs
-<string>C'est pour défendre les opprimés et<lf>rétablir la justice que des hommes<lf>et des femmes n'hésitent pas à<lf>braver l'interdit qu'est l'assassinat<lf>d'ecclésiastiques ou de nobles. Ces<lf>parias ont choisi la voie dite du<lf>"chevalier noir". Délaissant le<lf>symbole de la chevalerie qu'est le<lf>bouclier, ils ont choisi la grande épée<lf>comme arme de prédilection pour<lf>accomplir leur sombre vocation.
-<string>
-<string><REF ActionGuideDataNameTextCommon_3530>
-<string><ICON PL_ITEM> quand l'arme est rengainée
-<string>Action disponible lorsque Nuit<lf>noirissime (talent bonus de set conféré<lf>par une armure spécifique) est actif.<lf>Utilisée depuis la barre d'objets, elle<lf>consomme de la vie pour créer une<lf>barrière protégeant des attaques. Quand<lf>la barrière est active, appuyez sur <ICON PL_BT_RIDE_ATTACK_L><lf>pour activer Tranchant d'ombre, qui se<lf>lance également quand la barrière<lf>disparaît. Si la barrière est détruite,<lf>toute votre jauge de vie est convertie<lf>en jauge rouge et Crépuscule s'active.
-<string>Si vous l'utilisez à l'aide d'un raccourci,<lf>vous pouvez également effectuer cette<lf>action avec l'arme rengainée.
-<string><REF ActionGuideDataNameTextCommon_162>
-<string><ICON PL_BT_RIDE_ATTACK_L> pendant Nuit noirissime
-<string>
-<string><REF ActionGuideDataNameTextCommon_31664>
-<string>
-<string><ICON ST_COLABO01_01>Rédemption du survivant
-<string>Bonus accordé lorsque Crépuscule<lf>est lancé.<lf><lf>Lorsqu'il est actif, la partie rouge<lf>de votre jauge de vie ne diminue pas<lf>même si vous vous faites toucher par<lf>une attaque, et votre défense augmente<lf>grandement.<lf><lf>De plus, attaquer des monstres en<lf>continu permet de restaurer légèrement<lf>votre vie.<lf>(La quantité dépend du type d'arme)
-<string>
-<string><ICON ST_COLABO01_03> Résonance proche
-<string>Ce bonus augmente l'affinité de votre<lf>chasseur lorsque Résonance Oméga<lf>(talent bonus de set conféré par une<lf>armure spécifique) est actif et que<lf>votre chasseur et d'autres chasseurs<lf>s'approchent les uns des autres.
-<string>
-<string><ICON ST_COLABO01_04> Résonance éloignée
-<string>Ce bonus augmente l'attaque de votre<lf>chasseur lorsque Résonance Oméga<lf>(talent bonus de set conféré par une<lf>armure spécifique) est actif et que<lf>votre chasseur et d'autres chasseurs<lf>s'éloignent les uns des autres.
 <string>

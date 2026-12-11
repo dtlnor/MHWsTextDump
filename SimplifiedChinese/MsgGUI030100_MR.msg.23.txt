@@ -1,0 +1,380 @@
+﻿<string>道具领取的光标位置
+<string>设置任务结算、奖励目标的完成报酬等<lf>道具领取界面的光标初始位置。
+<string>类型 1
+<string>将光标预设在道具上。
+<string>类型 2
+<string><PLATMSG MsgGUI030100_MR_001_01_Help>
+<string>将光标预设在“领取”上。
+<string>自动跳过固定的过场动画
+<string>设置是否自动跳过加工商生产装备、吃饭等<lf>固定的过场动画。
+<string>关
+<string>正常播放固定的过场动画。
+<string>开
+<string>播放固定的过场动画时自动跳过。
+<string>重新选择的目标怪物
+<string>设置通过长按<ICON PL_CAMERA_LOCK_CHANGE>或<ICON PL_DUMMY_CAMERA>等操作手动取消目标锁定时，按下<ICON PL_CAMERA_LOCK_CHANGE><lf>时要重新选择何种怪物。
+<string>类型 1
+<string>有多个任务目标时，<lf>将手动取消选择的怪物设置为重选候补。
+<string>类型 2
+<string>有多个任务目标时，<lf>将最接近玩家的怪物设置为重选候补。
+<string>增幅槽
+<string>气流与鹭鹰龙自动滑翔设置
+<string>设置鹭鹰龙接触到气流时是否自动滑翔。
+<string>开
+<string>接触到气流时，鹭鹰龙会自动开始滑翔。
+<string>关
+<string>手动操作鹭鹰龙时，接触到气流时不自动滑翔。<lf>自动操作时，接触到气流时自动开始滑翔。
+<string>鹭鹰龙的补给品领取设置
+<string>设置领取补给品的操作方式。
+<string>类型 1
+<string><PLATMSG MsgGUI030100_MR_006_00_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>：打开补给品领取界面。<lf><COLOR preset="TXT_Accent">长按</COLOR>：直接领取所有道具。
+<string>类型 2
+<string><PLATMSG MsgGUI030100_MR_006_01_Help>
+<string><COLOR preset="TXT_Accent">长按</COLOR>：打开补给品领取界面。<lf><COLOR preset="TXT_Accent">短按</COLOR>：直接领取所有道具。
+<string>地形与鹭鹰龙自动滑翔设置
+<string>设置鹭鹰龙从特定地形跳下时是否自动滑翔。
+<string>开
+<string>从高处跳下时，根据地形情况自动开始滑翔。
+<string>关
+<string>无论地形如何，都不会自动开始滑翔。
+<string>其他玩家的饰物
+<string>设置是否在原野中显示其他玩家的饰物。<lf><COLOR preset="TXT_Accent">（不影响玩家自身的显示）</COLOR>
+<string>显示
+<string>在原野中显示其他玩家的饰物。
+<string>不显示
+<string>在原野中不显示其他玩家的饰物。
+<string>远程武器槽显示设置
+<string>设置是否在准星下方显示<lf>轻弩炮的速射槽、重弩炮的龙热槽、弓的巧工箭槽。
+<string>始终显示
+<string>始终在准星下方显示所有的槽。
+<string>不显示
+<string>弓：<lf>不在准星下方显示巧工箭槽，<lf>仅在弹药／瓶快捷栏中显示。<lf><lf>弩炮：<lf>不在准星下方显示各槽，<lf>仅在弹药／瓶快捷栏中显示。<lf><COLOR preset="TXT_Accent">（在龙热／速射模式期间，<lf>仍会在准星下方显示）</COLOR>
+<string>拔刀时的装填设置
+<string>设置弩炮在按<ICON RA PL_WEAPON_ON>拔刀时，<lf>是否自动进行装填。
+<string>进行装填
+<string>按<ICON RA PL_WEAPON_ON>拔刀时自动装填。
+<string>不进行装填
+<string>按<ICON RA PL_WEAPON_ON>拔刀时不自动装填。
+<string>扩散弹的操作设置
+<string>设置弩炮的扩散弹操作方法。
+<string><INPUTMSG MsgGUI030100_MR_011_00>
+<string><ICON RA PL_AIM>
+<string><ICON RA PL_AIM_SHOOTING>
+<string><INPUTMSG MsgGUI030100_MR_011_00_Help>
+<string>以<ICON RA PL_AIM>准备发射。
+<string>以<ICON RA PL_AIM_SHOOTING>准备发射。
+<string><ICON RA merge="PL_ATTACK_SP,HOLD_ON">
+<string>以<ICON RA merge="PL_ATTACK_SP,HOLD_ON">准备发射。
+<string>鹭鹰龙武器切换设置
+<string>设置切换武器的操作方法。
+<string>类型 1
+<string><PLATMSG MsgGUI030100_MR_012_00_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>：骑乘再切换武器。<lf><COLOR preset="TXT_Accent">长按</COLOR>：原地切换武器。
+<string>类型 2
+<string><PLATMSG MsgGUI030100_MR_012_01_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>：原地切换武器。<lf><COLOR preset="TXT_Accent">长按</COLOR>：骑乘再切换武器。
+<string>类型 3
+<string><PLATMSG MsgGUI030100_MR_012_02_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>：骑乘再切换武器。<lf><COLOR preset="TXT_Accent">（长按无效）</COLOR>
+<string>类型 4
+<string><PLATMSG MsgGUI030100_MR_012_03_Help>
+<string><COLOR preset="TXT_Accent">短按</COLOR>：原地切换武器。<lf><COLOR preset="TXT_Accent">（长按无效）</COLOR>
+<string>高速滑翔的操作设置
+<string><PLATMSG MsgGUI030100_MR_013_Help>
+<string>设置开始高速滑翔的方法。<lf><COLOR preset="TXT_Accent">（控制器操作专用）</COLOR>
+<string>类型 1
+<string>滑翔时，按住<ICON PAD PL_PT_MAX_SPEED>或按<ICON PAD PL_PT_TOGGLE_DASH>来高速滑翔。
+<string>类型 2
+<string>滑翔时，按住<ICON PAD PL_PT_MAX_SPEED>、按下<ICON PAD PL_PT_TOGGLE_DASH><lf>或朝前进方向推动<ICON PAD PL_DUMMY_MOVE>均可高速滑翔。
+<string>类型 3
+<string>滑翔时，朝前进方向推动<ICON PAD PL_DUMMY_MOVE>即可高速滑翔。
+<string>高速滑翔的操作设置
+<string>设置开始高速滑翔的方法。<lf><COLOR preset="TXT_Accent">（键盘操作专用）</COLOR>
+<string>类型 1
+<string>滑翔时，按住<ICON MKB PL_PT_MAX_SPEED>或者按<lf>键鼠设置→骑乘鹭鹰龙的操作→全速前进（按1次）<lf>对应的按键，即可高速滑翔。
+<string>类型 2
+<string>滑翔时，按住<ICON MKB PL_PT_MAX_SPEED>或者按<lf>键鼠设置→骑乘鹭鹰龙时的操作→全速前进（1次）<lf>对应的按键，或朝前进方向按住<ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT><lf>即可高速滑翔。
+<string>类型 3
+<string>滑翔时，朝前进方向按住<ICON MKB PL_MOVE_FRONT><ICON MKB PL_MOVE_LEFT><ICON MKB PL_MOVE_BACK><ICON MKB PL_MOVE_RIGHT>即可高速滑翔。
+<string>超载装填的操作设置
+<string>设置重弩炮的超载装填与<lf>全弹种循环装填的操作方式。
+<string>类型 1
+<string><INPUTMSG MsgGUI030100_MR_015_00_Help>
+<string>长按<ICON WP12 PL_ATTACK_00>：全弹种循环装填<lf><ICON WP12 PL_AIM>+长按<ICON WP12 PL_ATTACK_00>：超载装填
+<string>长按<ICON WP12 PL_ATTACK_00>：全弹种循环装填<lf><ICON WP12 PL_AIM_SHOOTING>+长按<ICON WP12 PL_ATTACK_00>：超载装填
+<string>类型 2
+<string><INPUTMSG MsgGUI030100_MR_015_01_Help>
+<string>长按<ICON WP12 PL_ATTACK_00>：超载装填<lf><ICON WP12 PL_AIM>+长按<ICON WP12 PL_ATTACK_00>：全弹种循环装填
+<string>长按<ICON WP12 PL_ATTACK_00>：超载装填<lf><ICON WP12 PL_AIM_SHOOTING>+长按<ICON WP12 PL_ATTACK_00>：全弹种循环装填
+<string>类型 3
+<string><INPUTMSG MsgGUI030100_MR_015_02_Help>
+<string>长按<ICON WP12 PL_ATTACK_00>：超载装填<lf><ICON WP12 PL_AIM>+长按<ICON WP12 PL_ATTACK_00>：超载装填
+<string>长按<ICON WP12 PL_ATTACK_00>：超载装填<lf><ICON WP12 PL_AIM_SHOOTING>+长按<ICON WP12 PL_ATTACK_00>：超载装填
+<string>猎人好友申请通知
+<string>设置收到申请时是否显示通知。<lf><COLOR preset="TXT_Accent">（无论设置如何，猎人好友申请都会<lf>发送至通知列表）</COLOR>
+<string>始终显示
+<string>收到猎人好友申请时显示通知。
+<string>任务期间不显示
+<string>收到猎人好友申请时显示通知，但任务中不显示。
+<string>不显示
+<string>即使收到猎人好友申请，也不显示通知。
+<string>关注通知
+<string>设置被关注时是否显示通知。<lf><COLOR preset="TXT_Accent">（无论设置如何，关注都会生效）</COLOR>
+<string>始终显示
+<string>被关注时显示通知。
+<string>任务期间不显示
+<string>被关注时显示通知，但任务中不显示。
+<string>不显示
+<string>即使被关注，也不显示通知。
+<string>小队邀请通知
+<string>设置收到小队邀请时是否显示通知。<lf><COLOR preset="TXT_Accent">（无论设置如何，小队邀请都会发送至通知列表）</COLOR>
+<string>始终显示
+<string>收到小队邀请时显示通知。
+<string>任务期间不显示
+<string>收到小队邀请时显示通知，但任务中不显示。
+<string>不显示
+<string>即使收到小队邀请，也不显示通知。
+<string>小队加入申请的通知
+<string>设置收到小队加入申请时是否显示通知。<lf><COLOR preset="TXT_Accent">（无论设置如何，小队加入申请都会送至<lf>小队管理的申请加入者列表）</COLOR>
+<string>始终显示
+<string>收到小队加入申请时显示通知。
+<string>任务期间不显示
+<string>收到小队加入申请时显示通知，但任务中不显示。
+<string>不显示
+<string>即使收到小队加入申请，也不显示通知。
+<string>连结队伍邀请的通知
+<string>设置收到连结队伍邀请时是否显示通知。<lf><COLOR preset="TXT_Accent">（无论设置如何，连结队伍邀请都会发送至通知列表）</COLOR>
+<string>始终显示
+<string>收到连结队伍邀请时显示通知。
+<string>任务期间不显示
+<string>收到连结队伍邀请时显示通知，但任务中不显示。
+<string>不显示
+<string>即使收到连结队伍邀请，也不显示通知。
+<string>共享个人组合的通知
+<string>设置收到共享个人组合时是否显示通知。<lf><COLOR preset="TXT_Accent">（无论设置如何，各种共享个人组合的通知都会发送至<lf>通知列表）</COLOR>
+<string>始终显示
+<string>收到各种共享个人组合时显示通知。
+<string>任务期间不显示
+<string>收到各种共享个人组合时显示通知，<lf>但任务中不显示。
+<string>不显示
+<string>即使收到各种共享个人组合，也不显示通知。
+<string>猎人好友申请
+<string>设置是否开放猎人好友申请。
+<string>允许
+<string>开放猎人好友申请。
+<string>拒绝
+<string>不开放猎人好友申请。
+<string>关注
+<string>设置是否开放关注。
+<string>允许
+<string>开放关注。
+<string>拒绝
+<string>不再开放关注。
+<string>通知显示设置
+<string>设置是否显示各种通知。
+<string>设置体力槽、小地图等界面显示信息<lf>靠近画面中央的幅度。<lf><COLOR preset="TXT_Accent">（仅限超宽屏比例时可用）</COLOR>
+<string>类型 3
+<string>将8个快捷盘分置于上下左右，每侧各2个。<lf>通过向对应方向操作<INPUTMSG MsgGUI030100_INPUT_01>键，<lf>即可交替选中该方向的2个快捷盘。
+<string>重置视角的操作类型
+<string>按<ICON PL_CAMERA_RESET>也不会将视角转向<lf>与玩家相同的朝向或转向目标怪物，<lf>但可以瞬间操作自定义快捷方式。
+<string>自定义快捷方式的显示速度
+<string>设置按<ICON PL_CAMERA_RESET>后，显示自定义快捷方式的速度。<lf>但如果速度过快，操作重置视角的判定时间会变得非常短。
+<string>已装备衣装的穿脱快捷方式设置
+<string><INPUTMSG MsgGUI030100_MR_029_Help>
+<string>设置衣装穿脱快捷方式（<ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_WP_ON_ACTIVE_SKILL>）的作用范围。<lf><COLOR preset="TXT_Accent">（不适用于隐身衣装）</COLOR>
+<string>设置衣装穿脱快捷方式（<ICON PL_WP_ON_ACTIVE_SKILL>）的作用范围。<lf><COLOR preset="TXT_Accent">（不适用于隐身衣装）</COLOR>
+<string>类型 1
+<string>可以用来穿脱衣装。
+<string>类型 2
+<string>只能用来穿上衣装。
+<string>类型 3
+<string>只能用来脱下衣装。
+<string>类型 4
+<string>无法用来穿脱衣装。
+<string>瞄准时切换模式的操作设置
+<string>设置在瞄准／集中模式时<lf>是否可以切换至速射模式、龙热模式。
+<string>类型 1
+<string>在瞄准／集中模式时，按<ICON RA PL_ATTACK_01>切换模式。
+<string>类型 2
+<string>在瞄准／集中模式时，按<ICON RA PL_ATTACK_01>不再切换模式。
+<string>登记快捷方式的模式
+<string>设置登记快捷方式时，以哪种设备模式打开快捷方式。
+<string>以当前游玩设备为基准进行登记
+<string>根据使用的设备进行登记，<lf>会以相应的模式打开快捷方式。
+<string><PLATMSG MsgGUI030100_MR_032_01>
+<string>以控制器模式进行登记
+<string><PLATMSG MsgGUI030100_MR_032_01_Help>
+<string>无论游玩时使用何种设备，<lf>均会以控制器模式登记。
+<string>以键盘模式进行登记
+<string>无论游玩时使用何种设备，均以键盘模式登记。
+<string>技能效果的通知显示类型
+<string>设置技能、旋律和响玉等的效果<lf>发动／结束时的通知显示类型。
+<string>浮动文字显示
+<string>在界面显示信息的浮动文字上显示。
+<string>聊天显示
+<string>在聊天中显示。
+<string>不显示
+<string>不显示技能效果的通知。
+<string>界面显示信息设置
+<string>调整界面显示信息相关设置。
+<string>小地图设置
+<string>调整小地图相关设置。
+<string>原野地图设置
+<string>调整原野地图相关设置。
+<string>字幕设置
+<string>调整字幕相关设置。
+<string>角色显示设置
+<string>进行猎人、编辑者、其他玩家等的显示相关设置。
+<string>支援猎人设置
+<string>调整支援猎人相关设置。
+<string>教学设置
+<string>调整教学相关设置。
+<string>聊天设置
+<string>调整聊天相关设置。
+<string>多人游戏设置
+<string>调整多人游戏相关设置。
+<string>其他设置
+<string>调整其他设置。
+<string>菜单操作设置
+<string>调整菜单操作相关设置。
+<string>猎人操作设置
+<string>调整猎人操作相关设置。
+<string>弩炮操作设置
+<string>调整装备弩炮时的操作相关设置。
+<string>鹭鹰龙操作设置
+<string>调整鹭鹰龙操作相关设置。
+<string>道具快捷栏设置
+<string>调整道具快捷栏操作相关设置。
+<string>自定义快捷方式设置
+<string>调整自定义快捷方式操作相关设置。
+<string><PLATMSG MsgGUI030100_MR_16_CATEGORY>
+<string>控制器设置
+<string><PLATMSG MsgGUI030100_MR_16_01_CATEGORY>
+<string>调整控制器操作相关设置。
+<string>键盘／鼠标设置
+<string>调整键盘／鼠标操作相关设置。
+<string>视角灵敏度设置
+<string>调整视角灵敏度相关设置。
+<string>视角操作反转设置
+<string>调整视角操作反转相关设置。
+<string>视角校正设置
+<string>调整视角校正相关设置。
+<string>目标视角设置
+<string>调整目标视角相关设置。
+<string>其他视角设置
+<string>调整其他视角相关设置。
+<string>视角速度设置
+<string>调整视角速度相关设置。
+<string>随从艾露猫语音设置
+<string>调整随从艾露猫的语音相关设置。
+<string>非活动状态下的播放设置
+<string>调整非活动状态下的播放相关设置。
+<string><PLATMSG MsgGUI030100_MR_29_CATEGORY>
+<string>陀螺仪设置
+<string><PLATMSG MsgGUI030100_MR_29_01_CATEGORY>
+<string>调整使用陀螺仪操作视角的相关设置。
+<string>浮动文字显示
+<string>关闭当前展开项目
+<string>收起当前项目
+<string>收起所有项目
+<string>展开当前项目
+<string>展开所有项目
+<string>向下大幅移动
+<string>向上大幅移动
+<string>初始化选中类别内的全部项目
+<string>将“{0}”恢复至初始设置
+<string>是否确定初始化当前选中类别内的全部项目？
+<string>是否确定初始化“{0}”内的全部项目？
+<string>任务计时器的显示位置
+<string>更改任务计时器的位置。
+<string>在任务／使命目标处显示
+<string>与画面右侧的任务／使命目标一同显示。
+<string>在体力槽旁显示
+<string>在体力槽左侧显示。<lf><COLOR preset="TXT_Accent">（与系列前作相同）</COLOR>
+<string>体力槽与耐力槽的显示类型
+<string>设置体力槽与耐力槽的显示类型。
+<string>类型 1
+<string>启用动态效果。
+<string>类型 2
+<string>禁用动态效果。
+<string>增幅槽显示
+<string>设置玩家的增幅槽显示方式。
+<string>始终显示
+<string>始终显示玩家的增幅槽，不会最小化。
+<string>动态显示（最小化）
+<string>以最小化状态显示玩家的增幅槽，视情况自动展开。
+<string>体力槽／时钟
+<string>目标引导／时钟
+<string>武器切换的通知显示类型
+<string>设置切换武器时的通知显示类型。
+<string>浮动文字显示
+<string>在界面显示信息的浮动文字上显示。
+<string>聊天显示
+<string>在聊天中显示。
+<string>不显示
+<string>不显示武器切换的通知。
+<string>XeSS FG
+<string>启用帧生成技术，提高游戏帧率。使用此功能时，<lf>帧率可能会超过“显示”→“帧率”中设置的上限。
+<string>NVIDIA DLSS Dynamic
+<string>启用此功能后，将根据当前显示器的刷新率动态生成<lf>所需帧数。<lf><COLOR preset="TXT_Accent">仅可在使用NVIDIA GeForce RTX50系列及以上<lf>显卡时使用本设置。</COLOR>
+<string>NVIDIA DLSS 5x
+<string>NVIDIA DLSS 6x
+<string>AMD Radeon Anti-Lag 2
+<string>设置是否使用降低系统延迟，提高游戏反应速度的功能。<lf><COLOR preset="TXT_Accent">（仅在使用支持该功能的显卡时可用）</COLOR>
+<string>启用
+<string>启用AMD Radeon Anti-Lag 2。<lf><COLOR preset="TXT_Accent">（使用支持的显卡时，若图形的“帧生成”<lf>设为AMD FSR，则将自动使用此项）</COLOR>
+<string>停用
+<string>不启用AMD Radeon Anti-Lag 2。<lf><COLOR preset="TXT_Accent">（环境不支持时，将自动使用此项）</COLOR>
+<string>Intel Xe Low Latency
+<string>设置是否启用降低系统延迟、提高游戏反应速度的功能。
+<string>启用
+<string>启用Intel Xe Low Latency。<lf><COLOR preset="TXT_Accent">（若图形的“帧生成”设为Intel XeSS，<lf>则将自动使用此项）</COLOR>
+<string>停用
+<string>不启用Intel Xe Low Latency
+<string>DLSS 超分辨率预设
+<string>更改用于运行 DLSS 的内部预设配置。
+<string>默认
+<string>使用 DLSS 4 第一代 Transformer 模型。
+<string>DLSS4.5 预设 M
+<string>启用DLSS 4.5 第二代 Transformer 模型。<lf>使用RTX20系列或RTX30系列显卡时，<lf>运行性能可能会下降。
+<string>DLSS4.5 预设 L
+<string>启用DLSS 4.5 第二代 Transformer 模型。<lf>专为从超低分辨率输出而设计，<lf>因此推荐以下设置：<lf>・分辨率：4K 及以上<lf>・超分辨率模式：极高帧率<lf>使用RTX20系列或RTX30系列显卡时，<lf>运行性能可能会下降。
+<string>仅在原野显示
+<string>猎人、随从艾露猫与支援猎人发动技能或道具效果时<lf>其身体将伴随发光等特效。<lf><COLOR preset="TXT_Accent">（在据点时不显示）</COLOR>
+<string>始终显示
+<string>猎人、随从艾露猫与支援猎人发动技能或道具效果时<lf>其身体将伴随发光等特效。<lf>无论位于原野或据点，均显示该特效。<lf><COLOR preset="TXT_Accent">（在部分据点时不显示）</COLOR>
+<string>类型 1
+<string>将怪物设为目标后，视角将锁定该对象并持续追踪。<lf><lf>按<ICON PL_CAMERA_LOCK_CHANGE>解除锁定。
+<string>类型 2
+<string>类型 3
+<string>将怪物设为目标后，视角将锁定该对象并持续追踪。<lf><lf>长按<ICON PL_CAMERA_LOCK_CHANGE>解除锁定。
+<string>目标视角的注视点
+<string>设置重置目标视角并转向怪物时，<lf>视角将注视怪物身体的哪个位置。
+<string>类型 1
+<string>在怪物各部位中，优先注视距离自己最近的部位。
+<string>类型 2
+<string>不注视怪物的各个部位，始终注视怪物的中心位置。
+<string>特定武器种类的回避输入判定
+<string>设置在使用太刀、狩猎笛、操虫棍时按下<ICON PL_DODGE>后，<lf>是否识别同时按下的组合操作。
+<string>类型 1
+<string>使用太刀、狩猎笛、操虫棍时，在按下<ICON PL_DODGE>后至实际<lf>使出回避动作前，系统会识别同时按下的组合操作。<lf><COLOR preset="TXT_Accent">（如果希望按下<ICON PL_DODGE>后立即回避，推荐选择类型2）</COLOR>
+<string>类型 2
+<string>按下<ICON PL_DODGE>后，会立即执行回避动作。<lf>不识别太刀、狩猎笛、操虫棍同时按下的组合操作。
+<string>远
+<string>无论远近，植被均会摇曳摆动。
+<string>近
+<string>仅近距离的植被会摇曳摆动。
+<string><COLOR preset="TXT_Danger">公开测试中无法选择该项目。</COLOR>
+<string><INPUTMSG MsgGUI030100_MR_078_01>
+<string><REF MsgGUI030100_01_22_00_HELP>
+<string>放开<ICON UI_SHORTCUT_RING_MOUSE_RELEASE>以确定要使用的道具。
+<string><INPUTMSG MsgGUI030100_MR_078_02>
+<string><REF MsgGUI030100_01_22_01_HELP>
+<string>点击<ICON UI_SHORTCUT_RING_MOUSE_CLICK>以确定要使用的道具。
+<string><INPUTMSG MsgGUI030100_MR_079_INPUT_00>
+<string><ICON UI_CHAT_LOG_OPEN>
+<string><ICON UI_START_MENU_OPEN>
+<string><INPUTMSG MsgGUI030100_MR_080_INPUT_00>
+<string><ICON PAD PL_DUMMY_MOVE>
+<string><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>

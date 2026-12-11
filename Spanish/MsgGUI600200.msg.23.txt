@@ -1,6 +1,5 @@
-﻿<string><COLOR FF0000>#Rejected#</COLOR> MsgGUI600200_00_00
-<string>Un ataque cortante que potenciarás cuanto<lf>más lo cargues. Tras el tajo cargado,<lf>pulsa <ICON WP00 merge="PL_ATTACK_00,HOLD_ON"> para encadenarlo con un tajo<lf>cargado fuerte, y luego <ICON WP00 merge="PL_ATTACK_00,HOLD_ON"> de nuevo para<lf>un tajo cargado absoluto. Si conectas con<lf>la parte blanda de un monstruo, activarás<lf>su versión potente. Mientras cargas,<lf>pulsa <ICON WP00 PL_ATTACK_01> para realizar una embestida,<lf>que evitará que te derriben o te lancen<lf>por los aires. Hazla en el momento justo<lf>y conseguirás una embestida perfecta<lf>que conservará tu nivel de carga.
-<string>Un ataque cortante que potenciarás cuanto<lf>más lo cargues. Tras el tajo cargado,<lf>pulsa <ICON WP00 merge="PL_ATTACK_00,HOLD_ON"> para encadenarlo con un tajo<lf>cargado fuerte, y luego <ICON WP00 merge="PL_ATTACK_00,HOLD_ON"> de nuevo para<lf>un tajo cargado absoluto. Si conectas con<lf>la parte blanda de un monstruo, activarás<lf>su versión potente. Mientras cargas,<lf>pulsa <ICON WP00 PL_ATTACK_01> para realizar una embestida,<lf>que evitará que te derriben o te lancen<lf>por los aires. Hazla en el momento justo<lf>y conseguirás una embestida perfecta<lf>que conservará tu nivel de carga.
+﻿<string>Un ataque cortante cargado más potente con<lf>cada nivel de carga. Tras un tajo cargado,<lf>mantén pulsado <ICON WP00 merge="PL_ATTACK_00,HOLD_ON"> para encadenarlo con un<lf>tajo  cargado fuerte y, a continuación,<lf>con un tajo cargado real. Acertar cada<lf>corte acelera la siguiente cadena. Si un<lf>tajo cargado real impacta en una parte<lf>vulnerable de un monstruo, se convierte<lf>en un tajo cargado real (potente).<lf><lf>Pulsa <ICON WP00 PL_ATTACK_01> mientras cargas para realizar una<lf>embestida sin que te empuje hacia atrás<lf>ni te lance por los aires. Las embestidas<lf>perfectas conservan tu nivel de carga.
+<string>Un ataque cortante cargado más potente con<lf>cada nivel de carga. Tras un tajo cargado,<lf>mantén pulsado <ICON WP00 merge="PL_ATTACK_00,HOLD_ON"> para encadenarlo con un<lf>tajo  cargado fuerte y, a continuación,<lf>con un tajo cargado real. Acertar cada<lf>corte acelera la siguiente cadena. Si un<lf>tajo cargado real impacta en una parte<lf>vulnerable de un monstruo, se convierte<lf>en un tajo cargado real (potente).<lf><lf>Pulsa <ICON WP00 PL_ATTACK_01> mientras cargas para realizar una<lf>embestida sin que te empuje hacia atrás<lf>ni te lance por los aires. Las embestidas<lf>perfectas conservan tu nivel de carga.
 <string>
 <string>
 <string>Utiliza el indicador espíritu para realizar<lf>varios ataques de tajo espiritual. Puedes<lf>dirigir la dirección de los ataques con <ICON WP03 PL_DUMMY_MOVE>.<lf><lf>Combo de tajo espiritual:<lf><ICON WP03 PL_ATTACK_SP> Tajo espiritual I → <ICON WP03 PL_ATTACK_SP> Tajo espiritual II →<lf><ICON WP03 PL_ATTACK_SP> Tajo espiritual III → <ICON WP03 PL_ATTACK_SP> Tajo rotatorio espiritual<lf><lf>El tajo rotatorio espiritual se puede<lf>encadenar con un tajo carmesí giratorio<lf>pulsando <ICON WP03 PL_ATTACK_SP> con el indicador en rojo.
@@ -15,8 +14,8 @@
 <string>Un ataque básico con la espada.<lf>Se puede encadenar hasta cuatro veces.<lf>Ajusta tu posición durante el combo<lf>con <ICON WP01 PL_MOVE_FRONT><ICON WP01 PL_MOVE_LEFT><ICON WP01 PL_MOVE_BACK><ICON WP01 PL_MOVE_RIGHT>.
 <string>
 <string>
-<string>Pulsa <ICON WP01 PL_DUMMY_MOVE><ICON PLUS><ICON WP01 PL_ATTACK_01> para realizar un golpe<lf>de escudo capaz de aturdir a los monstruos.<lf><lf>Si solo pulsas <ICON WP01 PL_ATTACK_01>, realizarás un potente<lf>tajo de lado.
-<string>Pulsa <ICON WP01 PL_MOVE_FRONT><ICON WP01 PL_MOVE_LEFT><ICON WP01 PL_MOVE_BACK><ICON WP01 PL_MOVE_RIGHT><ICON PLUS><ICON WP01 PL_ATTACK_01> para realizar un<lf>ataque de escudo capaz de aturdir<lf>a los monstruos.<lf>Si solo pulsas <ICON WP01 PL_ATTACK_01>, realizarás un potente<lf>tajo de lado.
+<string>Pulsa <ICON WP01 PL_DUMMY_MOVE>+<ICON WP01 PL_ATTACK_01> para realizar un golpe<lf>de escudo capaz de aturdir a los monstruos.<lf><lf>Si solo pulsas <ICON WP01 PL_ATTACK_01>, realizarás un potente<lf>tajo de lado.
+<string>Pulsa <ICON WP01 PL_MOVE_FRONT><ICON WP01 PL_MOVE_LEFT><ICON WP01 PL_MOVE_BACK><ICON WP01 PL_MOVE_RIGHT>+<ICON WP01 PL_ATTACK_01> para realizar un<lf>ataque de escudo capaz de aturdir<lf>a los monstruos.<lf>Si solo pulsas <ICON WP01 PL_ATTACK_01>, realizarás un potente<lf>tajo de lado.
 <string>
 <string>
 <string>Un combo básico. Ajusta la posición<lf>con <ICON WP01 PL_DUMMY_MOVE> durante el combo.
@@ -31,66 +30,66 @@
 <string>Una serie de ataques solo disponible<lf>en el modo archidemoníaco que<lf>consume el indicador demoníaco.<lf>Controla la dirección con <ICON WP02 PL_MOVE_FRONT><ICON WP02 PL_MOVE_LEFT><ICON WP02 PL_MOVE_BACK><ICON WP02 PL_MOVE_RIGHT>.<lf><lf>Para encadenar ráfaga demoníaca<lf>y danza letal, pulsa <ICON WP02 PL_ATTACK_SP>.
 <string>
 <string>
-<string>Realiza un combo básico.<lf><lf><ICON WP04 PL_ATTACK_00> Golpe descendente I → <ICON WP04 PL_ATTACK_00> Golpe<lf>descendente II → <ICON WP04 PL_ATTACK_00> Volteo<lf><lf>También puedes ajustar tu posición<lf>tras un golpe descendente con <ICON WP04 PL_DUMMY_MOVE>.<lf><lf>El volteo es capaz de interceptar<lf>ataques de los monstruos. Mantén<lf>pulsado <ICON WP04 PL_ATTACK_00> hasta lanzarlo en el<lf>momento adecuado. Tras desequilibrar<lf>a un monstruo con una intercepción,<lf>puedes enlazarla con un giraplaste extra.
-<string>Realiza un combo básico.<lf><lf><ICON WP04 PL_ATTACK_00> Golpe descendente I → <ICON WP04 PL_ATTACK_00> Golpe<lf>descendente II → <ICON WP04 PL_ATTACK_00> Volteo<lf><lf>También puedes ajustar tu posición<lf>tras un golpe descendente con <ICON WP04 PL_MOVE_FRONT><ICON WP04 PL_MOVE_LEFT><ICON WP04 PL_MOVE_BACK><ICON WP04 PL_MOVE_RIGHT>.<lf><lf>El volteo es capaz de interceptar<lf>ataques de los monstruos. Mantén<lf>pulsado <ICON WP04 PL_ATTACK_00> hasta lanzarlo en el<lf>momento adecuado. Tras desequilibrar<lf>a un monstruo con una intercepción,<lf>puedes enlazarla con un giraplaste extra.
+<string>Realiza un combo básico.<lf><lf><ICON WP04 PL_ATTACK_00> Golpe descendente I → <ICON WP04 PL_ATTACK_00> Golpe<lf>descendente II → <ICON WP04 PL_ATTACK_00> Volteo<lf><lf>Puedes ajustar tu posición tras<lf>un golpe descendente con <ICON WP04 PL_DUMMY_MOVE>.<lf><lf>El volteo también es capaz de interceptar<lf>el ataque de los monstruos. Mantén<lf>pulsado <ICON WP04 merge=" PL_ATTACK_00,HOLD_ON"> para cargar y aumentar<lf>su poder. Tras aturdir al monstruo<lf>interceptándolo, pulsa <ICON WP04 PL_ATTACK_00> para<lf>realizar un giraplaste extra.
+<string>Realiza un combo básico.<lf><lf><ICON WP04 PL_ATTACK_00> Golpe descendente I → <ICON WP04 PL_ATTACK_00> Golpe<lf>descendente II → <ICON WP04 PL_ATTACK_00> Volteo<lf><lf>Puedes ajustar tu posición tras<lf>un golpe descendente con <ICON WP04 PL_MOVE_FRONT><ICON WP04 PL_MOVE_LEFT><ICON WP04 PL_MOVE_BACK><ICON WP04 PL_MOVE_RIGHT>.<lf><lf>El volteo también es capaz de interceptar<lf>el ataque de los monstruos. Mantén pulsado<lf><ICON WP04 merge=" PL_ATTACK_00,HOLD_ON"> para cargar y aumentar su poder.<lf>Tras aturdir al monstruo interceptándolo,<lf>pulsa <ICON WP04 PL_ATTACK_00> para realizar un giraplaste extra.
 <string>
 <string>
-<string>Un ataque básico que añade<lf>la primera nota a la partitura.<lf><lf>Pulsa <ICON WP05 PL_DUMMY_MOVE><ICON PLUS><ICON WP05 PL_ATTACK_00> para realizar<lf>un golpe adelante.
-<string>Un ataque básico que añade<lf>la primera nota a la partitura.<lf><lf>Pulsa <ICON WP05 PL_MOVE_FRONT><ICON WP05 PL_MOVE_LEFT><ICON WP05 PL_MOVE_BACK><ICON WP05 PL_MOVE_RIGHT><ICON PLUS><ICON WP05 PL_ATTACK_00> para<lf>realizar un golpe adelante.
+<string>Un ataque básico que añade<lf>la primera nota a la partitura.<lf><lf>Pulsa <ICON WP05 PL_DUMMY_MOVE>+<ICON WP05 PL_ATTACK_00> para realizar<lf>un golpe adelante.
+<string>Un ataque básico que añade<lf>la primera nota a la partitura.<lf><lf>Pulsa <ICON WP05 PL_MOVE_FRONT><ICON WP05 PL_MOVE_LEFT><ICON WP05 PL_MOVE_BACK><ICON WP05 PL_MOVE_RIGHT>+<ICON WP05 PL_ATTACK_00> para<lf>realizar un golpe adelante.
 <string>
 <string>
-<string><ICON WP05 PL_DUMMY_MOVE><ICON PLUS><ICON WP05 PL_ATTACK_01>
-<string><ICON WP05 PL_MOVE_FRONT><ICON WP05 PL_MOVE_LEFT><ICON WP05 PL_MOVE_BACK><ICON WP05 PL_MOVE_RIGHT><ICON PLUS><ICON WP05 PL_ATTACK_01>
-<string><ICON WP05 PL_DUMMY_MOVE><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
-<string><ICON WP05 PL_MOVE_FRONT><ICON WP05 PL_MOVE_LEFT><ICON WP05 PL_MOVE_BACK><ICON WP05 PL_MOVE_RIGHT><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>
-<string>Un combo básico de estocadas frontales.<lf><lf>En el modo preciso puedes cambiar<lf>la dirección del combo con <ICON WP06 PL_DUMMY_MOVE><ICON PLUS><ICON WP06 PL_ATTACK_00>.<lf><lf>Usa <ICON WP06 PL_ATTACK_00> para encadenar la estocada media III<lf>con una estocada triple.
-<string>Un combo básico de estocadas frontales.<lf><lf>En el modo preciso puedes cambiar<lf>la dirección del combo con<lf><ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT><ICON PLUS><ICON WP06 PL_ATTACK_00>.<lf><lf>Usa <ICON WP06 PL_ATTACK_00> para encadenar la estocada media III<lf>con una estocada triple.
+<string><ICON WP05 PL_DUMMY_MOVE>+<ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_MOVE_FRONT><ICON WP05 PL_MOVE_LEFT><ICON WP05 PL_MOVE_BACK><ICON WP05 PL_MOVE_RIGHT>+<ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_DUMMY_MOVE>+<ICON WP05 PL_ATTACK_00>+<ICON WP05 PL_ATTACK_01>
+<string><ICON WP05 PL_MOVE_FRONT><ICON WP05 PL_MOVE_LEFT><ICON WP05 PL_MOVE_BACK><ICON WP05 PL_MOVE_RIGHT>+<ICON WP05 PL_ATTACK_00>+<ICON WP05 PL_ATTACK_01>
+<string>Un combo básico de estocadas frontales.<lf><lf>En el modo preciso puedes cambiar<lf>la dirección del combo con <ICON WP06 PL_DUMMY_MOVE>+<ICON WP06 PL_ATTACK_00>.<lf><lf>Usa <ICON WP06 PL_ATTACK_00> para encadenar la estocada media III<lf>con una estocada triple.
+<string>Un combo básico de estocadas frontales.<lf><lf>En el modo preciso puedes cambiar<lf>la dirección del combo con<lf><ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT>+<ICON WP06 PL_ATTACK_00>.<lf><lf>Usa <ICON WP06 PL_ATTACK_00> para encadenar la estocada media III<lf>con una estocada triple.
 <string>
 <string>
-<string>El escudo te permite bloquear incluso en<lf>mitad de un combo. Si bloqueas un golpe<lf>y tu reacción al ataque es mínima,<lf>contraatacarás automáticamente. Si<lf>bloqueas en el momento justo y logras<lf>un bloqueo perfecto, el contraataque<lf>lanzado será aún más potente.<lf><lf>Mientras bloqueas, pulsa <ICON WP06 PL_DUMMY_MOVE><ICON PLUS><ICON WP06 PL_ATTACK_00> para dar<lf>un esprint hacia delante. Pulsa <ICON WP06 PL_ATTACK_00> para<lf>hacer a continuación un ataque de escudo<lf>o <ICON WP06 PL_ATTACK_01> para una estocada en avance.
-<string>El escudo te permite bloquear incluso en<lf>mitad de un combo. Si bloqueas un golpe<lf>y tu reacción al ataque es mínima,<lf>contraatacarás automáticamente. Si<lf>bloqueas en el momento justo y logras<lf>un bloqueo perfecto, el contraataque<lf>lanzado será aún más potente.<lf><lf>Mientras bloqueas, pulsa <ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT><ICON PLUS><ICON WP06 PL_ATTACK_00><lf>para dar un esprint hacia delante. Pulsa <ICON WP06 PL_ATTACK_00><lf>para hacer a continuación un ataque de<lf>escudo o <ICON WP06 PL_ATTACK_01> para una estocada en avance.
+<string>El escudo te permite bloquear incluso en<lf>mitad de un combo. Si bloqueas un golpe<lf>y tu reacción al ataque es mínima,<lf>contraatacarás automáticamente.<lf>Si bloqueas en el momento justo y logras<lf>un bloqueo perfecto, el contraataque<lf>lanzado será aún más potente y podrás<lf>ejecutar una estocada de castigo más rápido.
+<string>El escudo te permite bloquear incluso en<lf>mitad de un combo. Si bloqueas un golpe<lf>y tu reacción al ataque es mínima,<lf>contraatacarás automáticamente.<lf>Si bloqueas en el momento justo y logras<lf>un bloqueo perfecto, el contraataque<lf>lanzado será aún más potente y podrás<lf>ejecutar una estocada de castigo más rápido.
+<string>Mientras bloqueas, usa <ICON WP06 PL_DUMMY_MOVE> + <ICON WP06 PL_ATTACK_00><lf>para correr hacia adelante. Pulsa <ICON WP06 PL_ATTACK_00><lf>para seguir con un ataque de escudo o<lf><ICON WP06 PL_ATTACK_01> para una estocada en avance.<lf>Tras un ataque de escudo, pulsa <ICON WP06 PL_ATTACK_00> para<lf>una estocada media II o <ICON WP06 PL_ATTACK_01> para una<lf>estocada alta II.
+<string>Mientras bloqueas, pulsa <ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT> + <ICON WP06 PL_ATTACK_00><lf>para correr hacia adelante. Pulsa <ICON WP06 PL_ATTACK_00><lf>para seguir con un ataque de escudo o<lf><ICON WP06 PL_ATTACK_01> para una estocada en avance.<lf>Tras un ataque de escudo, pulsa <ICON WP06 PL_ATTACK_00> para<lf>una estocada media II o <ICON WP06 PL_ATTACK_01> para una<lf>estocada alta II.
+<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON">+<ICON WP06 PL_DUMMY_MOVE>+<ICON WP06 PL_ATTACK_00>
+<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON">+<ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT>+<ICON WP06 PL_ATTACK_00>
+<string>Cargas hacia delante, lanza en mano.<lf>Atacarás varias veces mientras corres,<lf>pero tu resistencia irá consumiéndose<lf>poco a poco. Tanto tu velocidad como<lf>la potencia de ataque aumentará<lf>cuanto más corras. También puedes<lf>bloquear mientras corres con <ICON WP06 merge="PL_ATTACK_SP,HOLD_ON">.<lf><lf>Puedes dar un paso o girarte con <ICON WP06 PL_DUMMY_MOVE> + <ICON WP06 PL_DODGE>,<lf>controlando la dirección con <ICON WP06 PL_DUMMY_MOVE>.<lf>Puedes aprovechar el impulso realizando<lf>una estocada final con <ICON WP06 PL_ATTACK_00> o una doble<lf>estocada final aún más potente tras<lf>alcanzar cierta velocidad con <ICON WP06 PL_ATTACK_01> .
+<string>Cargas hacia delante, lanza en mano.<lf>Atacarás varias veces mientras corres,<lf>pero tu resistencia irá consumiéndose<lf>poco a poco. Tanto tu velocidad como<lf>la potencia de ataque aumentará<lf>cuanto más corras. También puedes<lf>bloquear mientras corres con <ICON WP06 merge="PL_ATTACK_SP,HOLD_ON">.<lf><lf>Puedes dar un paso o girarte con<lf><ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT> + <ICON WP06 PL_DODGE><lf>controlando la dirección con <ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT>.<lf>Puedes aprovechar el impulso realizando<lf>una estocada final con <ICON WP06 PL_ATTACK_00> o una doble<lf>estocada final aún más potente tras<lf>alcanzar cierta velocidad con <ICON WP06 PL_ATTACK_01>.
 <string>
 <string>
-<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DUMMY_MOVE><ICON PLUS><ICON WP06 PL_ATTACK_00>
-<string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT><ICON PLUS><ICON WP06 PL_ATTACK_00>
-<string>Carga hacia delante, lanza en mano.<lf>Atacarás varias veces mientras corres,<lf>pero tu resistencia irá consumiéndose<lf>poco a poco. Tanto tu velocidad como<lf>la potencia de ataque aumentará<lf>cuanto más corras.<lf><lf>Puedes dar un paso o girarte con <ICON WP06 PL_DUMMY_MOVE><ICON PLUS><ICON WP06 PL_DODGE>,<lf>controlando la dirección con <ICON WP06 PL_DUMMY_MOVE>.<lf><lf>Puedes realizar una estocada potente<lf>aprovechando el impulso con <ICON WP06 PL_ATTACK_00> o <ICON WP06 PL_ATTACK_01><lf>o incluso una doble estocada final<lf>más potente tras cierta velocidad.
-<string>Cargas hacia delante, lanza en mano.<lf>Atacas varias veces mientras corres,<lf>pero tu resistencia irá consumiéndose<lf>poco a poco. Tanto tu velocidad como<lf>la potencia de ataque aumentará<lf>cuanto más corras.<lf>Usa <ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT><ICON PLUS><ICON WP06 PL_DODGE> para realizar un<lf>paso en carrera y usa <ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT><lf>para cambiar de dirección.<lf><lf>Puedes realizar una estocada potente<lf>aprovechando el impulso con <ICON WP06 PL_ATTACK_00> o <ICON WP06 PL_ATTACK_01><lf>o incluso una doble estocada final más<lf>potente tras cierta velocidad.
+<string><ICON WP06 PL_DUMMY_MOVE>+<ICON WP06 PL_DODGE>
+<string><ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT>+<ICON WP06 PL_DODGE>
+<string>Ataque con proyectiles que provocan<lf>daño de fuego y penetran en la piel<lf>del monstruo.<lf><lf>Lanza ataques de proyectil con <ICON WP07 PL_DUMMY_MOVE>+<ICON WP07 PL_ATTACK_01><lf>mientras te mueves en diferentes<lf>direcciones. Reajusta tu posición<lf>con <ICON WP07 PL_DUMMY_MOVE>.<lf><lf>Tras un ataque de proyectil, realiza<lf>un barrido amplio en movimiento<lf>en direcciones diferentes con <ICON WP07 PL_DUMMY_MOVE>+<ICON WP07 PL_ATTACK_00>.<lf>Reajusta tu posición con <ICON WP07 PL_DUMMY_MOVE>.
+<string>Ataque con proyectiles que provocan<lf>daño de fuego y penetran en la piel<lf>del monstruo.<lf><lf>Lanza ataques de proyectil con<lf><ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT>+<ICON WP07 PL_ATTACK_01> mientras te mueves<lf>en diferentes direcciones. Reajusta<lf>tu posición con <ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT>.<lf><lf>Tras un ataque de proyectil, realiza<lf>un barrido amplio en movimiento en<lf>direcciones diferentes con <ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT>+<ICON WP07 PL_ATTACK_00>.<lf>Reajusta tu posición con <ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT>.
 <string>
 <string>
-<string><ICON WP06 PL_DUMMY_MOVE><ICON PLUS><ICON WP06 PL_DODGE>
-<string><ICON WP06 PL_MOVE_FRONT><ICON WP06 PL_MOVE_LEFT><ICON WP06 PL_MOVE_BACK><ICON WP06 PL_MOVE_RIGHT><ICON PLUS><ICON WP06 PL_DODGE>
-<string>Ataque con proyectiles que provocan<lf>daño de fuego y penetran en la piel<lf>del monstruo.<lf><lf>Lanza ataques de proyectil con <ICON WP07 PL_DUMMY_MOVE><ICON PLUS><ICON WP07 PL_ATTACK_01><lf>mientras te mueves en diferentes<lf>direcciones. Reajusta tu posición<lf>con <ICON WP07 PL_DUMMY_MOVE>.<lf><lf>Tras un ataque de proyectil, realiza<lf>un barrido amplio en movimiento<lf>en direcciones diferentes con <ICON WP07 PL_DUMMY_MOVE><ICON PLUS><ICON WP07 PL_ATTACK_00>.<lf>Reajusta tu posición con <ICON WP07 PL_DUMMY_MOVE>.
-<string>Ataque con proyectiles que provocan<lf>daño de fuego y penetran en la piel<lf>del monstruo.<lf><lf>Lanza ataques de proyectil con<lf><ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT><ICON PLUS><ICON WP07 PL_ATTACK_01> mientras te mueves<lf>en diferentes direcciones. Reajusta<lf>tu posición con <ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT>.<lf><lf>Tras un ataque de proyectil, realiza<lf>un barrido amplio en movimiento en<lf>direcciones diferentes con <ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT><ICON PLUS><ICON WP07 PL_ATTACK_00>.<lf>Reajusta tu posición con <ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT>.
-<string>
-<string>
-<string><ICON WP07 PL_DUMMY_MOVE><ICON PLUS><ICON WP07 PL_ATTACK_00>
-<string><ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT><ICON PLUS><ICON WP07 PL_ATTACK_00>
-<string><ICON WP07 PL_DUMMY_MOVE><ICON PLUS><ICON WP07 PL_ATTACK_00>
-<string><ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT><ICON PLUS><ICON WP07 PL_ATTACK_00>
-<string>Utiliza <ICON WP08 PL_DUMMY_MOVE><ICON PLUS><ICON WP08 PL_ATTACK_SP> para realizar<lf>hacha: Tajo y mutación, que te hará<lf>mutar a modo espada. Ten en cuenta<lf>que solo puedes mutar si tienes<lf>la barra de cambio al 30 % o más.<lf><lf>Si no tienes suficiente barra de cambio,<lf>recargarás en lugar de mutar.
-<string>Utiliza <ICON WP08 PL_MOVE_FRONT><ICON WP08 PL_MOVE_LEFT><ICON WP08 PL_MOVE_BACK><ICON WP08 PL_MOVE_RIGHT><ICON PLUS><ICON WP08 PL_ATTACK_SP> para realizar<lf>hacha: Tajo y mutación, que te hará<lf>mutar a modo espada. Ten en cuenta<lf>que solo puedes mutar si tienes<lf>la barra de cambio al 30 % o más.<lf><lf>Si no tienes suficiente barra de cambio,<lf>recargarás en lugar de mutar.
+<string><ICON WP07 PL_DUMMY_MOVE>+<ICON WP07 PL_ATTACK_00>
+<string><ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT>+<ICON WP07 PL_ATTACK_00>
+<string><ICON WP07 PL_DUMMY_MOVE>+<ICON WP07 PL_ATTACK_00>
+<string><ICON WP07 PL_MOVE_FRONT><ICON WP07 PL_MOVE_LEFT><ICON WP07 PL_MOVE_BACK><ICON WP07 PL_MOVE_RIGHT>+<ICON WP07 PL_ATTACK_00>
+<string>Utiliza <ICON WP08 PL_DUMMY_MOVE>+<ICON WP08 PL_ATTACK_SP> para realizar<lf>hacha: Tajo y mutación, que te hará<lf>mutar a modo espada. Ten en cuenta<lf>que solo puedes mutar si tienes<lf>la barra de cambio al 30 % o más.<lf><lf>Si no tienes suficiente barra de cambio,<lf>recargarás en lugar de mutar.
+<string>Utiliza <ICON WP08 PL_MOVE_FRONT><ICON WP08 PL_MOVE_LEFT><ICON WP08 PL_MOVE_BACK><ICON WP08 PL_MOVE_RIGHT>+<ICON WP08 PL_ATTACK_SP> para realizar<lf>hacha: Tajo y mutación, que te hará<lf>mutar a modo espada. Ten en cuenta<lf>que solo puedes mutar si tienes<lf>la barra de cambio al 30 % o más.<lf><lf>Si no tienes suficiente barra de cambio,<lf>recargarás en lugar de mutar.
 <string>
 <string>
 <string>Pulsa tres veces <ICON WP08 PL_ATTACK_00> para ejecutar<lf>el siguiente combo:<lf><lf>Espada: Tajo descendente →<lf>Espada: Tajo ascendente derecho →<lf>Espada: Tajo ascendente izquierdo.<lf><lf>Usa <ICON WP08 PL_DUMMY_MOVE> para ajustar tu posición<lf>durante el ataque.
 <string>Pulsa tres veces <ICON WP08 PL_ATTACK_00> para ejecutar<lf>el siguiente combo:<lf><lf>Espada: Tajo descendente →<lf>Espada: Tajo ascendente derecho →<lf>Espada: Tajo ascendente izquierdo.<lf><lf>Usa <ICON WP08 PL_MOVE_FRONT><ICON WP08 PL_MOVE_LEFT><ICON WP08 PL_MOVE_BACK><ICON WP08 PL_MOVE_RIGHT> para ajustar tu posición<lf>durante el ataque.
 <string>
 <string>
-<string>Muta al modo hacha.<lf><lf>Usa <ICON WP08 PL_DUMMY_MOVE><ICON PLUS><ICON WP08 PL_ATTACK_SP> para ejecutar también<lf>espada: Tajo y mutación.
-<string>Muta al modo hacha.<lf><lf>Usa <ICON WP08 PL_MOVE_FRONT><ICON WP08 PL_MOVE_LEFT><ICON WP08 PL_MOVE_BACK><ICON WP08 PL_MOVE_RIGHT><ICON PLUS><ICON WP08 PL_ATTACK_SP> para ejecutar también<lf>espada: Tajo y mutación.
+<string>Muta al modo hacha.<lf><lf>Usa <ICON WP08 PL_DUMMY_MOVE>+<ICON WP08 PL_ATTACK_SP> para ejecutar también<lf>espada: Tajo y mutación.
+<string>Muta al modo hacha.<lf><lf>Usa <ICON WP08 PL_MOVE_FRONT><ICON WP08 PL_MOVE_LEFT><ICON WP08 PL_MOVE_BACK><ICON WP08 PL_MOVE_RIGHT>+<ICON WP08 PL_ATTACK_SP> para ejecutar también<lf>espada: Tajo y mutación.
 <string>
 <string>
 <string>Un combo básico en el modo espada.<lf><lf>Usa <ICON WP08 PL_DUMMY_MOVE> para posicionar tus ataques.
 <string>Un combo básico en el modo espada.<lf><lf>Usa <ICON WP08 PL_MOVE_FRONT><ICON WP08 PL_MOVE_LEFT><ICON WP08 PL_MOVE_BACK><ICON WP08 PL_MOVE_RIGHT> para posicionar tus ataques.
 <string>
 <string>
-<string><ICON WP09 PL_DUMMY_MOVE><ICON PLUS><ICON WP09 PL_ATTACK_01> durante un combo/en modo preciso
-<string><ICON WP09 PL_MOVE_FRONT><ICON WP09 PL_MOVE_LEFT><ICON WP09 PL_MOVE_BACK><ICON WP09 PL_MOVE_RIGHT><ICON PLUS><ICON WP09 PL_ATTACK_01> durante un combo/en modo preciso
+<string><ICON WP09 PL_DUMMY_MOVE>+<ICON WP09 PL_ATTACK_01> durante un combo/en modo preciso
+<string><ICON WP09 PL_MOVE_FRONT><ICON WP09 PL_MOVE_LEFT><ICON WP09 PL_MOVE_BACK><ICON WP09 PL_MOVE_RIGHT>+<ICON WP09 PL_ATTACK_01> durante un combo/en modo preciso
 <string>Después de cada ataque, puedes moverte en<lf>la dirección que elijas durante el combo<lf>con <ICON WP09 PL_DUMMY_MOVE>. Puedes realizar el combo justo<lf>después mientras estés en modo preciso.
 <string>Después de cada ataque, puedes moverte en<lf>la dirección que elijas durante el combo<lf>con <ICON WP09 PL_MOVE_FRONT><ICON WP09 PL_MOVE_LEFT><ICON WP09 PL_MOVE_BACK><ICON WP09 PL_MOVE_RIGHT>.<lf>Puedes realizar el combo justo después<lf>mientras estés en el modo preciso.
 <string>
 <string>
-<string>Una forma básica de iniciar un combo.<lf><lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo ascendente →<lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo descendente<lf>o<lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo ascendente →<lf><ICON WP09 PL_DUMMY_MOVE><ICON PLUS><ICON WP09 PL_ATTACK_00> Hacha: Tajo en retirada lateral<lf><lf>Si mantienes pulsado <ICON WP09 PL_ATTACK_00> en modo hacha<lf>poderosa lanzarás un potentísimo<lf>ataque de varios impactos.
-<string>Una forma básica de iniciar un combo.<lf><lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo ascendente →<lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo descendente<lf>o<lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo ascendente →<lf><ICON WP09 PL_MOVE_FRONT><ICON WP09 PL_MOVE_LEFT><ICON WP09 PL_MOVE_BACK><ICON WP09 PL_MOVE_RIGHT><ICON PLUS><ICON WP09 PL_ATTACK_00> Hacha: Tajo en retirada lateral<lf><lf>Si mantienes pulsado <ICON WP09 PL_ATTACK_00> en modo hacha<lf>poderosa lanzarás un potentísimo<lf>ataque de varios impactos.
+<string>Una forma básica de iniciar un combo.<lf><lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo ascendente →<lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo descendente<lf>o<lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo ascendente →<lf><ICON WP09 PL_DUMMY_MOVE>+<ICON WP09 PL_ATTACK_00> Hacha: Tajo en retirada lateral<lf><lf>Si mantienes pulsado <ICON WP09 PL_ATTACK_00> en modo hacha<lf>poderosa lanzarás un potentísimo<lf>ataque de varios impactos.
+<string>Una forma básica de iniciar un combo.<lf><lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo ascendente →<lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo descendente<lf>o<lf><ICON WP09 PL_ATTACK_00> Hacha: Tajo ascendente →<lf><ICON WP09 PL_MOVE_FRONT><ICON WP09 PL_MOVE_LEFT><ICON WP09 PL_MOVE_BACK><ICON WP09 PL_MOVE_RIGHT>+<ICON WP09 PL_ATTACK_00> Hacha: Tajo en retirada lateral<lf><lf>Si mantienes pulsado <ICON WP09 PL_ATTACK_00> en modo hacha<lf>poderosa lanzarás un potentísimo<lf>ataque de varios impactos.
 <string>
 <string>
 <string>Una forma básica de iniciar un combo.<lf><lf><ICON WP10 PL_ATTACK_00> Combo de tajo ascendente →<lf><ICON WP10 PL_ATTACK_00> Tajo diagonal → <ICON WP10 PL_ATTACK_00> Tajo doble.<lf><lf>Mueve <ICON WP10 PL_DUMMY_MOVE> durante un combo de tajo<lf>ascendente o un tajo diagonal para<lf>atacar en la dirección elegida.
@@ -99,68 +98,68 @@
 <string>
 <string>Después de impulsarte, puedes realizar<lf>diferentes acciones. Un impulso hacia atrás<lf>te hará invulnerable temporalmente.<lf><lf>Si pulsas <ICON WP10 PL_ATTACK_00> en el aire, realizarás<lf>un ataque que te desplaza bastante hacia<lf>delante, mientras que con <ICON WP10 PL_ATTACK_01> realizarás<lf>un ataque al aterrizar en el suelo.
 <string>Después de impulsarte, puedes realizar<lf>diferentes acciones. Un impulso hacia atrás<lf>te hará invulnerable temporalmente.<lf><lf>Si pulsas <ICON WP10 PL_ATTACK_00> en el aire, realizarás<lf>un ataque que te desplaza bastante hacia<lf>delante, mientras que con <ICON WP10 PL_ATTACK_01> realizarás<lf>un ataque al aterrizar en el suelo.
-<string>Si conectas un tajo aéreo embistiendo,<lf>podrás encadenarlo con un baile con<lf>impulso. Al impulsarte más veces<lf>mejorarás la potencia de tus ataques<lf>aéreos, hasta dos niveles como máximo.<lf><lf>Puedes controlar la dirección de las<lf>esquivas en el aire (<ICON WP10 PL_DODGE>) con <ICON WP10 PL_DUMMY_MOVE>.
-<string>Si conectas un tajo aéreo embistiendo,<lf>podrás encadenarlo con un baile con<lf>impulso. Al impulsarte más veces<lf>mejorarás la potencia de tus ataques<lf>aéreos, hasta dos niveles como máximo.<lf><lf>Puedes controlar la dirección de las<lf>esquivas en el aire (<ICON WP10 PL_DODGE>) con <ICON WP10 PL_MOVE_FRONT><ICON WP10 PL_MOVE_LEFT><ICON WP10 PL_MOVE_BACK><ICON WP10 PL_MOVE_RIGHT>.
+<string>Si conectas un tajo aéreo embistiendo,<lf>podrás encadenarlo con un baile con<lf>impulso. Al impulsarte más veces<lf>mejorarás la potencia de tus ataques<lf>aéreos, hasta dos niveles como máximo.<lf><lf>Puedes controlar la dirección de las<lf>esquivas en el aire (<ICON WP10 PL_DODGE>) con <ICON WP10 PL_DUMMY_MOVE>.<lf><lf>Al ejecutar un baile con impulso o esquivar<lf>un ataque enemigo en el aire, mejorarás<lf>la potencia de tus ataques aéreos,<lf>hasta dos niveles como máximo.
+<string>Si conectas un tajo aéreo embistiendo,<lf>podrás encadenarlo con un baile con<lf>impulso. Al impulsarte más veces<lf>mejorarás la potencia de tus ataques<lf>aéreos, hasta dos niveles como máximo.<lf><lf>Puedes controlar la dirección de las<lf>esquivas en el aire (<ICON WP10 PL_DODGE>) con <ICON WP10 PL_MOVE_FRONT><ICON WP10 PL_MOVE_LEFT><ICON WP10 PL_MOVE_BACK><ICON WP10 PL_MOVE_RIGHT>.<lf><lf>Al ejecutar un baile con impulso o esquivar<lf>un ataque enemigo en el aire, mejorarás<lf>la potencia de tus ataques aéreos,<lf>hasta dos niveles como máximo.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_01_030_000">
-<string><ICON WP13 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP13 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP13 UI_BULLET_ITEM_DOWN>
+<string><ICON WP13 PL_ITEM_SLIDER_OPEN>+<ICON WP13 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP13 UI_BULLET_ITEM_DOWN>
 <string><ICON WP13 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP13 UI_LIST_REPEAT_L_DOWN>
-<string><ICON WP13 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP13 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP13 UI_LIST_REPEAT_L_DOWN>
+<string><ICON WP13 PL_ITEM_SLIDER_OPEN>+<ICON WP13 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP13 UI_LIST_REPEAT_L_DOWN>
 <string><ICON WP13 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP13 UI_LIST_REPEAT_L_DOWN>
 <string><ICON WP13 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP13 UI_BULLET_ITEM_DOWN>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_01_031_000">
-<string><ICON WP12 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP12 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP12 UI_BULLET_ITEM_DOWN>
+<string><ICON WP12 PL_ITEM_SLIDER_OPEN>+<ICON WP12 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP12 UI_BULLET_ITEM_DOWN>
 <string><ICON WP12 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP12 UI_LIST_REPEAT_L_DOWN>
-<string><ICON WP12 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP12 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP12 UI_LIST_REPEAT_L_DOWN>
+<string><ICON WP12 PL_ITEM_SLIDER_OPEN>+<ICON WP12 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP12 UI_LIST_REPEAT_L_DOWN>
 <string><ICON WP12 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP12 UI_LIST_REPEAT_L_DOWN>
 <string><ICON WP12 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP12 UI_BULLET_ITEM_DOWN>
-<string>Un acción especial que puedes hacer<lf>al apuntar. Utilízala para esquivar<lf>el ataque de un monstruo y realizar<lf>una evasión experta. Si la haces en<lf>el momento justo, aumentará tu nivel<lf>de carga y la barra de flecha trucada.<lf><lf>Si pulsas <ICON WP11 PL_AIM><ICON PLUS><ICON WP11 PL_ATTACK_00> durante un paso lateral<lf>y carga, podrás realizar un tiro golondrina<lf>volante en la dirección de <ICON WP11 PL_DUMMY_MOVE>.
-<string>Un acción especial que puedes hacer<lf>al apuntar. Utilízala para esquivar<lf>el ataque de un monstruo y realizar<lf>una evasión experta. Si la haces en<lf>el momento justo, aumentará tu nivel<lf>de carga y la barra de flecha trucada.<lf><lf>Si pulsas <ICON WP11 PL_AIM_SHOOTING><ICON PLUS><ICON WP11 PL_ATTACK_00> durante un paso lateral<lf>y carga, podrás realizar un tiro golondrina<lf>volante en la dirección de <ICON WP11 PL_MOVE_FRONT><ICON WP11 PL_MOVE_LEFT><ICON WP11 PL_MOVE_BACK><ICON WP11 PL_MOVE_RIGHT>.
+<string>Un acción especial que puedes hacer<lf>al apuntar. Utilízala para esquivar<lf>el ataque de un monstruo y realizar<lf>una evasión experta. Si la haces en<lf>el momento justo, aumentará tu nivel<lf>de carga y la barra de flecha trucada.<lf><lf>Si pulsas <ICON WP11 PL_AIM>+<ICON WP11 PL_ATTACK_00> durante un paso lateral<lf>y carga, podrás realizar un tiro golondrina<lf>volante en la dirección de <ICON WP11 PL_DUMMY_MOVE>.
+<string>Un acción especial que puedes hacer<lf>al apuntar. Utilízala para esquivar<lf>el ataque de un monstruo y realizar<lf>una evasión experta. Si la haces en<lf>el momento justo, aumentará tu nivel<lf>de carga y la barra de flecha trucada.<lf><lf>Si pulsas <ICON WP11 PL_AIM_SHOOTING> + <ICON WP11 PL_ATTACK_00> durante un paso lateral<lf>y carga, podrás realizar un tiro golondrina<lf>volante en la dirección de <ICON WP11 PL_MOVE_FRONT><ICON WP11 PL_MOVE_LEFT><ICON WP11 PL_MOVE_BACK><ICON WP11 PL_MOVE_RIGHT>.
 <string>
 <string>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_01_033_000">
-<string><ICON WP11 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP11 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP11 UI_BULLET_ITEM_DOWN>
+<string><ICON WP11 PL_ITEM_SLIDER_OPEN>+<ICON WP11 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP11 UI_BULLET_ITEM_DOWN>
 <string><ICON WP11 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP11 UI_LIST_REPEAT_L_DOWN>
-<string><ICON WP11 PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON WP11 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP11 UI_LIST_REPEAT_L_DOWN>
+<string><ICON WP11 PL_ITEM_SLIDER_OPEN>+<ICON WP11 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP11 UI_LIST_REPEAT_L_DOWN>
 <string><ICON WP11 UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON WP11 UI_LIST_REPEAT_L_DOWN>
 <string><ICON WP11 UI_BULLET_ITEM_UP><REF RefGeneral_0001_006><ICON WP11 UI_BULLET_ITEM_DOWN>
 <string><ICON WP13 PL_AIM>
 <string><ICON WP13 PL_AIM_SHOOTING>
-<string>Usa <ICON WP13 PL_AIM> para preparar tu ballesta y<lf>apuntar al objetivo. La munición se<lf>dispara por defecto en la dirección<lf>hacia la que miras, pero puedes disparar<lf>en una dirección específica si apuntas.<lf><lf>Usa <ICON WP13 PL_AIM><ICON PLUS><ICON WP13 PL_ATTACK_SP_B> para lanzar un ataque<lf>especialmente efectivo contra heridas.<lf>Usa <ICON WP13 merge="PL_ATTACK_SP_B,HOLD_ON"> para cargar el ataque, lo que<lf>aumenta su potencia y la amplitud<lf>de la explosión.
-<string>Usa <ICON WP13 PL_AIM_SHOOTING> para preparar tu ballesta y<lf>apuntar al objetivo. La munición se<lf>dispara por defecto en la dirección<lf>hacia la que miras, pero puedes disparar<lf>en una dirección específica si apuntas.<lf><lf>Usa <ICON WP13 PL_AIM_SHOOTING><ICON PLUS><ICON WP13 PL_ATTACK_SP_B> para lanzar un ataque<lf>especialmente efectivo contra heridas.<lf>Usa <ICON WP13 merge="PL_ATTACK_SP_B,HOLD_ON"> para cargar el ataque, lo que<lf>aumenta su potencia y la amplitud<lf>de la explosión.
+<string>Usa <ICON WP13 PL_AIM> para preparar tu ballesta y<lf>apuntar al objetivo. La munición se<lf>dispara por defecto en la dirección<lf>hacia la que miras, pero puedes disparar<lf>en una dirección específica si apuntas.<lf><lf>Usa <ICON WP13 PL_AIM> + <ICON WP13 PL_ATTACK_SP_B> para lanzar un ataque<lf>especialmente efectivo contra heridas.<lf>Usa <ICON WP13 merge="PL_ATTACK_SP_B,HOLD_ON"> para cargar el ataque, lo que<lf>aumenta su potencia y la amplitud<lf>de la explosión.<lf><lf>Si golpeas un punto débil o una herida,<lf>se llenará la barra de andanada.
+<string>Usa <ICON WP13 PL_AIM_SHOOTING> para preparar tu ballesta y<lf>apuntar al objetivo. La munición se<lf>dispara por defecto en la dirección<lf>hacia la que miras, pero puedes disparar<lf>en una dirección específica si apuntas.<lf><lf>Usa <ICON WP13 PL_AIM_SHOOTING> + <ICON WP13 PL_ATTACK_SP_B> para lanzar un ataque<lf>especialmente efectivo contra heridas.<lf>Usa <ICON WP13 merge="PL_ATTACK_SP_B,HOLD_ON"> para cargar el ataque,<lf>lo que aumenta su potencia<lf>y la amplitud de la explosión.<lf><lf>Si golpeas un punto débil o una herida,<lf>se llenará la barra de andanada.
 <string>
 <string>
-<string><ICON WP13 PL_AIM><ICON PLUS><ICON WP13 PL_ATTACK_SP_B>
-<string><ICON WP13 PL_AIM_SHOOTING><ICON PLUS><ICON WP13 PL_ATTACK_SP_B>
+<string><ICON WP13 PL_AIM>+<ICON WP13 PL_ATTACK_SP_B>
+<string><ICON WP13 PL_AIM_SHOOTING>+<ICON WP13 PL_ATTACK_SP_B>
 <string>Prepara la ballesta y apunta<lf>fácilmente al objetivo con <ICON WP12 PL_AIM>.<lf><lf>Pulsa <ICON WP12 PL_ATTACK_SP_B> para realizar un ataque<lf>especialmente efectivo contra heridas.<lf><lf>Mantén <ICON WP12 merge="PL_ATTACK_SP_B,HOLD_ON"> mientras estés en modo<lf>ímpetu para consumir la barra de ímpetu<lf>y lanzar un ataque más potente.
 <string>Prepara la ballesta y apunta<lf>fácilmente al objetivo con <ICON WP12 PL_AIM_SHOOTING>.<lf><lf>Pulsa <ICON WP12 PL_ATTACK_SP_B> para realizar un ataque<lf>especialmente efectivo contra heridas.<lf><lf>Mantén <ICON WP12 merge="PL_ATTACK_SP_B,HOLD_ON"> mientras estés en modo<lf>ímpetu para consumir la barra de ímpetu<lf>y lanzar un ataque más potente.
 <string>
 <string>
-<string><ICON WP12 PL_AIM><ICON PLUS><ICON WP12 PL_ATTACK_SP_B>
-<string><ICON WP12 PL_AIM_SHOOTING><ICON PLUS><ICON WP12 PL_ATTACK_SP_B>
-<string><ICON WP11 PL_ATTACK_SP><ICON PLUS><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
-<string><ICON WP11 PL_ATTACK_SP><ICON PLUS><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
-<string><ICON WP11 PL_AIM><ICON PLUS><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP11 PL_ATTACK_01>
-<string><ICON WP11 PL_AIM_SHOOTING><ICON PLUS><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP11 PL_ATTACK_01>
-<string><ICON WP11 PL_AIM><ICON PLUS><ICON WP11 PL_DODGE>
-<string><ICON WP11 PL_AIM_SHOOTING><ICON PLUS><ICON WP11 PL_DODGE>
+<string><ICON WP12 PL_AIM>+<ICON WP12 PL_ATTACK_SP_B>
+<string><ICON WP12 PL_AIM_SHOOTING>+<ICON WP12 PL_ATTACK_SP_B>
+<string><ICON WP11 PL_ATTACK_SP>+<ICON WP11 PL_ATTACK_00>+<ICON WP11 PL_ATTACK_01>
+<string><ICON WP11 PL_ATTACK_SP>+<ICON WP11 PL_ATTACK_00>+<ICON WP11 PL_ATTACK_01>
+<string><ICON WP11 PL_AIM>+<ICON WP11 merge="PL_ATTACK_SP,HOLD_ON">+<ICON WP11 PL_ATTACK_01>
+<string><ICON WP11 PL_AIM_SHOOTING> + <ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP11 PL_ATTACK_01>
+<string><ICON WP11 PL_AIM>+<ICON WP11 PL_DODGE>
+<string><ICON WP11 PL_AIM_SHOOTING> + <ICON WP11 PL_DODGE>
 <string><ICON WP11 PL_AIM>
 <string><ICON WP11 PL_AIM_SHOOTING>
-<string><ICON WP11 PL_AIM><ICON PLUS><ICON WP11 merge="PL_ATTACK_SP_B,HOLD_ON">
-<string><ICON WP11 PL_AIM_SHOOTING><ICON PLUS><ICON WP11 merge="PL_ATTACK_SP_B,HOLD_ON">
+<string><ICON WP11 PL_AIM>+<ICON WP11 merge="PL_ATTACK_SP_B,HOLD_ON">
+<string><ICON WP11 PL_AIM_SHOOTING> + <ICON WP11 merge="PL_ATTACK_SP_B,HOLD_ON">
 <string><ICON WP12 PL_AIM>
 <string><ICON WP12 PL_AIM_SHOOTING>
-<string><ICON WP11 PL_AIM><ICON PLUS><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP11 PL_ATTACK_01>
-<string><ICON WP11 PL_AIM_SHOOTING><ICON PLUS><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP11 PL_ATTACK_01>
-<string><ICON WP13 PL_DUMMY_MOVE><ICON PLUS><ICON WP13 PL_DODGE> tras disparar
-<string><ICON WP13 PL_MOVE_FRONT><ICON WP13 PL_MOVE_LEFT><ICON WP13 PL_MOVE_BACK><ICON WP13 PL_MOVE_RIGHT><ICON PLUS><ICON WP13 PL_DODGE> tras disparar
-<string>El modo andanada te permite disparar<lf>ciertas municiones más rápidamente.<lf>Tras disparar, pulsa <ICON WP13 PL_ATTACK_01> para encadenarlo<lf>con una andanada perseguidora, muy<lf>rápida y con un potente disparo final.<lf><lf>Tras disparar, también puedes encadenar<lf>el ataque con una andanada en paso<lf>adelante con <ICON WP13 PL_DUMMY_MOVE><ICON PLUS><ICON WP13 PL_DODGE> (o <ICON WP13 PL_DUMMY_MOVE><ICON PLUS><ICON WP13 PL_DODGE><ICON PLUS><ICON WP13 PL_ATTACK_SP> en<lf>modo preciso) y disparar en movimiento.<lf>Si no tienes munición cargada, ejecutarás<lf>en su lugar una recarga de paso lateral.
-<string>El modo andanada te permite disparar<lf>ciertas municiones más rápidamente.<lf>Tras disparar, pulsa <ICON WP13 PL_ATTACK_01> para encadenarlo<lf>con una andanada perseguidora, muy<lf>rápida y con un potente disparo final.<lf><lf>Tras disparar, también puedes encadenar<lf>el ataque con una andanada en paso adelante<lf>con <ICON WP13 PL_MOVE_FRONT><ICON WP13 PL_MOVE_LEFT><ICON WP13 PL_MOVE_BACK><ICON WP13 PL_MOVE_RIGHT><ICON PLUS><ICON WP13 PL_DODGE> (o <ICON WP13 PL_MOVE_FRONT><ICON WP13 PL_MOVE_LEFT><ICON WP13 PL_MOVE_BACK><ICON WP13 PL_MOVE_RIGHT><ICON PLUS><ICON WP13 PL_DODGE><ICON PLUS><ICON WP13 PL_ATTACK_SP><lf>en modo preciso) y disparar en movimiento.<lf>Si no tienes munición cargada, ejecutarás<lf>en su lugar una recarga de paso lateral.
+<string><ICON WP11 PL_AIM>+<ICON WP11 merge="PL_ATTACK_SP,HOLD_ON">+<ICON WP11 PL_ATTACK_01>
+<string><ICON WP11 PL_AIM_SHOOTING> + <ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"> + <ICON WP11 PL_ATTACK_01>
+<string><ICON WP13 PL_DUMMY_MOVE>+<ICON WP13 PL_DODGE> tras disparar
+<string><ICON WP13 PL_MOVE_FRONT><ICON WP13 PL_MOVE_LEFT><ICON WP13 PL_MOVE_BACK><ICON WP13 PL_MOVE_RIGHT>+<ICON WP13 PL_DODGE> tras disparar
+<string>El modo andanada te permite disparar<lf>ciertas municiones más rápidamente.<lf>Tras disparar, pulsa <ICON WP13 PL_ATTACK_01> para encadenarlo<lf>con una andanada perseguidora, un ataque<lf>de fuego potente y rápido que se ejecuta<lf>sin moverse.<lf><lf>Tras disparar, también puedes encadenar<lf>el ataque con una andanada en paso<lf>adelante con <ICON WP13 PL_DUMMY_MOVE> + <ICON WP13 PL_DODGE> (o <ICON WP13 PL_DUMMY_MOVE> + <ICON WP13 PL_DODGE> + <ICON WP13 PL_ATTACK_SP><lf>en modo preciso) y disparar en movimiento.<lf>Si no tienes munición cargada, ejecutarás<lf>en su lugar una recarga de paso lateral.
+<string>El modo andanada te permite disparar<lf>ciertas municiones más rápidamente.<lf>Tras disparar, pulsa <ICON WP13 PL_ATTACK_01> para encadenarlo<lf>con una andanada perseguidora, un ataque<lf>de fuego potente y rápido que se ejecuta<lf>sin moverse.<lf><lf>Tras disparar, también puedes encadenar<lf>el ataque con una andanada en paso adelante<lf>con <ICON WP13 PL_MOVE_FRONT><ICON WP13 PL_MOVE_LEFT><ICON WP13 PL_MOVE_BACK><ICON WP13 PL_MOVE_RIGHT> + <ICON WP13 PL_DODGE><lf>(o <ICON WP13 PL_MOVE_FRONT><ICON WP13 PL_MOVE_LEFT><ICON WP13 PL_MOVE_BACK><ICON WP13 PL_MOVE_RIGHT> + <ICON WP13 PL_DODGE> + <ICON WP13 PL_ATTACK_SP> en modo preciso)<lf>y disparar en movimiento. Si no <lf>tienes munición cargada, ejecutarás<lf>en su lugar una recarga de paso lateral.
 <string>
 <string>
-<string><ICON WP11 PL_AIM><ICON PLUS><ICON WP11 PL_ATTACK_00>
-<string><ICON WP11 PL_AIM_SHOOTING><ICON PLUS><ICON WP11 PL_ATTACK_00>
-<string><ICON WP11 PL_AIM><ICON PLUS><ICON WP11 PL_ATTACK_00> durante paso lateral y carga
-<string><ICON WP11 PL_AIM_SHOOTING><ICON PLUS><ICON WP11 PL_ATTACK_00> durante paso lateral y carga
+<string><ICON WP11 PL_AIM>+<ICON WP11 PL_ATTACK_00> durante paso lateral y carga
+<string><ICON WP11 PL_AIM_SHOOTING> + <ICON WP11 PL_ATTACK_00> durante paso lateral y carga
+<string><ICON WP11 PL_AIM>+<ICON WP11 PL_ATTACK_00> durante paso lateral y carga
+<string><ICON WP11 PL_AIM_SHOOTING> + <ICON WP11 PL_ATTACK_00> durante paso lateral y carga
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_001_000">
 <string><ICON PL_ITEM_SLIDER_OPEN>
 <string>(Deshabilitado en las opciones)
@@ -168,11 +167,11 @@
 <string>(Deshabilitado en las opciones)
 <string><ICON PL_ITEM_SLIDER_OPEN>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_002_000">
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_LEFT> o <ICON UI_ITEM_RIGHT> para moverte a izquierda<lf>y derecha por la barra de objetos.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_BULLET_ITEM_UP> o <ICON UI_BULLET_ITEM_DOWN> para moverte arriba y<lf>abajo por la barra de munición/viales.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_LEFT> o <ICON UI_ITEM_RIGHT> para moverte a izquierda<lf>y derecha por la barra de objetos.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_BULLET_ITEM_UP> o <ICON UI_BULLET_ITEM_DOWN> para moverte arriba y<lf>abajo por la barra de munición/viales.
 <string>Pulsa <ICON UI_LIST_REPEAT_L_LEFT> o <ICON UI_LIST_REPEAT_L_RIGHT> para moverte a izquierda<lf>y derecha por la barra de objetos.<lf><lf>Pulsa <ICON UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_DOWN> para moverte arriba y<lf>abajo por la barra de munición/viales.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_LIST_REPEAT_L_LEFT> o <ICON UI_LIST_REPEAT_L_RIGHT> para moverte a izquierda<lf>y derecha por la barra de objetos.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_DOWN> para moverte arriba y<lf>abajo por la barra de munición/viales.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_LIST_REPEAT_L_LEFT> o <ICON UI_LIST_REPEAT_L_RIGHT> para moverte a izquierda<lf>y derecha por la barra de objetos.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_DOWN> para moverte arriba y<lf>abajo por la barra de munición/viales.
 <string>Pulsa <ICON UI_LIST_REPEAT_L_LEFT> o <ICON UI_LIST_REPEAT_L_RIGHT> para moverte a izquierda<lf>y derecha por la barra de objetos.<lf><lf>Pulsa <ICON UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_DOWN> para moverte arriba y<lf>abajo por la barra de munición/viales.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_LEFT> o <ICON UI_ITEM_RIGHT> para moverte a izquierda<lf>y derecha por la barra de objetos.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_BULLET_ITEM_UP> o <ICON UI_BULLET_ITEM_DOWN> para moverte arriba y<lf>abajo por la barra de munición/viales.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_LEFT> o <ICON UI_ITEM_RIGHT> para moverte a izquierda<lf>y derecha por la barra de objetos.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_BULLET_ITEM_UP> o <ICON UI_BULLET_ITEM_DOWN> para moverte arriba y<lf>abajo por la barra de munición/viales.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_002_01_000">
 <string>
 <string>
@@ -180,36 +179,36 @@
 <string>
 <string>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_003_000">
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_LEFT><REF RefGeneral_0001_006><ICON UI_ITEM_RIGHT>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_LEFT><REF RefGeneral_0001_006><ICON UI_ITEM_RIGHT>
 <string><ICON UI_LIST_REPEAT_L_LEFT><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_RIGHT>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_LIST_REPEAT_L_LEFT><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_RIGHT>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_LIST_REPEAT_L_LEFT><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_RIGHT>
 <string><ICON UI_LIST_REPEAT_L_LEFT><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_RIGHT>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_LEFT><REF RefGeneral_0001_006><ICON UI_ITEM_RIGHT>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_LEFT><REF RefGeneral_0001_006><ICON UI_ITEM_RIGHT>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_004_000">
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_BULLET_ITEM_UP> o <ICON UI_BULLET_ITEM_DOWN>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_BULLET_ITEM_UP> o <ICON UI_BULLET_ITEM_DOWN>
 <string><ICON UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_DOWN>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_DOWN>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_DOWN>
 <string><ICON UI_LIST_REPEAT_L_UP><REF RefGeneral_0001_006><ICON UI_LIST_REPEAT_L_DOWN>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_BULLET_ITEM_UP> o <ICON UI_BULLET_ITEM_DOWN>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_BULLET_ITEM_UP> o <ICON UI_BULLET_ITEM_DOWN>
 <string><OPTION id= "FULL_DEPLOYMENT_BUTTON" msg= "MsgGUI600200_00_005_000">
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_OPT1><ICON PLUS><ICON UI_CUSTOM_SHORTCUT>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_OPT2><ICON PLUS><ICON UI_CUSTOM_SHORTCUT>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_OPT3><ICON PLUS><ICON UI_CUSTOM_SHORTCUT>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_OPT4><ICON PLUS><ICON UI_CUSTOM_SHORTCUT>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_OPT1>+<ICON UI_CUSTOM_SHORTCUT>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_OPT2>+<ICON UI_CUSTOM_SHORTCUT>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_OPT3>+<ICON UI_CUSTOM_SHORTCUT>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_OPT4>+<ICON UI_CUSTOM_SHORTCUT>
 <string>(Deshabilitado en las opciones)
 <string><OPTION id= "FULL_DEPLOYMENT_MKBKEY" msg= "MsgGUI600200_00_005_001">
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_PC_TOGGLE><ICON PLUS><ICON UI_SLIDER_LEFT> o <ICON UI_SLIDER_RIGHT> o <ICON UI_SLIDER_UP> o <ICON UI_SLIDER_DOWN>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_PC_ON><ICON PLUS><ICON UI_SLIDER_LEFT> o <ICON UI_SLIDER_RIGHT> o <ICON UI_SLIDER_UP> o <ICON UI_SLIDER_DOWN>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_PC_TOGGLE>+<ICON UI_SLIDER_LEFT> o <ICON UI_SLIDER_RIGHT> o <ICON UI_SLIDER_UP> o <ICON UI_SLIDER_DOWN>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_PC_ON>+<ICON UI_SLIDER_LEFT> o <ICON UI_SLIDER_RIGHT> o <ICON UI_SLIDER_UP> o <ICON UI_SLIDER_DOWN>
 <string>(Deshabilitado en las opciones)
 <string><OPTION id= "FULL_DEPLOYMENT_BUTTON" msg= "MsgGUI600200_00_039_000">
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_OPT1> para que se muestre<lf>toda la barra de objetos.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_OPT2> para que se muestre<lf>toda la barra de objetos.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_OPT3> para que se muestre<lf>toda la barra de objetos.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_OPT4> para que se muestre<lf>toda la barra de objetos.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_OPT1> para que se muestre<lf>toda la barra de objetos.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_OPT2> para que se muestre<lf>toda la barra de objetos.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_OPT3> para que se muestre<lf>toda la barra de objetos.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_OPT4> para que se muestre<lf>toda la barra de objetos.
 <string>Puedes mostrar la barra de objetos<lf>ampliada.
 <string><OPTION id= "FULL_DEPLOYMENT_MKBKEY" msg= "MsgGUI600200_00_039_001">
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_PC_TOGGLE> para que se muestre<lf>toda la barra de objetos.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_ITEM_ALL_PC_ON> para que se muestre<lf>toda la barra de objetos.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_PC_TOGGLE> para que se muestre<lf>toda la barra de objetos.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_ITEM_ALL_PC_ON> para que se muestre<lf>toda la barra de objetos.
 <string>Puedes mostrar la barra de objetos<lf>ampliada.
 <string><OPTION id= "FULL_DEPLOYMENT_BUTTON" msg= "MsgGUI600200_00_039_01_000">
 <string>
@@ -222,38 +221,38 @@
 <string>
 <string>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_007_000">
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_CUSTOM_SHORTCUT> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000"> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_PALLET> para alternar entre<lf>atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_CUSTOM_SHORTCUT> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000"> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_PALLET_LEFT> o <ICON UI_PALLET_UP> o <ICON UI_PALLET_RIGHT> o <ICON UI_PALLET_DOWN> para<lf>alternar entre atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_CUSTOM_SHORTCUT> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000"> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_PALLET_LEFT> o <ICON UI_PALLET_UP> o <ICON UI_PALLET_RIGHT> o <ICON UI_PALLET_DOWN> para<lf>alternar entre atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_CUSTOM_SHORTCUT> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000"> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_PALLET> para alternar entre<lf>atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
-<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_RING_MOUSE> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_RING_MOUSE_CLICK> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_PALLET_MOUSE> para alternar entre<lf>atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_CUSTOM_SHORTCUT> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000"> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_PALLET> para alternar entre<lf>atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_CUSTOM_SHORTCUT> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000"> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_PALLET_LEFT> o <ICON UI_PALLET_UP> o <ICON UI_PALLET_RIGHT> o <ICON UI_PALLET_DOWN> para<lf>alternar entre atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_CUSTOM_SHORTCUT> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000"> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_PALLET_LEFT> o <ICON UI_PALLET_UP> o <ICON UI_PALLET_RIGHT> o <ICON UI_PALLET_DOWN> para<lf>alternar entre atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_CUSTOM_SHORTCUT> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000"> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_PALLET> para alternar entre<lf>atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
+<string>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_RING_MOUSE> para mostrar el menú<lf>radial personalizado y moverte por él.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_RING_MOUSE_CLICK> para seleccionar un<lf>objeto, una frase, etc.<lf><lf>Pulsa <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_PALLET_MOUSE> para alternar entre<lf>atajos del menú radial.<lf><lf>Puedes modificar los menús radiales<lf>desde "personalizar menú radial",<lf>en el menú principal.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_007_01_000">
 <string>
 <string>
 <string>
 <string>
 <string>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_CUSTOM_SHORTCUT>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_RING_MOUSE>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000">
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_RING_MOUSE_CLICK>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_CUSTOM_SHORTCUT>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_RING_MOUSE>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000">
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_RING_MOUSE_CLICK>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_010_000">
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_PALLET>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_PALLET_LEFT><REF RefGeneral_0001_006><ICON UI_PALLET_UP><REF RefGeneral_0001_006><ICON UI_PALLET_RIGHT><REF RefGeneral_0001_006><ICON UI_PALLET_DOWN>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_PALLET_LEFT><REF RefGeneral_0001_006><ICON UI_PALLET_UP><REF RefGeneral_0001_006><ICON UI_PALLET_RIGHT><REF RefGeneral_0001_006><ICON UI_PALLET_DOWN>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_PALLET>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SHORTCUT_PALLET_MOUSE>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_PALLET>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_PALLET_LEFT><REF RefGeneral_0001_006><ICON UI_PALLET_UP><REF RefGeneral_0001_006><ICON UI_PALLET_RIGHT><REF RefGeneral_0001_006><ICON UI_PALLET_DOWN>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_PALLET_LEFT><REF RefGeneral_0001_006><ICON UI_PALLET_UP><REF RefGeneral_0001_006><ICON UI_PALLET_RIGHT><REF RefGeneral_0001_006><ICON UI_PALLET_DOWN>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_PALLET>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SHORTCUT_PALLET_MOUSE>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_011_000">
 <string><ICON PL_PT_CALL>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_CALL>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_CALL>
 <string><ICON PL_PT_CALL>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SLIDER_UP>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SLIDER_UP>
 <string><ICON PL_PT_CALL>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_012_000">
 <string><ICON PL_PT_MANUAL_CALL>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_MANUAL_CALL>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_MANUAL_CALL>
 <string><ICON PL_PT_MANUAL_CALL>
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SLIDER_DOWN>
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SLIDER_DOWN>
 <string><ICON PL_PT_MANUAL_CALL>
 <string><ICON PL_DUMMY_MOVE>
 <string><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>
@@ -261,21 +260,21 @@
 <string>Puedes controlar el modo automático<lf>del Seikret usando estos controles:<lf><lf><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>: Mover<lf><ICON PL_PT_SPEED_UP>: Acelerar<lf><ICON PL_PT_SPEED_DOWN>: Frenar/planear (en el aire)<lf><ICON merge="PL_PT_SPEED_DOWN,HOLD_ON">: Parar<lf><lf>Si controlas el movimiento con <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>,<lf>se acabará activando el control manual.<lf>Usa <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT> o <ICON PL_PT_SPEED_UP> para volver a moverte<lf>cuando te hayas parado.
 <string>
 <string>
-<string>Al bajar del Seikret podrás hacerlo<lf>bajándote normalmente o con un salto<lf>en la dirección que elijas con <ICON PL_DUMMY_MOVE><ICON PLUS><ICON PL_PT_DISMOUNT>.
-<string>Al bajar del Seikret podrás hacerlo<lf>bajándote normalmente o con un salto<lf>en la dirección que elijas con <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT><ICON PLUS><ICON PL_PT_DISMOUNT>.
+<string>Al bajar del Seikret podrás hacerlo<lf>bajándote normalmente o con un salto<lf>en la dirección que elijas con <ICON PL_DUMMY_MOVE>+<ICON PL_PT_DISMOUNT>.
+<string>Al bajar del Seikret podrás hacerlo<lf>bajándote normalmente o con un salto<lf>en la dirección que elijas con <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>+<ICON PL_PT_DISMOUNT>.
 <string>
 <string>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_016_000">
 <string><ICON PL_PT_CALL> mientras montas
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_CALL> mientras montas
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_CALL> mientras montas
 <string><ICON PL_PT_CALL> mientras montas
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SLIDER_UP> mientras montas
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SLIDER_UP> mientras montas
 <string><ICON PL_PT_CALL> mientras montas
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_017_000">
 <string>Mientras te mueves en modo manual,<lf>puedes cambiar a modo automático<lf>con <ICON PL_PT_CALL>.
-<string>Mientras te mueves en modo manual,<lf>puedes cambiar a modo automático<lf>con <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_CALL>.
+<string>Mientras te mueves en modo manual,<lf>puedes cambiar a modo automático<lf>con <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_CALL>.
 <string>Mientras te mueves en modo manual,<lf>puedes cambiar a modo automático<lf>con <ICON PL_PT_CALL>.
-<string>Mientras te mueves en modo manual,<lf>puedes cambiar a modo automático<lf>con <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SLIDER_UP>.
+<string>Mientras te mueves en modo manual,<lf>puedes cambiar a modo automático<lf>con <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SLIDER_UP>.
 <string>Mientras te mueves en modo manual,<lf>puedes cambiar a modo automático<lf>con <ICON PL_PT_CALL>.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_017_01_000">
 <string>
@@ -285,15 +284,15 @@
 <string>
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_018_000">
 <string><ICON PL_PT_MANUAL_CALL> mientras montas
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_MANUAL_CALL> mientras montas
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_MANUAL_CALL> mientras montas
 <string><ICON PL_PT_MANUAL_CALL> mientras montas
-<string><ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SLIDER_DOWN> mientras montas
+<string><ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SLIDER_DOWN> mientras montas
 <string><ICON PL_PT_MANUAL_CALL> mientras montas
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_019_000">
 <string>Puedes cambiar al control manual durante<lf>el movimiento automático con <ICON PL_PT_MANUAL_CALL>.
-<string>Puedes cambiar al control manual durante<lf>el movimiento automático con <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON PL_PT_MANUAL_CALL>.
+<string>Puedes cambiar al control manual durante<lf>el movimiento automático con <ICON PL_ITEM_SLIDER_OPEN>+<ICON PL_PT_MANUAL_CALL>.
 <string>Puedes cambiar al control manual durante<lf>el movimiento automático con <ICON PL_PT_MANUAL_CALL>.
-<string>Puedes cambiar al control manual durante<lf>el movimiento automático con <ICON PL_ITEM_SLIDER_OPEN><ICON PLUS><ICON UI_SLIDER_DOWN>.
+<string>Puedes cambiar al control manual durante<lf>el movimiento automático con <ICON PL_ITEM_SLIDER_OPEN>+<ICON UI_SLIDER_DOWN>.
 <string>Puedes cambiar al control manual durante<lf>el movimiento automático con <ICON PL_PT_MANUAL_CALL>.
 <string><OPTION id= "DKEY_AND_BUTTON_OP" msg= "MsgGUI600200_00_019_01_000">
 <string>
@@ -310,7 +309,7 @@
 <string>
 <string>
 <string>Un estado que te impide moverte<lf>durante un tiempo. El tiempo de<lf>la inmovilización dependerá de<lf>la intensidad del destello.<lf><lf>Métodos habituales de curación:<lf>- Moviendo rápidamente <ICON PL_DUMMY_MOVE> y<lf>pulsando <ICON PL_WEAPON_ON><ICON PL_WEAPON_OFF><ICON PL_ATTACK_01><ICON PL_DODGE><lf>- Esperando a que se pasen los efectos.<lf>- Al recibir un ataque.
-<string>Un estado que te impide moverte<lf>durante un tiempo. El tiempo de<lf>la inmovilización dependerá de<lf>la intensidad del destello.<lf><lf>Métodos habituales de curación:<lf>- Moviendo rápidamente <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT> y<lf>pulsando <ICON PL_WEAPON_ON><ICON PL_WEAPON_OFF><ICON PL_ATTACK_01><ICON PL_DODGE><lf>- Esperando a que se pasen los efectos.<lf>- Al recibir un ataque.
+<string>Un estado que te impide moverte<lf>durante un tiempo. El tiempo de<lf>la inmovilización dependerá de<lf>la intensidad del destello.<lf><lf>Métodos habituales de curación:<lf>- Pulsando rápidamente <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT> y<lf><ICON PL_WEAPON_ON><ICON PL_WEAPON_OFF><ICON PL_ATTACK_01><ICON PL_DODGE><lf>- Esperando a que se pasen los efectos.<lf>- Al recibir un ataque.
 <string>
 <string>
 <string>Un estado que te impide moverte<lf>durante un tiempo.<lf><lf>Métodos habituales de curación:<lf>- Usando un limpiador<lf>- Moviendo rápidamente <ICON PL_DUMMY_MOVE> y pulsando<lf><ICON PL_WEAPON_ON><ICON PL_WEAPON_OFF><ICON PL_ATTACK_01><ICON PL_DODGE><lf>- Esperando a que se pasen los efectos.<lf>- Al recibir ciertos ataques.
@@ -318,23 +317,23 @@
 <string>
 <string>
 <string>Un estado que te impide moverte durante<lf>un tiempo. Como la parte superior de<lf>tu cuerpo no está congelada, puedes<lf>usar la eslinga. Ocurre cuando se han<lf>acumulado suficientes estados.<lf><lf>Métodos habituales de curación:<lf>- Usando un limpiador<lf>- Moviendo rápidamente <ICON PL_DUMMY_MOVE> y pulsando<lf><ICON PL_WEAPON_ON><ICON PL_WEAPON_OFF><ICON PL_ATTACK_01><ICON PL_DODGE><lf>- Esperando a que se pasen los efectos.<lf>- Al recibir ciertos ataques.
-<string>Un estado que te impide moverte durante<lf>un tiempo. Como la parte superior de<lf>tu cuerpo no está congelada, puedes<lf>usar la eslinga. Ocurre cuando se han<lf>acumulado suficientes estados.<lf><lf>Métodos habituales de curación:<lf>- Usando un limpiador<lf>- Moviendo rápidamente <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT><lf>y pulsando <ICON PL_WEAPON_ON><ICON PL_WEAPON_OFF><ICON PL_ATTACK_01><ICON PL_DODGE><lf>- Esperando a que se pasen los efectos.<lf>- Al recibir ciertos ataques.
+<string>Un estado que te impide moverte durante<lf>un tiempo. Como la parte superior de<lf>tu cuerpo no está congelada, puedes<lf>usar la eslinga. Ocurre cuando se han<lf>acumulado suficientes estados.<lf><lf>Métodos habituales de curación:<lf>- Usando un limpiador<lf>- Pulsando rápidamente <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT><lf>y <ICON PL_WEAPON_ON><ICON PL_WEAPON_OFF><ICON PL_ATTACK_01><ICON PL_DODGE><lf>- Esperando a que se pasen los efectos.<lf>- Al recibir ciertos ataques.
 <string>
 <string>
-<string>El estado cuando no usas el arma.<lf><lf>Pulsa <ICON PL_POP> para despiezar materiales<lf>del monstruo que hayas cazado.<lf><lf>Pulsa <ICON PL_WEAPON_ON> para desenvainar el arma.<lf>Usa <ICON PL_DUMMY_MOVE><ICON PLUS><ICON PL_WEAPON_ON> para realizar un ataque<lf>mientras la desenvainas.<lf><lf>Pulsa <ICON PL_FACILITY> para acceder a las instalaciones<lf>en el campamento, hablar con la gente<lf>o entrar en tu tienda.<lf><lf>Usa <ICON PL_DUMMY_MOVE><ICON PLUS><ICON PL_DODGE> para esquivar.
-<string>El estado cuando no usas el arma.<lf><lf>Pulsa <ICON PL_POP> para despiezar materiales<lf>del monstruo que hayas cazado.<lf><lf>Pulsa <ICON PL_WEAPON_ON> para desenvainar el arma.<lf>Usa <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT><ICON PLUS><ICON PL_WEAPON_ON> para realizar un ataque mientras la desenvainas.<lf><lf>Pulsa <ICON PL_POP> para acceder a las<lf>instalaciones en el campamento, hablar<lf>con la gente o entrar en tu tienda.<lf><lf>Usa <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT><ICON PLUS><ICON PL_DODGE> para esquivar.
+<string>El estado cuando no usas el arma.<lf><lf>Pulsa <ICON PL_POP> para despiezar materiales<lf>del monstruo que hayas cazado.<lf><lf>Pulsa <ICON PL_WEAPON_ON> para desenvainar el arma.<lf>Usa <ICON PL_DUMMY_MOVE>+<ICON PL_WEAPON_ON> para realizar un ataque<lf>mientras la desenvainas.<lf><lf>Pulsa <ICON PL_FACILITY> para acceder a las instalaciones<lf>en el campamento, hablar con la gente<lf>o entrar en tu tienda.<lf><lf>Usa <ICON PL_DUMMY_MOVE>+<ICON PL_DODGE> para esquivar.
+<string>El estado cuando no usas el arma.<lf><lf>Pulsa <ICON PL_POP> para despiezar materiales<lf>del monstruo que hayas cazado.<lf><lf>Pulsa <ICON PL_WEAPON_ON> para desenvainar el arma.<lf>Usa <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>+<ICON PL_WEAPON_ON> para realizar un ataque mientras la desenvainas.<lf><lf>Pulsa <ICON PL_POP> para acceder a las<lf>instalaciones en el campamento, hablar<lf>con la gente o entrar en tu tienda.<lf><lf>Usa <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>+<ICON PL_DODGE> para esquivar.
 <string>
 <string>
 <string><ICON PL_DUMMY_MOVE> o <ICON PL_DODGE>
 <string><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT> o <ICON PL_DODGE>
 <string><ICON PL_AIM> con arma envainada
 <string><ICON PL_AIM_SHOOTING> con arma envainada
-<string><ICON PL_AIM><ICON PLUS><ICON PL_DUMMY_CAMERA>
-<string><ICON PL_AIM_SHOOTING><ICON PLUS><ICON PL_DUMMY_CAMERA>
-<string><ICON PL_AIM><ICON PLUS><ICON PL_SLINGER_SHOOT>
-<string><ICON PL_AIM_SHOOTING><ICON PLUS><ICON PL_SLINGER_SHOOT>
-<string><ICON PL_AIM><ICON PLUS><ICON PL_CATCH_SLINGER_SHOOT> con arma envainada
-<string><ICON PL_AIM_SHOOTING><ICON PLUS><ICON PL_CATCH_SLINGER_SHOOT> con arma envainada
+<string><ICON PL_AIM>+<ICON PL_DUMMY_CAMERA>
+<string><ICON PL_AIM_SHOOTING>+<ICON PL_DUMMY_CAMERA>
+<string><ICON PL_AIM>+<ICON PL_SLINGER_SHOOT>
+<string><ICON PL_AIM_SHOOTING>+<ICON PL_SLINGER_SHOOT>
+<string><ICON PL_AIM>+<ICON PL_CATCH_SLINGER_SHOOT> con arma envainada
+<string><ICON PL_AIM_SHOOTING>+<ICON PL_CATCH_SLINGER_SHOOT> con arma envainada
 <string><ICON RA PL_WEAPON_ON>
 <string><ICON RA PL_ATTACK_00>
 <string>Puedes realizar un ataque<lf>a larga distancia mientras<lf>montas cuando lleves un arma<lf>de larga distancia equipada.<lf><lf>Desenvaina el arma con <ICON RA PL_WEAPON_ON>,<lf>apunta con <ICON RA PL_AIM> y luego ataca con <ICON RA PL_ATTACK_SP>.<lf><lf>Envaina el arma con <ICON RA PL_WEAPON_OFF>.
@@ -349,8 +348,8 @@
 <string><ICON PL_BT_RIDE_ATTACK_L> mientras montas
 <string><ICON PL_ATTACK_SP_B> mientras montas
 <string><ICON PL_BT_RIDE_ATTACK_WP> mientras montas
-<string>La eslinga puede disparar proyectiles<lf>diversos, como por ejemplo piedras.<lf>Su efecto dependerá del proyectil que<lf>dispares: algunos pueden infligir daño<lf>o desequilibrar a los monstruos.<lf><lf>La eslinga también se puede disparar<lf>con el arma desenvainada, con <ICON PL_AIM><ICON PLUS><ICON PL_WP_ON_SLINGER_SHOOT>.
-<string>La eslinga puede disparar proyectiles<lf>diversos, como por ejemplo piedras.<lf>Su efecto dependerá del proyectil que<lf>dispares: algunos pueden infligir daño<lf>o desequilibrar a los monstruos.<lf><lf>La eslinga también se puede disparar<lf>con el arma desenvainada, con <ICON PL_AIM_SHOOTING><ICON PLUS><ICON PL_WP_ON_SLINGER_SHOOT>.
+<string>La eslinga puede disparar proyectiles<lf>diversos, como por ejemplo piedras.<lf>Su efecto dependerá del proyectil que<lf>dispares: algunos pueden infligir daño<lf>o desequilibrar a los monstruos.<lf><lf>La eslinga también se puede disparar<lf>con el arma desenvainada, con <ICON PL_AIM>+<ICON PL_WP_ON_SLINGER_SHOOT>.
+<string>La eslinga puede disparar proyectiles<lf>diversos, como por ejemplo piedras.<lf>Su efecto dependerá del proyectil que<lf>dispares: algunos pueden infligir daño<lf>o desequilibrar a los monstruos.<lf><lf>La eslinga también se puede disparar<lf>con el arma desenvainada, con <ICON PL_AIM_SHOOTING>+<ICON PL_WP_ON_SLINGER_SHOOT>.
 <string>
 <string>
 <string>Puedes realizar un ataque sigiloso<lf>al colocarte detrás de un monstruo<lf>si el arma está envainada con <ICON PL_CATCH_SLINGER_SHOOT>.<lf><lf>No puedes realizar un ataque sigiloso<lf>contra un monstruo que ya te ha visto<lf>o si estás en combate.
@@ -362,8 +361,16 @@
 <string><OPTION id= "CONTROL_CUSTOM_SC_DECISION" msg= "MsgGUI600200_00_043_000">
 <string><ICON UI_SHORTCUT_ITEM_USE_DUMMY><ICON RELEASE>
 <string><ICON UI_SHORTCUT_ITEM_USE>
-<string>Las herramientas especializadas son<lf>herramientas con poderosas habilidades.<lf>Al igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf>Además, las herramientas especializadas<lf>pueden utilizarse más de una vez, pero<lf>requieren un tiempo de enfriamiento.<lf><lf>Tanto el manto de camuflaje como el resto<lf>de mantos pueden equiparse desde el menú<lf>de cambiar equipamiento. Para usar uno,<lf>elígelo en la barra de objetos y pulsa <ICON PL_WP_ON_ACTIVE_SKILL>.
-<string>Las herramientas especializadas son<lf>herramientas con poderosas habilidades.<lf>Al igual que los objetos esenciales se<lf>pueden usar con el arma desenvainada.<lf><lf>Se pueden usar más de una vez, pero<lf>necesitan tiempo para recargar.<lf><lf>Aparte del manto de camuflaje, se<lf>pueden equipar otros mantos en el<lf>menú de Cambiar equipamiento y usar<lf>con <ICON PL_WP_ON_ACTIVE_SKILL>.
+<string><OPTION id= "MANTLE_SHORTCUT" msg= "MsgGUI600200_00_044_000">
+<string>Las herramientas especializadas<lf>albergan poderosas habilidades. Al<lf>igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf><lf>Estas pueden utilizarse más de una vez,<lf>pero requieren un tiempo de enfriamiento.<lf><lf>Los mantos pueden seleccionarse desde<lf>el menú de cambiar equipamiento, menos<lf>el manto de camuflaje. Los puedes equipar<lf>o desequipar rápido en la barra de objetos<lf>pulsando <ICON PL_WP_ON_ACTIVE_SKILL>.
+<string>Las herramientas especializadas<lf>albergan poderosas habilidades. Al<lf>igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf><lf>Estas pueden utilizarse más de una vez,<lf>pero requieren un tiempo de enfriamiento.<lf><lf>Los mantos pueden seleccionarse desde<lf>el menú de cambiar equipamiento, menos<lf>el manto de camuflaje. Los puedes equipar<lf>rápido en la barra de objetos pulsando <ICON PL_WP_ON_ACTIVE_SKILL>.
+<string>Las herramientas especializadas<lf>albergan poderosas habilidades. Al<lf>igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf><lf>Estas pueden utilizarse más de una vez,<lf>pero requieren un tiempo de enfriamiento.<lf><lf>Los mantos pueden seleccionarse desde<lf>el menú de cambiar equipamiento, menos<lf>el manto de camuflaje. Los puedes desequipar<lf>rápido en la barra de objetos pulsando <ICON PL_WP_ON_ACTIVE_SKILL>.
+<string>Las herramientas especializadas son<lf>herramientas con poderosas habilidades.<lf>Al igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf><lf>Además, las herramientas especializadas<lf>pueden utilizarse más de una vez, pero<lf>requieren un tiempo de enfriamiento.<lf><lf>Los mantos pueden seleccionarse desde<lf>el menú de cambiar equipamiento, menos<lf>el manto de camuflaje.
+<string><OPTION id= "MANTLE_SHORTCUT" msg= "MsgGUI600200_00_044_001">
+<string>Las herramientas especializadas son<lf>herramientas con poderosas habilidades.<lf>Al igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf><lf>Además, las herramientas especializadas<lf>pueden utilizarse más de una vez, pero<lf>requieren un tiempo de enfriamiento.<lf><lf>Los mantos pueden seleccionarse desde<lf>el menú de cambiar equipamiento, menos<lf>el manto de camuflaje. Los puedes equipar<lf>o desequipar rápido pulsando <ICON PL_WP_ON_ACTIVE_SKILL>.
+<string>Las herramientas especializadas son<lf>herramientas con poderosas habilidades.<lf>Al igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf><lf>Además, las herramientas especializadas<lf>pueden utilizarse más de una vez, pero<lf>requieren un tiempo de enfriamiento.<lf><lf>Los mantos pueden seleccionarse desde<lf>el menú de cambiar equipamiento, menos<lf>el manto de camuflaje. Los puedes equipar<lf>rápido pulsando <ICON PL_WP_ON_ACTIVE_SKILL>.
+<string>Las herramientas especializadas son<lf>herramientas con poderosas habilidades.<lf>Al igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf><lf>Además, las herramientas especializadas<lf>pueden utilizarse más de una vez, pero<lf>requieren un tiempo de enfriamiento.<lf><lf>Los mantos pueden seleccionarse desde<lf>el menú de cambiar equipamiento, menos<lf>el manto de camuflaje. Los puedes desequipar<lf>rápido pulsando <ICON PL_WP_ON_ACTIVE_SKILL>.
+<string>Las herramientas especializadas son<lf>herramientas con poderosas habilidades.<lf>Al igual que los objetos esenciales, pueden<lf>usarse incluso con el arma desenvainada.<lf><lf>Además, las herramientas especializadas<lf>pueden utilizarse más de una vez, pero<lf>requieren un tiempo de enfriamiento.<lf><lf>Los mantos pueden seleccionarse desde<lf>el menú de cambiar equipamiento, menos<lf>el manto de camuflaje.
 <string>
 <string>
 <string><OPTION id= "SLINGER_AMMO_AUTOLOADING" msg= "MsgGUI600200_00_045_000">
@@ -374,9 +381,13 @@
 <string>El Gou Hadoken de Akuma se puede<lf>cargar como munición de eslinga.<lf><lf>Su uso es igual que el de la munición<lf>normal de eslinga: selecciónalo en la<lf>barra de objetos, equípalo con <ICON PL_ITEM>,<lf>apunta y dispara. Puedes cargar<lf>el ataque con <ICON merge="PL_SLINGER_SHOOT,HOLD_ON">.<lf><lf>También puedes usarlo en autocombos.
 <string>Ajusta la dirección hacia la que miras<lf>con <ICON PL_DUMMY_CAMERA> y muévete libremente en<lf>cualquier dirección con <ICON PL_DUMMY_MOVE>.<lf><lf>También puedes ascender rápidamente<lf>con <ICON PL_EX_FIELD_U>, descender rápidamente con <ICON PL_EX_FIELD_D><lf>y esquivar con <ICON PL_DODGE>.
 <string>Ajusta la dirección hacia la que miras con<lf><ICON PL_DUMMY_CAMERA> y muévete libremente en cualquier<lf>dirección con <ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>.<lf><lf>También puedes <REF ActionGuideDataNameTextCommon_7004> rápidamente con <ICON PL_EX_FIELD_U>,<lf><REF ActionGuideDataNameTextCommon_20140> rápidamente con <ICON PL_EX_FIELD_D> o esquivar con <ICON PL_DODGE>.
-<string><ICON PL_AIM><ICON PLUS><ICON PL_EX_FIELD_CATCH_SHOOT>
-<string><ICON PL_AIM_SHOOTING><ICON PLUS><ICON PL_EX_FIELD_CATCH_SHOOT>
+<string><ICON PL_AIM>+<ICON PL_EX_FIELD_CATCH_SHOOT>
+<string><ICON PL_AIM_SHOOTING>+<ICON PL_EX_FIELD_CATCH_SHOOT>
 <string><ICON PL_DUMMY_MOVE>
 <string><ICON PL_MOVE_FRONT><ICON PL_MOVE_LEFT><ICON PL_MOVE_BACK><ICON PL_MOVE_RIGHT>
-<string>Mientras estás bajo el agua con el Lagiacrus,<lf>puedes disparar la eslinga con<lf><ICON PL_AIM><ICON PLUS><ICON PL_EX_FIELD_CATCH_SHOOT> y aferrarte a su cuerpo.<lf><lf>Puedes atacar con el cuchillo o con<lf>el arma equipada mientras te aferras.
-<string>Mientras estás bajo el agua con el Lagiacrus,<lf>puedes disparar la eslinga con<lf><ICON PL_AIM_SHOOTING><ICON PLUS><ICON PL_EX_FIELD_CATCH_SHOOT> y aferrarte a su cuerpo.<lf><lf>Puedes atacar con el cuchillo o con<lf>el arma equipada mientras te aferras.
+<string>Mientras estás bajo el agua con el Lagiacrus,<lf>puedes disparar la eslinga con<lf><ICON PL_AIM>+<ICON PL_EX_FIELD_CATCH_SHOOT> y aferrarte a su cuerpo.<lf><lf>Puedes atacar con el cuchillo o con<lf>el arma equipada mientras te aferras.
+<string>Mientras estás bajo el agua con el Lagiacrus,<lf>puedes disparar la eslinga con<lf><ICON PL_AIM_SHOOTING>+<ICON PL_EX_FIELD_CATCH_SHOOT> y aferrarte a su cuerpo.<lf><lf>Puedes atacar con el cuchillo o con<lf>el arma equipada mientras te aferras.
+<string><PLATMSG MsgGUI600200_00_050>
+<string>Un combo que se puede encadenar<lf>desde el autocombo 1.<lf><lf>Tras iniciar el autocombo 1, pulsa <ICON PL_BT_RIDE_ATTACK_L>,<lf>y luego <ICON PL_BT_RIDE_ATTACK_L> para seguir el combo.<lf>Puedes ejecutar hasta tres ataques.<lf><lf>En mitad del combo, pulsa <ICON PL_BT_RIDE_ATTACK_S> para<lf>encadenarlo con el autocombo 3.<lf><lf>Aviso: En teclados, se comparten<lf>las teclas con los ataques de cuchillo.
+<string><PLATMSG MsgGUI600200_00_051>
+<string>Un combo que se puede encadenar<lf>desde el autocombo 1 o 2.<lf><lf>Tras iniciar cualquier autocombo,<lf>pulsa <ICON PL_BT_RIDE_ATTACK_S> dos veces para ejecutar<lf>el autocombo 3.<lf>Puedes realizar hasta tres ataques.<lf><lf>Aviso: En teclados, se comparten<lf>las teclas con los ataques de cuchillo.

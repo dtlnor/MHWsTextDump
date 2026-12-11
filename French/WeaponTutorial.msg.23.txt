@@ -23,7 +23,7 @@
 <string>
 <string><ICON WP00 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP00 merge="PL_ATTACK_01,HOLD_ON">, puis <ICON RELEASE> après la charge
 <string><REF ActionGuideDataNameText_Wp00_m2072799872>
-<string>Attaque tranchante montante pouvant<lf>neutraliser les attaques des monstres.<lf><lf>Si vous chargez une Attaque montante<lf>et la relâchez juste au moment où un<lf>monstre vous attaque, et si l'attaque<lf>repousse le monstre, appuyez sur <ICON WP00 PL_ATTACK_00><lf>pour enchaîner avec une Taillade croisée.
+<string>Attaque tranchante montante pouvant<lf>neutraliser les attaques des monstres.<lf><lf>Si vous chargez une Attaque montante<lf>et la relâchez juste au moment où un<lf>monstre vous attaque, et si l'attaque<lf>repousse le monstre, appuyez sur <ICON WP00 PL_ATTACK_00><lf>pour enchaîner avec une Taillade croisée.<lf><lf>Peut aussi être réalisée quand votre<lf>arme est rengainée, ce qui vous permet<lf>de la dégainer et de passer directement<lf>à une charge.
 <string>
 <string><ICON WP00 merge="PL_ATTACK_SP,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp00_m981607168>
@@ -33,7 +33,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp00_m1022273984>
 <string><ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B>
-<string>Balayage efficace contre les blessures.<lf>Toucher la blessure ou le point faible<lf>d'un monstre vous permet de déclencher<lf>une attaque multiple provoquant<lf>d'importants dégâts.<lf><lf>Appuyez sur <ICON WP00 PL_ATTACK_SP_B> pendant l'attaque<lf>pour y mettre fin plus tôt.
+<string>Balayage efficace contre les blessures.<lf>Toucher la blessure ou le point faible<lf>d'un monstre permet de déclencher une<lf>attaque multiple provoquant d'importants<lf>dégâts. Si vous l'effectuez dans les airs,<lf>vous attaquerez vers le bas en retombant.<lf><lf>Appuyez sur <ICON WP00 PL_ATTACK_SP_B> pendant l'attaque<lf>pour y mettre fin plus tôt.<lf><lf>Lorsque votre arme est rengainée,<lf>utilisez <ICON WP00 PL_AIM><ICON PLUS><ICON WP00 PL_ATTACK_SP_B><ICON PLUS><ICON WP00 PL_ATTACK_SP><ICON PLUS><ICON WP00 PL_ATTACK_00><ICON PLUS><ICON WP00 PL_ATTACK_01><lf>pour réaliser Attaque Focus : Tranche-chair.
 <string>
 <string>Combo avec Attaque chargée divine
 <string><REF ActionGuideDataNameText_Wp00_276684864>
@@ -75,7 +75,7 @@
 <string><REF ActionGuideDataNameText_Wp00_146633456>
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
-<string>Attaque de base qui peut être enchaînée<lf>pour faire un combo.<lf><lf><ICON WP03 PL_ATTACK_00> Attaque verticale →<lf><ICON WP03 PL_ATTACK_00> Attaque verticale →<lf><ICON WP03 PL_ATTACK_00> Attaque en croissant.<lf><lf>Toutes les attaques sont renforcées<lf>quand la jauge spirituelle devient rouge.
+<string>Attaque de base qui peut être enchaînée<lf>pour effectuer un combo.<lf><lf><ICON WP03 PL_ATTACK_00> Attaque verticale I →<lf><ICON WP03 PL_ATTACK_00> Attaque verticale II →<lf><ICON WP03 PL_ATTACK_00> Attaque en croissant.<lf><lf>Toutes les attaques sont renforcées<lf>quand la jauge spirituelle devient rouge.
 <string>
 <string><ICON WP03 PL_ATTACK_01>
 <string>Appuyez sur <ICON WP03 PL_ATTACK_01> après Estocade pour<lf>effectuer une Attaque montante.
@@ -103,8 +103,8 @@
 <string>
 <string><ICON WP03 PL_ATTACK_SP><ICON PLUS><ICON WP03 PL_DODGE> après l'attaque
 <string><REF ActionGuideDataNameText_Wp03_m1559988736>
-<string>Action spéciale rengainant votre arme.<lf><lf>Appuyez sur <ICON WP03 PL_ATTACK_00> après Rengainage<lf>spécial pour effectuer une Attaque Iai,<lf>ou <ICON WP03 PL_ATTACK_SP> pour une Attaque spirituelle Iai.<lf><lf>Réussir une Attaque Iai remplit<lf>automatiquement la jauge spirituelle<lf>pendant un court instant. Effectuer<lf>une Attaque spirituelle Iai au même<lf>moment que l'attaque d'un monstre<lf>fait augmenter votre jauge spirituelle<lf>d'un niveau.
-<string>
+<string><INPUTMSG MsgGUI600200_MR_010>
+<string>Réussir une Attaque Iai remplira<lf>automatiquement votre jauge<lf>spirituelle pendant un court moment.<lf>Synchroniser une Attaque Iai avec<lf>l'attaque d'un monstre augmentera<lf>la jauge spirituelle d'un niveau.<lf>Réalisez Attaque spirituelle Iai<lf>quand l'arme brille pour augmenter<lf>la puissance de l'attaque.
 <string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_1506281344>
 <string>
@@ -122,9 +122,9 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>Combo de base pour remplir rapidement<lf>la jauge spirituelle.
 <string>
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
-<string><ICON WP03 PL_ATTACK_00>
 <string><REF ActionGuideDataNameText_Wp03_m1997082496>
+<string><ICON WP03 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp03_1472591744>
 <string>
 <string><ICON WP03 PL_ATTACK_00>
 <string>
@@ -132,7 +132,7 @@
 <string><ICON WP03 PL_ATTACK_00>
 <string>
 <string>Combo pour augmenter le niveau de jauge spirituelle
-<string><REF ActionGuideDataNameText_Wp03_1472591744>
+<string><REF ActionGuideDataNameText_Wp03_m1997082496>
 <string><ICON WP03 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp03_621496000>
 <string>Combo de base pour augmenter le niveau<lf>de la jauge spirituelle.
@@ -197,11 +197,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m56063852>
 <string><ICON WP01 merge="PL_ATTACK_01,HOLD_ON"> pendant Pas arrière
-<string>Faire Attaque chargée après un Pas<lf>arrière vous permet de sauter dans les airs.<lf>Lorsque vous êtes en l'air, vous pouvez<lf>enchaîner avec différents coups aériens<lf>comme Attaque sautée ou Assaut tombant.
+<string>Effectuer Attaque chargée après un Pas<lf>arrière vous permet de sauter dans les airs.<lf>Lorsque vous êtes en l'air, vous pouvez<lf>enchaîner avec différents coups aériens<lf>comme Attaque aérienne ou Assaut tombant.<lf><lf>Après <REF ActionGuideDataNameText_Wp01_MR_24479>, appuyez<lf>sur <ICON WP01 PL_ATTACK_00> pour effectuer Attaque sautée ou<lf>sur <ICON WP01 PL_ATTACK_01> pour effectuer Assaut tombant.
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string><ICON WP01 PL_ATTACK_00> en sautant
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string><ICON WP01 PL_ATTACK_01> en sautant
@@ -219,10 +219,10 @@
 <string><REF ActionGuideDataNameText_Wp01_m1943029120>
 <string><ICON WP01 PL_ATTACK_SP><ICON PLUS><ICON WP01 PL_WEAPON_OFF>
 <string><REF ActionGuideDataNameText_Wp01_m1930397824>
-<string>Vous pouvez utiliser certains objets<lf>lorsque votre arme est rengainée.
+<string>Vous pouvez utiliser certains objets<lf>lorsque votre arme est dégainée.<lf><lf>Lorsque vous utilisez un objet, appuyez<lf>sur <ICON WP01 PL_ATTACK_00> pour réaliser une Attaque<lf>imprégnée, ce qui vous permettra<lf>d'attaquer tout en utilisant l'objet.<lf><lf>Certains objets enduisent votre lame,<lf>ce qui accorde différents effets selon<lf>l'objet utilisé.
 <string>
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_ATTACK_SP_B>
-<string>Attaque perçante efficace contre les<lf>blessures. Après avoir touché la<lf>blessure ou le point faible d'un monstre,<lf>appuyez sur <ICON WP01 PL_ATTACK_00> pour enchaîner avec une<lf>Attaque plongeante ou sur <ICON WP01 PL_ATTACK_01> pour un<lf>Assaut uppercut.
+<string>Attaque perçante efficace contre<lf>les blessures. Elle peut aussi être<lf>réalisée dans les airs.<lf><lf>Après avoir touché la blessure<lf>ou le point faible d'un monstre,<lf>appuyez sur <ICON WP01 PL_ATTACK_00> pour enchaîner<lf>avec une Attaque plongeante ou<lf>sur <ICON WP01 PL_ATTACK_01> pour un Assaut uppercut.
 <string>
 <string>Combo de base
 <string><REF ActionGuideDataNameText_Wp01_1638854400>
@@ -273,13 +273,13 @@
 <string><ICON WP01 PL_AIM><ICON PLUS><ICON WP01 PL_MOVE_BACK><ICON PLUS><ICON WP01 merge="PL_ATTACK_01,HOLD_ON">
 <string><REF ActionGuideDataNameText_Wp01_m278451072>
 <string>Combo Attaque chargée
-<string>Une Attaque chargée peut être enchaînée<lf>avec les attaques suivantes :<lf><lf>- Attaque sautée : permet de monter<lf>plus facilement sur les monstres.<lf>- Assaut tombant : inflige des dégâts<lf>d'étourdissement.<lf>- Estocade tombante : inflige de lourds<lf>dégâts.
+<string>Une Attaque chargée peut être enchaînée<lf>avec les attaques suivantes :<lf><lf>- Attaque aérienne : permet de monter<lf>plus facilement sur les monstres.<lf>- Assaut tombant : inflige des dégâts<lf>d'étourdissement.<lf>- Estocade tombante : inflige de lourds<lf>dégâts.
 <string>
 <string>
 <string>Après une attaque réussie
 <string><ICON WP01 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m1979692928>
+<string><REF ActionGuideDataNameText_Wp01_MR_24479>
 <string><ICON WP01 PL_ATTACK_01>
 <string><REF ActionGuideDataNameText_Wp01_m76675704>
 <string>
@@ -402,11 +402,11 @@
 <string><INPUTMSG MsgGUI600200_01_009_01>
 <string><REF ActionGuideDataNameTextCommon_m1514785792>
 <string><ICON WP04 PL_ATTACK_01>
-<string>Attaque écrasante pouvant être répétée<lf>chaque fois qu'elle touche un monstre.<lf><lf>Le puissant Big Bang final peut être<lf>utilisé après avoir réussi le quatrième<lf>Big Bang (Big Bang IV).<lf><lf>Manquer le monstre, même une seule<lf>fois, suffit à mettre fin au combo.
+<string>Attaque écrasante pouvant être répétée.<lf><lf>Le puissant Big Bang final peut être<lf>utilisé après avoir réussi quatre coups.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_976256064>
 <string><ICON WP04 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Maintenez <ICON WP04 PL_ATTACK_SP> pour consommer de<lf>l'endurance et accumuler de la force.<lf>Il y a trois niveaux de charge, chacun<lf>permettant une attaque spécifique.<lf><lf>Lorsque vous êtes en train de Charger,<lf>appuyez sur <ICON WP04 PL_ATTACK_01> pour effectuer une<lf><REF ActionGuideDataNameText_Wp04_m1391311232>, ce qui vous permet<lf>d'esquiver des attaques sans perdre<lf>de charge.
+<string>Maintenez <ICON WP04 merge="PL_ATTACK_SP,HOLD_ON"> pour consommer de<lf>l'endurance et accumuler de la force.<lf>Il y a trois niveaux de charge, chacun<lf>permettant une attaque spécifique.<lf><lf>Lorsque vous êtes en train de Charger,<lf>appuyez sur <ICON WP04 PL_ATTACK_01> pour effectuer une<lf>Course chargée, ce qui vous permet<lf>d'esquiver des attaques sans perdre<lf>de charge.
 <string><REF ActionGuideDataNameText_Wp04_67403672>
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
@@ -417,7 +417,7 @@
 <string><REF ActionGuideDataNameText_Wp04_m1391311232>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01> au niveau de charge 3
 <string><REF ActionGuideDataNameText_Wp04_424161632>
-<string>Lorsque votre marteau est entièrement<lf>chargé (niveau 3) vous pouvez faire une<lf>Charge puissante. Relâcher avant la fin<lf>de la charge vous permet d'effectuer<lf>Charge puissante : Uppercut, mais charger<lf>au maximum la Charge puissante permet<lf>d'effectuer Charge puissante : Écrasement.
+<string>Lorsque votre marteau est entièrement<lf>chargé (niveau 3) vous pouvez faire une<lf>Charge puissante. Relâcher avant la fin<lf>de la charge vous permet d'effectuer<lf>Charge puissante : Uppercut, mais<lf>charger au maximum permet d'effectuer<lf>Charge puissante : Écrasement.<lf><lf>Vous pouvez aussi enchaîner<lf>Big Bang chargé ou Big Bang final<lf>avec une Charge puissante.
 <string>
 <string><ICON WP04 PL_ATTACK_SP><ICON RELEASE>
 <string><REF ActionGuideDataNameText_Wp04_807319680>
@@ -463,7 +463,7 @@
 <string>Combo avec Tourbillon fulgurant
 <string><REF ActionGuideDataNameText_Wp04_86757720>
 <string><ICON WP04 PL_ATTACK_00>
-<string>Combo utilisant Tourbillon fulgurant.
+<string>Combo qui s'enchaîne avec<lf>Tourbillon fulgurant.
 <string>
 <string><REF ActionGuideDataNameText_Wp04_m8827463>
 <string><ICON WP04 PL_ATTACK_00><ICON PLUS><ICON WP04 PL_ATTACK_01>
@@ -504,7 +504,7 @@
 <string><REF ActionGuideDataNameText_Wp05_386094144>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m208341008>
-<string>Attaque activant les effets des mélodies.<lf>Les mélodies stockées seront jouées<lf>dans l'ordre, mais vous pouvez en choisir<lf>une avec <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00> ou <ICON WP05 PL_ATTACK_01>.<lf><lf>En jouant plusieurs mélodies,<lf>vous pouvez effectuer un puissant<lf>Rythme mélodieux avec <ICON WP05 PL_ATTACK_SP>.<lf>Jouez ensuite un Rappel avec <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01><lf>pour renforcer et prolonger<lf>les effets des mélodies.<lf><lf>Synchronisez le Rythme mélodieux<lf>et le Rappel avec l'activation des<lf>effets pour augmenter leur puissance.
+<string>En jouant plusieurs mélodies, vous<lf>pouvez effectuer un puissant Rythme<lf>mélodieux avec <ICON WP05 PL_ATTACK_SP>. Jouez ensuite<lf>un Rappel avec <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> pour<lf>renforcer et prolonger les effets<lf>des mélodies.<lf><lf>Synchronisez le Rythme mélodieux<lf>et le Rappel avec l'activation des<lf>effets pour augmenter leur puissance.
 <string>
 <string><ICON WP05 PL_ATTACK_SP>
 <string><REF ActionGuideDataNameText_Wp05_m1751799040>
@@ -513,9 +513,9 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp05_m6258827>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE>
-<string>Attaque spéciale produisant une<lf>Bulle d'écho. Le type de Bulle d'écho<lf>que vous pouvez créer dépend de la<lf>corne de chasse qui est équipée.<lf><lf>Lorsque vous créez une Bulle d'écho,<lf>vous pouvez produire jusqu'à trois<lf>notes avec <ICON WP05 PL_ATTACK_00> ou <ICON WP05 PL_ATTACK_01> ou <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>.
+<string>Attaque spéciale produisant une<lf>bulle d'écho. Le type de bulle d'écho<lf>que vous pouvez créer dépend de<lf>la corne de chasse qui est équipée.<lf><lf>Lorsque vous créez une bulle d'écho,<lf>vous pouvez produire jusqu'à trois<lf>notes avec <ICON WP05 PL_ATTACK_00> ou <ICON WP05 PL_ATTACK_01> ou <ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01>.<lf><lf>Même si votre arme est rengainée,<lf>vous pouvez appuyer sur <ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_DODGE><lf>pour créer une bulle d'écho.
 <string>
-<string><REF ActionGuideDataNameText_Wp05_m466143936>
+<string><REF ActionGuideDataNameText_Wp05_MR_28324>
 <string><ICON WP05 PL_ATTACK_SP><ICON PLUS><ICON WP05 PL_ATTACK_00><ICON PLUS><ICON WP05 PL_ATTACK_01> avec mélodie stockée
 <string><REF ActionGuideDataNameText_Wp05_477278688>
 <string>À la différence des performances<lf>normales, les Performances spéciales<lf>permettent de jouer la mélodie propre<lf>à la corne de chasse équipée.<lf><lf>Une fois stockée, cette mélodie ne<lf>sera pas remplacée par de nouvelles<lf>mélodies.
@@ -529,7 +529,7 @@
 <string><REF RefStatus_0006_000_01>
 <string>Après avoir créé une bulle d'écho,<lf>vous recevez un effet de mélodie spécial<lf>tant que vous restez dans sa zone d'effet.<lf><lf>La bulle résonne quand vous utilisez<lf>Performance et jouez des notes, infligeant<lf>des dégâts aux monstres proches.
 <string><REF ActionGuideDataNameText_Wp05_m1113914624>
-<string>Une Performance spéciale capable de<lf>neutraliser les attaques des monstres.<lf>Ses dégâts élevés en font également<lf>une attaque normale utile.
+<string>Une Performance spéciale capable de<lf>neutraliser les attaques des monstres.<lf>Ses dégâts élevés en font également<lf>une attaque normale utile.<lf><lf>De plus, vous pouvez stocker plusieurs<lf>mélodies.
 <string>
 <string>Une Performance spéciale puissante<lf>qui frappe plusieurs fois. Toucher<lf>un monstre avec l'attaque libère une<lf>onde sonore aux propriétés perçantes<lf>qui inflige des dégâts additionnels.
 <string>
@@ -733,8 +733,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp06_1549684992>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_ATTACK_01>
-<string>Une garde qui déclenche une<lf>contre-attaque automatique après<lf>avoir bloqué une attaque. Maintenez<lf><ICON WP06 PL_ATTACK_SP> ou <ICON WP06 PL_ATTACK_01> pour charger. Si vous relâchez<lf>avec le bon timing quand une attaque<lf>s'apprête à vous toucher, vous ferez<lf>une Contre-estocade double.<lf><lf>Lorsque vous chargez un Contre chargé,<lf>vous pouvez transitionner vers Garde<lf>puissante avec <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>. Garde puissante<lf>consomme votre endurance mais réduit<lf>grandement les réactions de garde<lf>lorsque vous bloquez une attaque.
-<string>La puissance de la contre-attaque qui suit<lf>une Garde puissante dépend du nombre<lf>d'attaques bloquées et de leur force.
+<string>Garde qui déclenche une contre-attaque<lf>automatique après avoir bloqué une<lf>attaque. Maintenez <ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"> ou <ICON WP06 merge="PL_ATTACK_01,HOLD_ON"> pour<lf>charger. Si vous relâchez au bon moment<lf>quand une attaque s'apprête à vous toucher,<lf>vous réaliserez une Contre-estocade double.<lf><lf>Lorsque vous préparez un Contre chargé,<lf>vous pouvez transitionner vers Garde<lf>puissante avec <ICON WP06 PL_ATTACK_SP><ICON PLUS><ICON WP06 PL_DODGE>. Garde puissante<lf>consomme votre endurance mais réduit<lf>grandement les réactions de garde lorsque<lf>vous bloquez une attaque.
+<string>La puissance de la contre-attaque<lf>qui suit une Garde puissante dépend<lf>du nombre d'attaques consécutives<lf>bloquées et de leur force.
 <string><REF ActionGuideDataNameText_Wp06_m938479488>
 <string><ICON WP06 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP06 PL_DODGE>
 <string>
@@ -820,13 +820,13 @@
 <string><REF ActionGuideDataNameText_Wp07_m551745024>
 <string><ICON WP07 PL_ATTACK_00>
 <string>
-<string><REF ActionGuideDataNameText_Wp07_1497865856>
+<string><REF ActionGuideDataNameText_Wp07_MR_14041>
 <string><ICON WP07 PL_ATTACK_00> après Balayage
-<string>Attaque utilisant le Canon de vouivre.<lf>Inflige des dégâts répétés à la partie<lf>du monstre touchée et se termine par<lf>une explosion, infligeant des dégâts<lf>de feu qui brûlent la peau du monstre.
-<string>
+<string>Appuyez sur <ICON WP07 PL_ATTACK_00> pour utiliser les munitions<lf>de vouivre. L'attaque inflige des dégâts<lf>répétés à la partie du monstre touchée<lf>et s'achève par une explosion, qui inflige<lf>des dégâts de feu brûlant la peau du<lf>monstre.<lf><lf>Appuyez plusieurs fois sur <ICON WP07 merge="PL_ATTACK_01,REPEAT_ON"> pour<lf>enchaîner avec Explosion de vouivre<lf>rapide. Quand vous tombez à court<lf>d'obus, le Canon de vouivre déclenche<lf>une dernière explosion.
+<string>Après utilisation du Canon de vouivre<lf>ou d'Explosion de vouivre rapide,<lf>appuyez sur <ICON WP07 PL_ATTACK_00> pour enchaîner avec<lf>Attaque avec charge et recharger<lf>les bonus et le Canon de vouivre.
 <string><REF ActionGuideDataNameText_Wp07_646080000>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01> après Balayage
-<string>Attaque utilisant tous les obus<lf>restants et le Canon de vouivre.<lf><lf>Appuyez sur <ICON WP07 PL_ATTACK_00> ou <ICON WP07 PL_ATTACK_01> après<lf>Explosion de vouivre pour enchaîner<lf>avec Explosion de vouivre multiple.
+<string>Attaque utilisant tous les obus<lf>restants et les munitions de vouivre.<lf><lf>Appuyez sur <ICON WP07 PL_ATTACK_00> ou <ICON WP07 PL_ATTACK_01> après<lf>Explosion de vouivre pour enchaîner<lf>avec Explosion de vouivre multiple.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_703375872>
 <string><ICON WP07 PL_ATTACK_01>
@@ -837,7 +837,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m43537492>
 <string><ICON WP07 merge="PL_ATTACK_01,HOLD_ON">
-<string>Attaque chargeant les obus avant de<lf>les tirer tous en même temps,<lf>infligeant des dégâts de feu qui<lf>transpercent la peau du monstre.
+<string>Attaque chargeant les obus avant de<lf>les tirer tous ensemble, ce qui déclenche<lf>une déflagration imprégnée de l'attribut<lf>élémentaire de votre arme. Les dégâts<lf>infligés transpercent la peau du monstre.<lf><lf>Le temps de charge est grandement<lf>réduit si l'attaque est effectuée après<lf>une Garde parfaite, après avoir détruit<lf>une blessure avec Attaque Focus :<lf>Foreuse draconique ou après Attaque<lf>avec charge.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1562396032>
 <string><ICON WP07 PL_ATTACK_00><ICON PLUS><ICON WP07 PL_ATTACK_01>
@@ -849,7 +849,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m2132440704>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01>
-<string>Recharge les obus et le Canon de<lf>vouivre. Vous bloquez automatiquement<lf>les attaques pendant le rechargement.
+<string>Recharge les obus et les munitions de<lf>vouivre. Vous bloquez automatiquement<lf>les attaques pendant le rechargement.
 <string>
 <string><REF ActionGuideDataNameText_Wp07_m1926268544>
 <string><ICON WP07 PL_ATTACK_SP><ICON PLUS><ICON WP07 PL_ATTACK_01> en combo
@@ -861,7 +861,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp07_695464896>
 <string><ICON WP07 PL_AIM><ICON PLUS><ICON WP07 PL_ATTACK_SP_B>
-<string>Attaque foreuse efficace contre les<lf>blessures. Toucher la blessure ou le<lf>point faible d'un monstre vous permet<lf>d'augmenter la durée de l'attaque et<lf>de finir en tirant avec le Canon de<lf>vouivre.<lf><lf>Vous pouvez aussi utiliser le Canon de<lf>vouivre plus tôt en appuyant sur <ICON WP07 PL_ATTACK_SP_B><lf>pendant l'attaque foreuse.
+<string>Attaque foreuse efficace contre les<lf>blessures. Toucher la blessure ou le<lf>point faible d'un monstre vous permet<lf>d'augmenter la durée de l'attaque et<lf>de finir avec les munitions de vouivre.<lf><lf>Vous pouvez aussi utiliser les munitions<lf>de vouivre plus tôt en appuyant sur <ICON WP07 PL_ATTACK_SP_B><lf>pendant l'attaque foreuse.
 <string>
 <string><REF RefEquipment_SORT_0004>
 <string>Il y a trois types de canons :<lf>normal, large et long.<lf><lf>Normal : grande capacité.<lf>Large : Bombardement et Feu de wyverne<lf>plus puissants.<lf>Long : Canon de vouivre plus puissant.
@@ -917,18 +917,18 @@
 <string><ICON WP_SWITCHAXE> Morpho-hache
 <string><REF ActionGuideDataNameText_Wp08_143967248>
 <string><ICON WP08 PL_ATTACK_00>
-<string>Combo de base du mode Hache :<lf><ICON WP08 PL_ATTACK_00>Hache : Attaque verticale →<lf><ICON WP08 PL_ATTACK_00> Hache : Attaque horizontale →<lf><ICON WP08 PL_ATTACK_00> Hache : Attaque explosive en spirale.<lf><lf>Hache : Attaque explosive en spirale<lf>restaure une grande partie<lf>de votre morpho-jauge.<lf><lf>Utilisez <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> pour effectuer<lf>l'attaque à moyenne portée vers<lf>l'avant Hache : Attaque fulgurante.
+<string>Combo de base du mode Hache :<lf><ICON WP08 PL_ATTACK_00> Hache : Attaque verticale →<lf><ICON WP08 PL_ATTACK_00> Hache : Double attaque horizontale →<lf><ICON WP08 PL_ATTACK_00> Hache : Attaque explosive en spirale.<lf><lf>Hache : Attaque explosive en spirale<lf>restaure une grande partie<lf>de votre morpho-jauge.<lf><lf>Utilisez <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> pour effectuer<lf>l'attaque à moyenne portée vers<lf>l'avant Hache : Attaque fulgurante.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_366492192>
 <string><ICON WP08 PL_ATTACK_01>
-<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> effectuera Hache : Coup sauvage<lf>plusieurs fois d'affilée.<lf>Après l'avoir utilisé au moins deux fois,<lf>appuyez sur <ICON WP08 PL_ATTACK_00> pour effectuer<lf>Hache : Écrasement lourd, qui vous<lf>fait passer en mode Hache de force.<lf><lf>Appuyez sur <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01> pour utiliser<lf>Hache : Attaque verticale fulgurante,<lf>une attaque à distance vers l'avant.
+<string><ICON WP08 merge="PL_ATTACK_01,REPEAT_ON"> effectuera Hache : Coup<lf>sauvage plusieurs fois d'affilée.<lf>Après l'avoir utilisé au moins deux<lf>fois, appuyez sur <ICON WP08 PL_ATTACK_00> pour effectuer<lf>Hache : Écrasement lourd, qui vous<lf>fait passer en mode Hache de force.<lf><lf>Après le troisième coup, Hache : Coup<lf>sauvage gagne en puissance, ce qui<lf>renforce également la puissance des<lf>attaques Hache : Écrasement lourd<lf>et Hache : Morpho-balayage suivantes.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m255976208>
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_m128645088>
 <string><ICON WP08 PL_ATTACK_00><ICON PLUS><ICON WP08 PL_ATTACK_01>
-<string>Attaque montante pouvant neutraliser<lf>les attaques de monstres.<lf><lf>Si votre attaque repousse un monstre,<lf>appuyez sur <ICON WP08 PL_ATTACK_00> pour enchaîner avec<lf>Hache : Écrasement lourd enchaîné, qui<lf>vous fait passer en mode Hache de force,<lf>ou appuyez sur <ICON WP08 PL_ATTACK_SP> pour enchaîner<lf>avec Hache : Morpho-attaque enchaînée,<lf>qui vous fait passer en mode Épée.
+<string>Attaque montante pouvant neutraliser<lf>les attaques de monstres. Le timing de<lf>l'attaque peut être retardé avec<lf><ICON WP08 merge="PL_ATTACK_00,HOLD_ON"><ICON PLUS><ICON WP08 merge="PL_ATTACK_01,HOLD_ON">.<lf><lf>Si votre attaque repousse un monstre,<lf>appuyez sur <ICON WP08 PL_ATTACK_00> pour enchaîner avec<lf>Hache : Écrasement lourd enchaîné, qui<lf>vous fait passer en mode Hache de force,<lf>ou appuyez sur <ICON WP08 PL_ATTACK_SP> pour enchaîner<lf>avec Hache : Morpho-attaque enchaînée,<lf>qui vous fait passer en mode Épée.
 <string>
 <string><REF ActionGuideDataNameText_Wp08_166716544>
 <string><ICON WP08 PL_ATTACK_00> en cas de <REF ActionGuideDataNameTextCommon_m234605296>
@@ -1013,7 +1013,7 @@
 <string><ICON WP08 PL_ATTACK_00>
 <string>Combo de base qui remplit la<lf>morpho-jauge en mode Hache.<lf><lf>Utilisez <ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_00> pour lancer le combo<lf>avec Hache : Attaque fulgurante ou<lf><ICON WP08 PL_MOVE_FRONT><ICON PLUS><ICON WP08 PL_ATTACK_01> pour le lancer avec Hache : Attaque<lf>verticale fulgurante.<lf><lf>Un bon positionnement est crucial,<lf>alors choisissez l'attaque la plus<lf>adaptée selon la distance entre vous<lf>et la cible.
 <string>
-<string><REF ActionGuideDataNameText_Wp08_1338690432>
+<string>Hache : Double attaque horizontale
 <string><ICON WP08 PL_ATTACK_00>
 <string>
 <string><REF ActionGuideDataNameText_Wp08_372106112>
@@ -1078,10 +1078,10 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m888161664>
 <string><ICON WP09 merge="PL_ATTACK_SP,HOLD_ON">
-<string>Utilisez le bouclier pour vous protéger<lf>des attaques. Levez le bouclier au bon<lf>moment pour faire une Garde parfaite.<lf><lf>Appuyez sur <ICON WP09 PL_ATTACK_00> après une Garde<lf>parfaite réussie pour faire un Coup de<lf>hache sauvage.
+<string><INPUTMSG MsgGUI600200_MR_050>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1536274816>
-<string><ICON WP09 PL_ATTACK_00> après Garde parfaite
+<string><INPUTMSG MsgGUI600200_MR_051>
 <string>
 <string><REF ActionGuideDataNameText_Wp09_m1598306688>
 <string><ICON WP09 PL_ATTACK_SP><ICON PLUS><ICON WP09 PL_ATTACK_00>
@@ -1096,7 +1096,7 @@
 <string>Utilisez des fioles pour doter votre<lf>bouclier d'un Boost élémentaire, qui<lf>améliore votre garde et vous permet de<lf>faire Hache : Ultra attaque élémentaire.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_882170816>
-<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> en chargeant
+<string><ICON WP09 merge="PL_ATTACK_00,HOLD_ON"> en chargeant avec Boost élémentaire
 <string>Un bonus supplémentaire pour l'épée<lf>de la volto-hache après un Boost<lf>élémentaire. Quand elle est renforcée,<lf>ses attaques ne rebondissent pas sur<lf>les monstres.
 <string>
 <string><REF ActionGuideDataNameText_Wp09_869165568>
@@ -1117,8 +1117,8 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp09_1635818112>
 <string><ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01>
-<string>La Méga attaque élémentaire peut être<lf>enchaînée avec Hache : Méga attaque<lf>élémentaire suivie en appuyant sur <ICON WP09 PL_ATTACK_01>.<lf><lf>Maintenez <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> ou <ICON WP09 PL_ATTACK_01> en mode<lf>Hache de force pour faire une attaque<lf>multiple infligeant de lourds dégâts.<lf><lf>Appuyez sur <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> (en Boost élémentaire)<lf>pour faire Hache : Ultra attaque élémentaire<lf>ou <ICON WP09 PL_ATTACK_SP> (en préparant Hache : Méga attaque<lf>élémentaire) pour faire une Attaque<lf>élémentaire tournoyante qui active<lf>également le Boost élémentaire.
-<string>
+<string>Méga attaque élémentaire qui peut être<lf>enchaînée avec Hache : Méga attaque<lf>élémentaire suivie en appuyant sur <ICON WP09 PL_ATTACK_01>.<lf><lf>Maintenez <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> ou <ICON WP09 PL_ATTACK_01> en mode<lf>Hache de force pour réaliser une attaque<lf>multiple qui inflige de lourds dégâts.<lf>Appuyez sur <ICON WP09 PL_ATTACK_01> pour effectuer Hache :<lf>Méga attaque élémentaire suivie, qui<lf>a un effet neutralisant. Vous pouvez<lf>aussi retarder le timing de l'attaque<lf>en utilisant <ICON WP09 merge="PL_ATTACK_01,HOLD_ON">.
+<string>Avec Boost élémentaire, appuyez<lf>sur <ICON WP09 PL_ATTACK_00><ICON PLUS><ICON WP09 PL_ATTACK_01> pour effectuer Hache :<lf>Ultra attaque élémentaire. Lorsque<lf>vous préparez Hache : Méga attaque<lf>élémentaire, appuyez sur <ICON WP09 PL_ATTACK_SP> pour<lf>réaliser Attaque élémentaire tournoyante,<lf>qui active également Boost élémentaire.
 <string><REF ActionGuideDataNameText_Wp09_2051596032>
 <string><ICON WP09 PL_ATTACK_SP>
 <string>Attaque faisant passer du mode Hache<lf>au mode Épée.
@@ -1212,7 +1212,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_816598592>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_00>
-<string>Ordonne à votre kinsecte d'attaquer la<lf>partie du corps d'un monstre marquée<lf>par votre réticule pour récolter de<lf>l'extrait.<lf><lf>Maintenir <ICON WP10 PL_ATTACK_SP> : afficher le réticule<lf>Appuyer sur <ICON WP10 PL_ATTACK_SP> : marquer une cible
+<string>Ordonne à votre kinsecte d'attaquer la<lf>partie du corps d'un monstre marquée<lf>par votre réticule pour récolter de<lf>l'extrait.<lf><lf>Maintenir <ICON WP10 PL_ATTACK_SP> : afficher le réticule<lf>Appuyer sur <ICON WP10 PL_ATTACK_SP> : marquer une cible<lf><lf>Tant que le kinsecte est immobile<lf>dans les airs, il passe en état de<lf>charge. Réutiliser Kinsecte : Extraction<lf>déchaîne une charge plus puissante.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 merge="PL_ATTACK_00,HOLD_ON">
@@ -1225,9 +1225,9 @@
 <string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_ATTACK_01> quand le kinsecte vole
 <string>Ordonne au kinsecte de revenir.<lf>Les extraits qu'il rapporte vous<lf>renforcent.
 <string>
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string>Kinsecte : Marquage de cible I
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Marquer une cible permet à votre<lf>kinsecte d'attaquer une partie<lf>spécifique d'un monstre.<lf><lf>Lorsque le kinsecte attaque la partie<lf>marquée, il répand de la poudre kinsecte.
+<string><INPUTMSG MsgGUI600200_MR_028>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m1726610048>
 <string><ICON WP10 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
@@ -1248,17 +1248,17 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp10_810620608>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_SP_B>
-<string>Estocade efficace contre les blessures.<lf><lf>Si vous touchez une blessure ou un<lf>point faible, votre kinsecte transperce<lf>le monstre et récolte des extraits<lf>rouge, blanc et orange au passage.
+<string>Estocade efficace contre les blessures.<lf>Peut aussi être réalisée dans les airs.<lf><lf>Si vous touchez une blessure ou un<lf>point faible, votre kinsecte transperce<lf>le monstre et récolte des extraits<lf>rouge, blanc et orange au passage.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_724987328>
 <string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON"> avec de l'extrait rouge
-<string>Quand vous avez de l'extrait rouge,<lf>maintenez <ICON WP10 PL_ATTACK_01> pour charger puis<lf>relâchez au sol pour une Attaque<lf>descendante, ou en l'air pour une<lf>Estocade descendante. Vous pouvez<lf>également faire ces attaques avec<lf><ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>. Par ailleurs, la charge peut<lf>être maintenue en faisant d'autres coups.<lf><lf>Si vous avez trois extraits, appuyez<lf>sur <ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> après une Attaque ou<lf>une Estocade descendante pour<lf>déclencher une attaque finale puissante<lf>qui consomme les trois extraits. Le<lf>kinsecte vous réapprovisionne grâce<lf>aux extraits récoltés pendant l'attaque.
+<string>Quand vous avez de l'extrait rouge,<lf>maintenez <ICON WP10 PL_ATTACK_01> pour charger. La charge<lf>sera maintenue même si vous effectuez<lf>d'autres actions. Relâchez <ICON WP10 PL_ATTACK_01> après<lf>un court moment pour réaliser Attaque<lf>descendante (si vous relâchez en étant<lf>au sol) ou Estocade descendante (si vous<lf>relâchez en étant dans les airs).<lf><lf>Ces mouvements peuvent être enchaînés<lf>avec différentes attaques et effectués sans<lf>nécessité de charger avec <ICON WP10 PL_ATTACK_00><ICON PLUS><ICON WP10 PL_ATTACK_01>.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m851556800>
 <string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
-<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> avec trois extraits
+<string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01> avec 3 extraits
 <string>
 <string>Kinsectes
 <string>Insectes se battant à vos côtés grâce<lf>aux ordres donnés avec l'insectoglaive.<lf>Les kinsectes peuvent prélever différents<lf>extraits qui augmentent vos capacités.<lf>Il existe une grande variété de kinsectes<lf>que vous pouvez équiper et renforcer.
@@ -1267,14 +1267,14 @@
 <string>Si vous attaquez avec <ICON WP10 PL_AIM> en mode<lf>Focus, votre kinsecte attaque le<lf>monstre et récolte des extraits.<lf><lf>La trajectoire du kinsecte change<lf>également en fonction de vos attaques.
 <string>
 <string><REF RefStatus_0008_002_00>
-<string>Les kinsectes répandent de la poudre<lf>kinsecte en attaquant la partie<lf>marquée d'un monstre. Attaquer la<lf>poudre la fait exploser et déclenche<lf>plusieurs effets.<lf><lf><COLOR preset="TXT_Accent">Explosion</COLOR> : accumule Explosion<lf><COLOR preset="TXT_Accent">Poison</COLOR> : accumule Poison<lf><COLOR preset="TXT_Accent">Paralysie</COLOR> : accumule Paralysie<lf><COLOR preset="TXT_Accent">Récupération</COLOR> : restaure légèrement<lf>votre vie
-<string>
+<string>Les kinsectes répandent un nuage<lf>de poudre kinsecte en attaquant<lf>la partie marquée d'un monstre.<lf><lf>Faites exploser la poudre en utilisant<lf>Coup vertical, Tornade inversée ou<lf>Tornade pour déclencher divers effets.<lf>Utiliser plusieurs types de poudre<lf>kinsecte simultanément augmente<lf>leurs effets.
+<string><COLOR preset="TXT_Accent">Explosion</COLOR> : accumulation d'explosion<lf><COLOR preset="TXT_Accent">Poison</COLOR> : accumulation de poison<lf><COLOR preset="TXT_Accent">Paralysie</COLOR> : accumulation de paralysie<lf><COLOR preset="TXT_Accent">Récupération</COLOR> : restaure un peu votre vie
 <string>Extraits
 <string>Substance extraite sur les monstres.<lf>Il en existe quatre types : rouge,<lf>blanc, orange et vert. La couleur<lf>extraite dépend des parties de chaque<lf>monstre.<lf><lf>Absorbez les extraits récoltés en<lf>rappelant votre kinsecte, chaque<lf>couleur accordant un effet différent.<lf>Absorber plusieurs couleurs génère<lf>encore plus d'effets.<lf><lf>Les effets disparaissent après un<lf>certain temps.
 <string>
 <string>Effets des extraits
-<string>Les différentes couleurs d'extraits<lf>ont des effets différents. Combinez-en<lf>plusieurs pour en générer encore plus.<lf><lf><COLOR preset="TXT_Accent">Rouge</COLOR> : permet de charger avec <ICON WP10 PL_ATTACK_01><lf><COLOR preset="TXT_Accent">Blanc</COLOR> : augmente la vitesse de<lf>déplacement et la hauteur des sauts<lf><COLOR preset="TXT_Accent">Orange</COLOR> : vous empêche de vous faire<lf>repousser quand l'arme est dégainée<lf><COLOR preset="TXT_Accent">Rouge + blanc</COLOR> : augmente l'attaque<lf><COLOR preset="TXT_Accent">Blanc + orange</COLOR> : augmente la défense<lf><COLOR preset="TXT_Accent">Rouge + blanc + orange</COLOR> : modifie certaines<lf>actions, atténue les bourrasques, secousses<lf>et rugissements, et augmente encore plus<lf>l'attaque
-<string>
+<string>Les différentes couleurs d'extraits<lf>ont des effets différents. Combinez-en<lf>plusieurs pour en générer encore plus.
+<string><COLOR preset="TXT_Accent">Rouge</COLOR> : vous permet de charger avec <ICON WP10 PL_ATTACK_01><lf><COLOR preset="TXT_Accent">Blanc</COLOR> : augmente la hauteur de saut<lf>et la vitesse de déplacement<lf><COLOR preset="TXT_Accent">Orange</COLOR> : annule les repoussements<lf>quand l'arme est dégainée<lf><COLOR preset="TXT_Accent">Vert</COLOR> : vous fait récupérer de la vie<lf><COLOR preset="TXT_Accent">Rouge + Blanc</COLOR> : augmente l'attaque<lf><COLOR preset="TXT_Accent">Blanc + Orange</COLOR>: augmente la défense<lf><COLOR preset="TXT_Accent">Rouge + Blanc + Orange</COLOR> : modifie<lf>certaines attaques. Réduit les effets<lf>des secousses, bourrasques et<lf>rugissement, et augmente encore<lf>l'attaque.
 <string>Combo de base
 <string><REF ActionGuideDataNameText_Wp10_m116916480>
 <string><ICON WP10 PL_ATTACK_00>
@@ -1290,15 +1290,15 @@
 <string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Combo avec poudre kinsecte
-<string><REF ActionGuideDataNameText_Wp10_569344320>
+<string><REF ActionGuideDataNameText_Wp10_MR_25885>
 <string><ICON WP10 PL_ATTACK_SP>
-<string>Combo consistant à marquer une cible<lf>pour que votre kinsecte l'attaque,<lf>à esquiver vers l'arrière, puis à avancer<lf>afin de faire exploser la poudre<lf>répandue par le kinsecte.<lf><lf>Peut être suivi d'autres attaques.
+<string>Combo consistant à marquer une cible<lf>pour que votre kinsecte l'attaque, puis<lf>à enchaîner avec un coup violent pour<lf>faire exploser la poudre que votre<lf>kinsecte a laissée derrière lui.
 <string>
-<string>Saut (en arrière)
-<string><ICON WP10 PL_ATTACK_SP><ICON PLUS><ICON WP10 PL_MOVE_BACK><ICON PLUS><ICON WP10 PL_DODGE>
+<string><REF ActionGuideDataNameText_Wp10_MR_30212>
+<string><ICON WP10 PL_ATTACK_SP>
 <string>
-<string><REF ActionGuideDataNameText_Wp01_m203637856>
-<string><ICON WP10 PL_ATTACK_00>
+<string><REF ActionGuideDataNameText_Wp10_2066406784>
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string>Combo en l'air
 <string><REF ActionGuideDataNameText_Wp10_m1303595904>
@@ -1317,10 +1317,10 @@
 <string>Puissant combo qui consomme les<lf>trois extraits.<lf><lf>Vous pouvez combiner un combo<lf>kinsecte à une Attaque bondissante<lf>jusqu'à la partie Tornade du combo.
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m587319424>
-<string><ICON WP10 merge="PL_ATTACK_01,HOLD_ON">
+<string><ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_m922212864>
-<string><ICON WP10 PL_ATTACK_01><ICON RELEASE>
+<string><ICON WP10 PL_ATTACK_00> + <ICON WP10 PL_ATTACK_01>
 <string>
 <string><REF ActionGuideDataNameText_Wp10_1212529024>
 <string><ICON WP10 PL_AIM><ICON PLUS><ICON WP10 PL_ATTACK_01>
@@ -1340,7 +1340,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_1238769920>
 <string><ICON WP13 PL_ATTACK_01> après avoir tiré
-<string>En mode Focus, appuyez sur <ICON WP13 PL_ATTACK_01><lf>après avoir tiré pour effectuer un<lf>Tir de poursuite, plus puissant et<lf>qui restaure davantage la jauge de<lf>tir rapide qu'un tir normal.<lf><lf>Ne peut pas être enchaîné après une<lf>Explosion Focus ou un tir spécial.
+<string>En mode Focus, appuyez sur <ICON WP13 PL_ATTACK_01><lf>après avoir tiré pour effectuer un<lf>Tir de poursuite, qui est plus puissant<lf>qu'un tir normal et qui remplit<lf>davantage la jauge de tir rapide.<lf><lf>Ne peut pas être enchaîné après<lf>un tir spécial ou Explosion Focus.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_403056384>
 <string><ICON WP13 PL_ATTACK_00>
@@ -1348,11 +1348,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP13 PL_ATTACK_01>
-<string>Changez votre mode de tir actuel pour<lf>passer en mode Tir rapide, ce qui vous<lf>permettra de tirer rapidement certains<lf>types de munitions.<lf><lf>Appuyez à nouveau sur <ICON WP13 PL_ATTACK_01> pour revenir<lf>en mode Standard.
+<string>Change votre mode de tir actuel en<lf>mode Tir rapide, ce qui vous permet<lf>de déchaîner rapidement certains<lf>types de munitions.<lf><lf>Appuyer de nouveau sur <ICON WP13 PL_ATTACK_01> vous<lf>fait repasser en mode Standard.<lf><lf>Lorsque votre arme est rengainée,<lf>appuyez sur <ICON WP13 PL_ATTACK_SP><ICON PLUS><ICON WP13 PL_ATTACK_01> ou <ICON WP13 PL_ATTACK_00><ICON PLUS><ICON WP13 PL_ATTACK_01><lf>pour la dégainer tout en passant<lf>en mode Tir rapide.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m1879452288>
 <string><ICON WP13 PL_ATTACK_01><ICON PLUS><ICON WP13 PL_ATTACK_00>
-<string>Utilisez un tir spécial équipé.<lf><lf>Vous pouvez placer Souffle-du-dragon<lf>ou charger des munitions collantes<lf>et tirer avec <ICON WP13 PL_ATTACK_SP>.
+<string>Utilise le tir spécial équipé.<lf><lf>Vous pouvez placer un Souffle-du-dragon<lf>ou charger des munitions collantes<lf>et tirer avec <ICON WP13 PL_ATTACK_SP>.<lf><lf>Riposte wyverne a un effet<lf>neutralisant.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
 <string><INPUTMSG MsgGUI600200_01_030>
@@ -1384,7 +1384,7 @@
 <string>Place une bombe qui explose en cas<lf>d'attaque. Ces munitions explosives<lf>sont progressivement restaurées.
 <string>
 <string><REF RefEquipment_0007_03_01>
-<string>Utilisez <ICON WP13 PL_ATTACK_SP> pour tirer un type de<lf>munition spéciale qui adhère aux<lf>monstres. En attaquant ces munitions<lf>pendant qu'elles sont sur un monstre,<lf>vous augmenterez les dégâts qu'elles<lf>infligent en explosant.<lf><lf>Ces munitions sont progressivement<lf>restaurées.
+<string>Utilisez <ICON WP13 PL_ATTACK_SP> pour tirer un type de<lf>munition spéciale qui adhère aux<lf>monstres.<lf><lf>Continuez d'attaquer ces munitions<lf>quand elles sont accrochées pour<lf>augmenter leurs dégâts quand<lf>elles explosent. L'explosion remplit<lf>également la jauge de tir rapide.<lf><lf>Ces munitions sont progressivement<lf>restaurées.
 <string>
 <string><ICON WP_HEAVYBOWGUN> Fusarbalète lourd
 <string><REF ActionGuideDataNameText_Wp12_178259456>
@@ -1400,14 +1400,14 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1896048256>
 <string><ICON WP12 PL_ATTACK_00>
-<string>Recharge avec les munitions choisies.<lf>Utilisez <ICON WP12 merge="PL_ATTACK_00,HOLD_ON"> pour recharger toutes les<lf>munitions à la suite.
+<string>Recharge avec les munitions choisies.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m976882304>
 <string><ICON WP12 PL_ATTACK_01>
-<string>Changez votre mode de tir actuel pour<lf>passer en mode Combustion, ce qui<lf>vous permettra de tirer des munitions<lf>spéciales.<lf><lf>Appuyez à nouveau sur <ICON WP12 PL_ATTACK_01> pour revenir<lf>en mode Standard.
+<string>Change votre mode de tir actuel en<lf>mode Combustion, ce qui vous permet<lf>de tirer des munitions spéciales.<lf><lf>Appuyer de nouveau sur <ICON WP13 PL_ATTACK_01> vous<lf>fait repasser en mode Standard.<lf><lf>Lorsque votre arme est rengainée,<lf>appuyez sur <ICON WP12 PL_ATTACK_SP><ICON PLUS><ICON WP12 PL_ATTACK_01> ou <ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01><lf>pour la dégainer tout en passant<lf>en mode Combustion.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_1687699840>
-<string><ICON WP12 PL_ATTACK_01><ICON PLUS><ICON WP12 PL_ATTACK_00>
+<string><ICON WP12 PL_ATTACK_00><ICON PLUS><ICON WP12 PL_ATTACK_01>
 <string>Une garde qui utilise votre<lf>fusarbalète lourd.<lf><lf>Utilisez-la au bon moment pour<lf>effectuer une Garde parfaite, vous<lf>permettant de faire un pas rapide<lf>spécial.<lf><lf>Vous pouvez aussi effectuer une<lf>garde automatique sans entrer<lf>de commande, en fonction de<lf>votre posture.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_2009294208>
@@ -1428,13 +1428,13 @@
 <string>Tir spécial pouvant être utilisé<lf>en mode Combustion.<lf><lf>Ces munitions transpercent<lf>lentement les cibles, et leur<lf>puissance augmente à mesure<lf>qu'elles touchent.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_154168000>
-<string>Tir spécial pouvant être utilisé<lf>en mode Combustion.<lf><lf>Déclenche une attaque au<lf>corps-à-corps à l'effet neutralisant.<lf>Maintenez <ICON WP12 PL_ATTACK_00> pour augmenter la<lf>puissance en tirant.
+<string>Tir spécial pouvant être utilisé<lf>en mode Combustion.<lf><lf>Déclenche une attaque au<lf>corps-à-corps à l'effet neutralisant.<lf>Maintenez <ICON WP12 merge="PL_ATTACK_00,HOLD_ON"> pour augmenter<lf>la puissance en tirant.<lf><lf>Réussir une neutralisation remplit<lf>la jauge de Combustion.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1481543424>
-<string>Tir spécial pouvant être utilisé<lf>en mode Combustion.<lf><lf>Déclenche une attaque<lf>à moyenne portée touchant<lf>une large zone.
+<string>Tir spécial pouvant être utilisé<lf>en mode Combustion. Effectue<lf>un tir à moyenne portée touchant<lf>une large zone.
 <string>
 <string><REF ActionGuideDataNameText_Wp12_m1139193984>
-<string>Touchez la blessure ou le point faible<lf>d'un monstre afin de provoquer<lf>une explosion perforante qui inflige<lf>de lourds dégâts.<lf><lf>Vous récupérez automatiquement<lf>les munitions utilisées au fil du temps.
+<string>Touchez la blessure ou le point faible<lf>d'un monstre afin de provoquer<lf>une explosion perforante qui inflige<lf>de lourds dégâts et remplit la jauge<lf>de Combustion.<lf><lf>Vous récupérez automatiquement<lf>les munitions utilisées au fil du temps.
 <string>
 <string><REF ActionGuideDataNameText_Wp13_m471861504>
 <string><INPUTMSG MsgGUI600200_01_049>
@@ -1465,10 +1465,11 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_1920365056>
 <string><INPUTMSG MsgGUI600200_01_048>
-<string><INPUTMSG MsgGUI600200_01_032>
+<string>Un pas spécial qui peut être effectué<lf>en visant.<lf><lf>Synchronisez-le avec l'attaque d'un<lf>monstre pour réaliser une Esquive<lf>avisée, qui augmentera le niveau de<lf>charge, régénérera l'endurance et<lf>remplira la jauge de flèche spéciale.<lf><lf>Si l'Esquive avisée est parfaitement<lf>synchronisée, elle régénérera<lf>l'endurance et remplira la jauge<lf>de flèche spéciale encore davantage.
 <string><INPUTMSG MsgGUI600200_01_032_01>
 <string><REF ActionGuideDataNameText_Wp11_m1212153600>
 <string><INPUTMSG MsgGUI600200_01_055>
+<string><INPUTMSG MsgGUI600200_MR_040>
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m125532448>
 <string><ICON WP11 PL_ATTACK_00><ICON PLUS><ICON WP11 PL_ATTACK_01>
@@ -1488,7 +1489,7 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_193855040>
 <string><ICON WP11 PL_ATTACK_00>
-<string>Chargez la fiole sélectionnée.<lf><lf>Une fois chargée, ouvrez le menu<lf>des fioles et appuyez sur <ICON WP11 PL_ATTACK_00> pour<lf>déséquiper la fiole sélectionnée.
+<string>Charge la fiole sélectionnée.<lf><lf>Sélectionnez Déséquiper dans<lf>le menu des fioles et appuyez sur <ICON WP11 PL_ATTACK_00><lf>pour retirer la fiole sélectionnée.<lf><lf>Lorsque votre arme est rengainée,<lf>appuyez sur <ICON WP11 PL_ATTACK_SP><ICON PLUS><ICON WP11 PL_ATTACK_00> pour la<lf>dégainer et appliquer la fiole<lf>sélectionnée au même moment.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_m1416139520>
 <string><ICON WP11 merge="PL_ATTACK_SP,HOLD_ON"><ICON PLUS><ICON PL_ITEM>
@@ -1496,16 +1497,16 @@
 <string>
 <string><REF ActionGuideDataNameText_Wp11_169799632>
 <string><INPUTMSG MsgGUI600200_01_050>
-<string>Attaque efficace contre les blessures.<lf>Visez une blessure ou un marqueur<lf>pour tirer une flèche traqueuse qui<lf>touche le monstre à plusieurs endroits.<lf><lf>Trois niveaux de charge sont possibles.<lf>Charger vous permettra d'augmenter<lf>le nombre de flèches et d'effectuer des<lf>attaques suivies quand vous touchez<lf>une blessure.
+<string>Attaque efficace contre les blessures.<lf>Visez une blessure ou un marqueur<lf>pour tirer une flèche traqueuse qui<lf>touche le monstre à plusieurs endroits.<lf><lf>Trois niveaux de charge sont possibles.<lf>Charger vous permettra d'augmenter<lf>le nombre de flèches et d'effectuer des<lf>attaques suivies quand vous touchez<lf>une blessure.<lf><lf>Quand l'attaque suivie aura touché,<lf>vous serez au niveau de charge trois.
 <string>
 <string><REF ActionGuideDataNameText_Wp11_566243776>
 <string>Jauge requise pour charger des<lf>marqueurs et des fioles.<lf><lf>Réussir des attaques ou une Esquive<lf>avisée remplit la jauge, tandis que<lf>charger un marqueur ou une fiole<lf>la consomme.
 <string>
 <string>Marqueur et flèches traqueuses
-<string>Après avoir tiré un marqueur, les flèches<lf>suivantes suivront le marqueur jusqu'à<lf>ce qu'il explose.
+<string>Après avoir tiré un marqueur sur<lf>un monstre, les flèches suivantes<lf>suivront le marqueur. Le marqueur<lf>explosera après un certain temps,<lf>mettant fin à l'effet de suivi.<lf><lf>Tant que le marqueur reste actif,<lf>les flèches peuvent être tirées à<lf>une puissance proche du maximum<lf>sans être chargées. Il est toutefois<lf>toujours possible de les charger.
 <string>
 <string>Types de fiole
-<string>Ajoutez des effets à vos flèches.<lf><lf>- Fiole de force : augmente les dégâts<lf>- Fiole de combat : baisse la portée des<lf>flèches mais augmente leurs dégâts<lf>- Fiole perforante : permet aux flèches<lf>de transpercer<lf>- Fiole de poison : inflige Poison<lf>- Fiole de paralysie : inflige Paralysie<lf>- Fiole de sommeil : inflige Sommeil<lf>- Fiole explosive : inflige Explosion<lf>- Fiole de léthargie : inflige<lf>Étourdissement/Léthargie
+<string>Ajoutez des effets à vos flèches.<lf><lf><COLOR preset="TXT_Accent">Fiole de force</COLOR> : augmente les dégâts<lf><COLOR preset="TXT_Accent">Fiole de combat</COLOR> : baisse la portée des<lf>flèches mais augmente leurs dégâts<lf><COLOR preset="TXT_Accent">Fiole perforante</COLOR> : permet aux flèches<lf>de transpercer<lf><COLOR preset="TXT_Accent">Fiole de poison</COLOR> : inflige Poison<lf><COLOR preset="TXT_Accent">Fiole de paralysie</COLOR> : inflige Paralysie<lf><COLOR preset="TXT_Accent">Fiole de sommeil</COLOR> : inflige Sommeil<lf><COLOR preset="TXT_Accent">Fiole explosive</COLOR> : inflige Explosion<lf><COLOR preset="TXT_Accent">Fiole de léthargie</COLOR> : inflige<lf>Étourdissement/Léthargie
 <string>
 <string>Combo Perce-dragon
 <string><REF ActionGuideDataNameText_Wp11_m445205632>
